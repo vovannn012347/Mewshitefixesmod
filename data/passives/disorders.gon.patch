@@ -192,3 +192,16 @@ Infestation {
         }
     }
 }
+
+//=== Borrowed Time: +2 extra turns every round (Doomed ticks at end of each turn, so doom comes fast) ===
+BorrowedTime {
+    desc "DISORDER_FIXED_BORROWEDTIME_DESC"
+
+    passives.overwrite {
+        DodgeChance 50%
+        Doomed 3
+        StatusEachRoundBegin {
+            TakeExtraTurn 2
+        }
+    }
+}
