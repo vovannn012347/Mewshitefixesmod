@@ -1,0 +1,177 @@
+//=== Diseases: cure roll now happens at the end of every round (matches the vanilla descriptions) ===
+
+CommonCold {
+    passives.overwrite {
+        AllStatsUp -1
+
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 30%
+                disease CommonCold
+            }
+        }
+
+        DamageNeighborsOnEndMove {
+            type status
+            cant_miss true
+            damage 0
+
+            effects {
+                SpreadDisease {
+                    chance 50%
+                    disease CommonCold
+                    can_apply_to_anything true
+                }
+            }
+        }
+
+        AddStatusToBasicAttack {
+            SpreadDisease {
+                chance 50%
+                disease CommonCold
+                can_apply_to_anything true
+            }
+        }
+    }
+}
+
+Flu {
+    passives.overwrite {
+        Slow 5
+        Weakness 5
+
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 20%
+                disease Flu
+            }
+        }
+
+        DamageNeighborsOnEndMove {
+            type status
+            cant_miss true
+            damage 0
+
+            effects {
+                SpreadDisease {
+                    chance 50%
+                    disease Flu
+                    can_apply_to_anything true
+                }
+            }
+        }
+
+        AddStatusToBasicAttack {
+            Weakness 1
+            Slow 1
+        }
+    }
+}
+
+Pox {
+    passives.overwrite {
+        AutocastEachTurnBegin {
+            ability PoxScratch
+            chance 10%
+            advantage_polarity -1
+        }
+
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 5%
+                disease Pox
+            }
+        }
+
+        DamageNeighborsOnEndMove {
+            type status
+            cant_miss true
+            damage 0
+
+            effects {
+                SpreadDisease {
+                    chance 50%
+                    disease Pox
+                }
+            }
+        }
+
+        AddStatusToBasicAttack {
+            Poison [1 .5]
+        }
+    }
+}
+
+Ebola {
+    passives.overwrite {
+        Bleed 3
+        AddStatusToBasicAttack {
+            Bleed 2
+        }
+
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 5%
+                disease Ebola
+            }
+        }
+
+        DamageNeighborsOnEndMove {
+            type status
+            cant_miss true
+            damage 0
+
+            effects {
+                SpreadDisease {
+                    chance 25%
+                    disease Ebola
+                    can_apply_to_anything true
+                }
+            }
+        }
+        MeleeRevengeDamage {
+            effects {
+                SpreadDisease {
+                    chance 100%
+                    disease Ebola
+                    can_apply_to_anything true
+                }
+            }
+        }
+    }
+}
+
+Covid {
+    passives.overwrite {
+        AllStatsUp -1
+        Poison 1
+        Weakness 1
+
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 15%
+                disease Covid
+                can_apply_to_anything true
+            }
+        }
+
+        DamageNeighborsOnEndMove {
+            type status
+            cant_miss true
+            damage 0
+
+            effects {
+                SpreadDisease {
+                    chance 75%
+                    disease Covid
+                    can_apply_to_anything true
+                }
+            }
+        }
+
+        AddStatusToBasicAttack {
+            Poison 1
+            Weakness 1
+        }
+    }
+}
