@@ -205,3 +205,26 @@ BorrowedTime {
         }
     }
 }
+
+//=== Acute Stress Reaction: threshold is 25% max health or 5, whichever is higher ===
+ASRFight {
+    desc "DISORDER_FIXED_ASRFIGHT_DESC"
+
+    passives.overwrite {
+        StatsAtLowHealth {
+            threshold "max(X*.25, 5)"
+            strength 6
+        }
+    }
+}
+
+ASRFlight {
+    desc "DISORDER_FIXED_ASRFLIGHT_DESC"
+
+    passives.overwrite {
+        StatsAtLowHealth {
+            threshold "max(X*.25, 5)"
+            speed 6
+        }
+    }
+}
