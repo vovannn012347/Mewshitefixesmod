@@ -1,0 +1,11 @@
+cm_JokerCard {
+    tags [consumable]
+    self_damage {
+        effects {
+            TransformEquipment {
+                from JokerCard
+                to JokerCardUsed
+            }
+        }
+    }
+}

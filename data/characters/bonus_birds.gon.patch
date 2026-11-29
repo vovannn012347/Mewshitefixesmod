@@ -1,0 +1,18 @@
+BirdBase{
+    passives {
+        BossRewards {
+            rare Gizzard
+        }
+	}
+}
+
+//Pigeon.merge {
+    //passives.merge  {
+        //BirdRewards.merge  {
+            //ally_rewards.overwrite {
+				//FindItem SkullOfGlorg
+				//FindItem MeatCube
+            //}
+        //}
+    //}
+//}

@@ -1,0 +1,115 @@
+RapidFlowSpin { //util ability for RapidFlow passive, does not need an icon
+	template.overwrite {}
+    variant_of BasicMonkMelee
+    
+    damage_instance.overwrite {
+	
+    }
+}
+
+ThrowSpiritBomb {
+    cost {
+		manacost_cant_be_zero false
+    }
+	
+    bonus_passives.add {
+		BonusAbility DonateEnergy
+    }
+}
+
+ThrowSpiritBomb2 {
+    cost {
+		manacost_cant_be_zero false
+    }
+	
+    bonus_passives.add {
+		BonusAbility DonateEnergy2
+    }
+}
+
+
+DonateEnergy {	
+
+    meta {
+        icon_damage_display "1"
+    }
+	
+    cost {
+        mana 0
+		manacost_cant_be_zero false
+    }
+	
+	self_damage {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+	} 
+	
+	damage_instance {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+		
+        effects {
+            OverrideDamage 0
+        }
+	} 
+}
+DonateEnergy2 {
+
+    meta {
+        icon_damage_display "1"
+    }
+	
+    cost {
+        mana 1
+		manacost_cant_be_zero true
+    }
+	
+	self_damage {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+	} 
+    
+	damage_instance {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+		
+        effects {
+            OverrideDamage 0
+        }
+	} 
+}
+
+
+HundredHandSlap {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+HundredHandSlap2  {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+DoubleDragon {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+DoubleDragon2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}

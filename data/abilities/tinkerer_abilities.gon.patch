@@ -1,0 +1,37 @@
+
+AutoPilot {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+AutoPilot2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+RemoteDetonator {
+    meta {
+        desc "ABILITY_FIXED_REMOTEDETONATOR_DESC"
+    }
+
+    damage_instance {
+        effects.overwrite {
+			ForceUseAbility SelfDetonate
+        }
+    }
+}
+RemoteDetonator2 {
+    meta {
+        desc "ABILITY_FIXED_REMOTEDETONATOR2_DESC"
+    }
+    damage_instance {
+        effects.overwrite {
+			ForceUseAbility SelfDetonate2
+        }
+    }
+}

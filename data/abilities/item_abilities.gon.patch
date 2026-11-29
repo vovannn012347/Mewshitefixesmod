@@ -1,0 +1,23 @@
+wp_MiniNuke {
+    damage_instance {
+        damage 25
+    }
+}
+
+wp_BucketOfAcid {	
+	
+    target {
+        min_range.overwrite 0
+	}
+
+    damage_instance {
+        effects.add {
+            DissolveRandomArmorPiece 1
+            DissolveRandomArmorPiece 1 //handling butcher
+            DissolveRandomArmorPiece 1 //handling monk
+            DissolveRandomArmorPiece [1 .33]
+            DissolveRandomArmorPiece [1 .33]
+            DissolveRandomArmorPiece [1 .33]
+        }
+    }
+}

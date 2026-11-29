@@ -1,0 +1,40 @@
+CosmicPunch {
+    damage_instance {
+        effects {
+            Conditional_Displaceable {
+            } Else {
+                BonusDamage bonus_melee_ability_damage
+            }
+        }
+		
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+ChaosRampage {
+    meta {
+        desc "ABILITY_FIXED_CHAOSRAMPAGE_DESC"
+    }
+    damage_instance {
+        effects {
+            TakeBonusTurnWithStatus {
+                Scrambled 1
+            }
+        }
+    }
+}
+ChaosRampage2 {
+    meta {
+        desc "ABILITY_FIXED_CHAOSRAMPAGE2_DESC"
+    }
+    damage_instance {
+        effects {
+            TakeBonusTurnWithStatus {
+                Scrambled 1
+            }
+        }
+    }
+}

@@ -1,0 +1,39 @@
+SmartMetronome {	
+	chain_ability DropT2CopyCatInternal
+    meta {
+        desc "ABILITY_FIXED_SMARTMETRONOME_DESC"
+    }
+	self_damage {
+		effects {
+			//i needed something as unused source status, this fits as T-1000 expires his status on turn end anyway by default
+			//this may bug out if psychic force-casts blinding spells from the other sources but should be generally fine
+            Temporary {
+                status T2CopyCatInternal
+                stacks 1
+                turns 1
+                expires_on_end_turn true
+            }
+			TempPassiveWhileHasStatus {
+				status T2CopyCatInternal
+				AllDamageImmune 1 //arthur will become cancer, LOL
+				AllyDamageReduction 0
+			}
+		}
+	} 
+    cost {
+        mana 2
+    }
+}
+SmartMetronome2 {
+	chain_ability DropT2CopyCatInternal
+    meta {
+        desc "ABILITY_FIXED_SMARTMETRONOME2_DESC"
+    }
+    damage_instance {
+        effects.append {
+			ApplyToSource {
+				RemoveStatus T2CopyCatInternal
+			}
+        }
+    }
+}

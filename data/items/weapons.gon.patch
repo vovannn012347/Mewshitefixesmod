@@ -1,0 +1,10 @@
+SteelBall {
+	set [Cyborg, Psychic]
+	
+    passives {
+        RefreshEquipmentAbilityOnElement {
+            element Electric
+            text "COMBAT_POPUP_RECHARGED"
+        }
+    }
+}

@@ -1,0 +1,23 @@
+DustDevil {
+    passives {
+        BossRewards {
+            rare DustDevilsHorn
+        }
+    }
+}
+
+TheCoven {
+    passives {
+        BossRewards {
+            rare ThePact
+        }
+    }
+}
+
+BungaThrone {
+    passives {
+        BossRewards {
+            rare ChildSkull
+        }
+    }
+}

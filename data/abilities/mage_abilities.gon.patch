@@ -1,0 +1,42 @@
+ChaosTeleport {
+    meta {
+        desc "ABILITY_FIXED_CHAOSTELEPORT_DESC"
+    }
+	
+	self_damage {
+        effects {
+			Conditional_BadRoll {
+                odds .33
+				ChangeTile GlitchTile
+			}
+        }
+	}
+}
+ChaosTeleport2 {
+    meta {
+        desc "ABILITY_FIXED_CHAOSTELEPORT2_DESC"
+    }
+	self_damage {
+        effects {
+			Conditional_BadRoll {
+                odds .33
+				ChangeTile GlitchTile
+			}
+        }
+	}
+}
+
+Replicate {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Replicate2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}

@@ -1,0 +1,92 @@
+ChaosShot {
+    meta {
+        desc "ABILITY_FIXED_CHAOSSHOT_DESC"
+    }
+    damage_instance {
+        effects {
+            ChangeTile GlitchTile
+        }
+    }
+}
+ChaosShot2 {
+    meta {
+        desc "ABILITY_FIXED_CHAOSSHOT2_DESC"
+    }
+    temporary_effects {
+        effects {
+            ChangeTile GlitchTile
+        }
+    }
+}
+
+FocusShot {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+FocusShot2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+TerrainWalk2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Snipe {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Snipe2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+PersistentHunt {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+PersistentHunt2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Marked {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Marked2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}

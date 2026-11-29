@@ -1,0 +1,227 @@
+Rebirth {
+    cost {
+        can_cast_while_dead true
+    }
+
+    self_damage {
+        effects {
+			Revive 1
+        }
+    }
+}
+Rebirth2 {
+    cost {
+        can_cast_while_dead true
+    }
+
+    self_damage {
+        effects {
+			Revive 1
+        }
+    }
+}
+
+
+RandomReap {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+RandomReap2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+AnimateDead {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+AnimateDead2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+DeathBloom {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+DeathBloom2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+SummonShade {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+SummonShade2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+DarkStep {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+DarkStep2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+LastGasp {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+LastGasp2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+SummonBones {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+SummonBones2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+MassPsychosis {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+MassPsychosis2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Reap {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Reap2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Haunt {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Spook {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Seance_Afterlife {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Seance_Afterlife2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Curse {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Curse2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+ReaperStep {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+ReaperStep2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}

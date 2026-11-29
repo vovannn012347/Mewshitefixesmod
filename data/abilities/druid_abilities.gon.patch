@@ -1,0 +1,225 @@
+TreeForm {
+    meta {
+        desc "ABILITY_FIXED_FORMOFTHETREE_DESC"
+    }
+    damage_instance {
+        effects {
+            TransformBasicAttack TreeRootAttack
+        }
+    }
+}
+TreeForm2 {
+    meta {
+        desc "ABILITY_FIXED_FORMOFTHETREE2_DESC"
+    }
+    damage_instance {
+        effects {
+            TransformBasicAttack TreeRootAttack
+        }
+    }
+}
+
+Timber { //now is alternate basic for TreeForm	
+    meta {
+        desc "ABILITY_FIXED_TIMBER_DESC"
+	}
+	
+    self_damage {
+        effects {
+			RemoveStatus PermanentImmobile
+			RemoveStatus Immobile
+			RemoveStatus TemporaryImmobile
+			RemoveStatus PermanentGrappled
+			RemoveStatus Grappled
+			RemoveStatus TemporaryGrappled
+			Slow 1
+		}
+	}
+}
+
+TreeRootAttack { //new basic for TreeForm, to include non-displaceable enemies
+    template spell
+    
+    meta {
+        name "ABILITY_FIXED_ROOTTIMBER_NAME"
+        desc "ABILITY_FIXED_ROOTTIMBER_DESC"
+        class Druid
+        ability_icon BrambleBurst
+        type_icon "melee"
+    }
+
+    bonus_passives {
+		BonusAbility Timber
+    }
+    
+    graphics {
+        animation meow
+        particle VineWhip
+    }
+    
+    target {
+        target_mode tile
+		aoe_mode standard
+        min_aoe 0
+        max_aoe 0
+		min_range 0
+		max_range 2+bonus_range
+		
+		range_excludes_self true
+    }
+    
+    cost {
+        act_points 1
+        move_points 0
+    }
+	
+    self_damage {
+        effects {
+            Conditional_HasStatus {
+                status PermanentImmobile
+            } Else {
+                PermanentImmobile 1
+            }
+            ApplyPassives {
+				BonusAbility Timber
+            }
+			RemoveStatus Slow
+		}
+	}
+    
+    damage_instance {
+        damage 10+bonus_melee_damage
+        type melee
+        force_no_contact true
+        incidentally_collects_pickups true
+		
+        effects {
+            ChangeTile BrambleTile
+        }
+        
+        elements [
+            Grass
+        ]
+    }
+}
+
+
+ElkForm {
+    meta {
+        desc "ABILITY_FIXED_ELKFORM_DESC"
+    }
+    damage_instance {
+        effects {
+            ApplyPassives {
+				TransformBasicAttack ElkBash
+            }
+        }
+    }
+}
+ElkForm2 {
+    meta {
+        desc "ABILITY_FIXED_ELKFORM2_DESC"
+    }
+    damage_instance {
+        effects {
+            ApplyPassives {
+				TransformBasicAttack ElkBash2
+            }
+        }
+    }
+}
+
+ElkBash {
+    variant_of BasicTankMelee
+    
+    meta {
+        name "ABILITY_ANTLERSWIPE_NAME"
+        desc "ABILITY_FIXED_ELK_BASHATTACK_DESC"
+        class Druid
+        ability_icon AntlerSwipe
+    }
+
+    cost {
+        act_points 1
+        move_points 1
+    }
+	
+    bonus_passives {
+		BonusAbility AntlerSwipe
+    }
+	
+    self_damage {
+        effects {
+            ApplyPassives {
+				BonusAbility AntlerSwipe
+            }
+		}
+	}
+	
+    graphics {
+        dash_start_animation headbuttdashStart
+        dash_animation headbuttdash
+        dash_attack_animation headbuttUppercut
+    }
+	
+    damage_instance {
+        damage 5+bonus_melee_ability_damage
+        knockback 0
+        blocked_damage 1+bonus_melee_damage
+		effects {
+            Bruise 1
+            Bleed 1
+			KnockUpAndAway {
+				stacks 1
+				distance 1
+			}
+		}
+    }
+}
+ElkBash2 {
+    variant_of ElkBash
+    
+    meta {
+        desc "ABILITY_FIXED_ELK_BASHATTACK2_DESC"
+    }
+
+    damage_instance {
+        damage 5+bonus_melee_damage
+        knockback 0
+        blocked_damage 5+bonus_melee_damage
+		effects {
+            Bruise 2
+            Bleed 2
+			KnockUpAndAway {
+				stacks 3
+				distance 3
+			}
+		}
+    }
+}
+
+
+AntlerSwipe { //bonus attack for Elk Form    
+    meta {
+        name "ABILITY_ANTLERTOSS_NAME"
+        ability_icon RoughToss
+    }
+}
+AntlerSwipe2 { //bonus attack for Elk Form
+    meta {
+        name "ABILITY_ANTLERTOSS_NAME"
+        ability_icon RoughToss
+    }
+}
+
+
+Promote {
+    cost {
+        mana 3
+    }
+}
+Promote2 {
+    cost {
+        mana 3
+    }
+}

@@ -1,0 +1,23 @@
+tinkerer_2_bombs.overwrite [
+    Grenade
+
+    //armor
+    AdvancedAlloyHat
+    AdvancedAlloyMask
+    AdvancedAlloyArmor
+]
+tinkerer_3_bombs.overwrite [
+    MiniNuke
+
+    //armor
+    EliteAlloyHat
+    EliteAlloyMask
+    EliteAlloyArmor
+]
+
+bombs_2.overwrite [
+    Grenade
+]
+bombs_3.overwrite [
+    MiniNuke
+]

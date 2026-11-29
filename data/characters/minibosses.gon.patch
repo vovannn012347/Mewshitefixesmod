@@ -1,0 +1,7 @@
+GlowingBear {
+    passives {
+        BossRewards {
+            rare GlowingPelt
+        }
+    }
+}

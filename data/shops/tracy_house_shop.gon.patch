@@ -1,0 +1,14 @@
+TracyHouseShopSpecialDay {
+    item_groups {
+        special_item {
+            Item {
+                pool tracy_houseshop_bonusrare
+            }
+        }
+    }
+
+    breakdown4 {
+        item 1
+		special_item 1
+    }
+}

@@ -1,0 +1,26 @@
+custom_test_pool [
+	Stickman
+	//ButcherSeal
+]
+
+empty_pool [
+]
+
+skullooze_pool [
+    BucketOfAcid 1
+	skullooze_skulls 1
+]
+
+skullooze_skulls {
+	BonesHat 20
+	VibratingSkull 3
+	SkullOfGlorg 1
+}
+
+skullooze_test_skulls {
+	SkullOfGlorg 1
+}
+
+
+
+

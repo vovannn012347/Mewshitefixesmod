@@ -1,0 +1,160 @@
+CancerMelee {
+    damage_instance {
+        effects {
+			PermanentConstitution -1
+			ConstitutionUp.overwrite 0 
+        }
+    }
+}
+
+TT_ManaBurn {
+    template targeted_status
+
+    target.overwrite {
+        aoe_mode all
+        target_mode none
+        aoe_restrictions enemies_only
+    }
+
+    graphics {
+        animation curse
+        particle MagicMissleBlast
+    }
+
+    damage_instance {
+        damage 0
+
+        effects {
+			ImmediateUseAbility ManaBasedDamage5
+            ManaStealToHealth 5
+        }
+    }
+}
+
+
+JohnnyCryOne {
+    template self_buff
+
+    graphics {
+        animation cry1
+    }
+	
+    target {
+        X_is custom
+    }
+	
+    bonus_passives {
+        XIsLivingCharactersWithTag washer
+    }
+
+    damage_instance {
+        effects.overwrite {
+			Conditional_FormulaIsPositive {
+				formula 3-X
+				ImmediateUseAbility JohnnyCriesForWashers
+			} Else {
+				ImmediateUseAbility JohnnyBoostsWashers
+			}
+        }
+    }
+}
+JohnnyCryTwo {
+    template self_buff
+
+    graphics {
+        animation cry2
+    }
+	
+    target {
+        X_is custom
+    }
+	
+    bonus_passives {
+        XIsLivingCharactersWithTag washer
+    }
+
+    damage_instance {
+        effects.overwrite {
+			Conditional_FormulaIsPositive {
+				formula 3-X
+				ImmediateUseAbility JohnnyCriesForWashers
+				Conditional_FormulaIsPositive {
+					formula 2-X
+					ImmediateUseAbility JohnnyCriesForWashers
+				}
+			} Else {
+				ImmediateUseAbility JohnnyBoostsWashers
+			}
+        }
+    }
+}
+
+JohnnyCriesForWashers {
+    template spawn
+
+    meta {
+    }
+
+    tags [summon]
+    
+    graphics {
+        fall_from_sky true
+        bounce_on_hit true
+    }
+    
+    cost {
+        infcantrip true
+        mana 0
+    }
+    
+    target {
+        range_mode map_edges
+        target_mode random_tile
+        max_aoe 0
+
+        range_excludes_blocking true
+        restrictions [must_be_moveable]
+        aoe_restrictions none
+        aoe_excludes_self true
+    }
+
+    spawn {
+        object CultistWasher
+    }
+
+    damage_instance {
+        damage 5
+    }
+}
+
+JohnnyBoostsWashers {
+    template spell
+
+    meta { }
+    
+    cost {
+        infcantrip true
+        mana 0
+    }
+	
+    target {
+        target_mode none
+        min_range 1
+        max_range 20
+        max_aoe 0
+		max_targets 2
+
+        aoe_excludes_self true
+        aoe_restrictions must_have_tag
+        target_requires_tag cultist
+    }
+
+    damage_instance {
+        damage 0
+        type status_spell
+
+        effects {
+            TakeExtraTurn 1
+        }
+    }
+}

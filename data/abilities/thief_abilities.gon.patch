@@ -1,0 +1,195 @@
+PocketSand {   
+	chain_ability DropT2CopyCatInternal
+	self_damage {
+		effects {
+			//i needed something as unused source status, this fits as T-1000 expires his status on turn end anyway by default
+			//this may bug out if psychic force-casts blinding spells from the other sources but should be generally fine
+            Temporary {
+                status T2CopyCatInternal
+                stacks 1
+                turns 1
+                expires_on_end_turn true
+            }
+			TempPassiveWhileHasStatus {
+				status T2CopyCatInternal
+				AddTag blinder
+			}
+		}
+	} 
+    damage_instance {
+        effects {
+			ForceUseAbility BlindedOutPocketSand
+            Blind.overwrite 0 
+        }
+    }
+}
+BlindedOutPocketSand {
+	variant_of BlindedOutBase
+	
+    damage_instance {
+        effects {
+			ApplyToSource {
+				Blind 1
+			}
+        }
+    }
+}
+
+PocketSand2 {
+	chain_ability DropT2CopyCatInternal
+    damage_instance {
+        effects {
+			ForceUseAbility BlindedOutPocketSand
+            Blind.overwrite 0
+        }
+    }
+}
+BlindedOutPocketSand2 {
+	variant_of BlindedOutBase
+	
+    damage_instance {
+        effects {
+			ApplyToSource {
+				Blind 2
+			}
+        }
+    }
+}
+
+
+Assassinate {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Assassinate2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+Shadow {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Shadow2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+Stalk {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Stalk2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+Shadowshift {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Shadowshift2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+SlingShade {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+SlingShade2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+Fade {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Fade2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+SneakUp {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+SneakUp2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+ThiefSwap {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+ThiefSwap2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+Outskirts {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Outskirts2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+

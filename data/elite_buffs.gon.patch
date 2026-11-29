@@ -1,0 +1,14 @@
+//mana suck effect with damage
+Absorbant {//mana suck partcile
+	value 1
+	icon_frame 518
+	unique false
+
+	passives.overwrite {
+		EliteParticle AbsorbBuff
+		EliteFlatTint [.6 1 1]
+		StatusEachTurnBegin {
+			ForceUseAbility elite_AbsorbantAbility
+		}
+	}
+}

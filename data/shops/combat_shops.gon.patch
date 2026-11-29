@@ -1,0 +1,29 @@
+ItemShopSmall {
+    item_groups {
+        levelup {
+            LevelUp {
+                cost 20
+            }
+        }
+    }
+}
+
+ItemShopMedium {
+    item_groups {
+        levelup {
+            LevelUp {
+                cost 20
+            }
+        }
+    }
+}
+
+ItemShopLarge {
+    item_groups {
+        levelup {
+            LevelUp {
+                cost 20
+            }
+        }
+    }
+}

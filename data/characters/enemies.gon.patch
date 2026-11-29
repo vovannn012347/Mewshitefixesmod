@@ -1,0 +1,109 @@
+SkullOoze.merge {
+    passives.merge {
+        BirdRewards {
+            statuses {
+			
+            }
+            ally_rewards {
+				//FindItemFromPool skullooze_test_skullss
+                Conditional_GoodRoll {
+					odds 15%
+					FindItemFromPool skullooze_pool
+				}
+            }
+        }
+	}
+}
+
+
+TallTumor {
+    graphics {
+        tooltip "ENEMY_TALLTUMOR_FIXED_DESC"
+    }
+	
+    passives.overwrite {
+        CounterAttack TT_Thrash
+		StatusEachTurnBegin {
+			ForceUseAbility TT_ManaBurn
+		}
+    }
+}
+
+
+Cultist {
+    properties {
+        inherit_faction true
+	}
+    passives {
+		AddHiddenTag cultist
+        FormChanger {
+			Washer {
+                passives {
+                    AddHiddenTag washer
+                }
+			}
+		}
+	}
+}
+
+
+CultistZealot {
+    properties {
+        inherit_faction true
+	}
+    passives {	
+		AddHiddenTag cultist
+        FormChanger {
+			Washer {
+                passives {
+                    AddHiddenTag washer
+                }
+			}
+		}
+	}
+}
+CultistMutant {
+    properties {
+        inherit_faction true
+	}
+    passives {
+		AddHiddenTag cultist
+        FormChanger {
+			Washer {
+                passives {
+                    AddHiddenTag washer
+                }
+			}
+		}
+	}
+}
+CultistBishop {
+    properties {
+        inherit_faction true
+	}
+    passives {
+		AddHiddenTag cultist
+        FormChanger {
+			Washer {
+                passives {
+                    AddHiddenTag washer
+                }
+			}
+		}
+	}
+}
+CultistWasher {
+    properties {
+        inherit_faction true
+	}
+    passives {
+		AddHiddenTag cultist
+        FormChanger {
+			Washer {
+                passives {
+                    AddHiddenTag washer
+                }
+			}
+		}
+	}
+}

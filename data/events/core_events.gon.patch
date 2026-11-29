@@ -1,0 +1,15 @@
+DemonicIdol {
+    main {
+        options { 
+            damage_1 {
+                good {
+                    reward {
+                        rare {
+                            get_item ThePact
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,5 @@
+//Quest_DeadGod {
+//    intro {
+//        cat_choice.overwrite choose //does not work
+//    }
+//}

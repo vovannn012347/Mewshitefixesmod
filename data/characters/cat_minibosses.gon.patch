@@ -1,0 +1,138 @@
+TankCat {
+    passives.add {
+        BossRewards {
+            rare TankSeal
+        }
+    }
+}
+
+MageCat {
+    passives.add {
+        BossRewards {
+            rare MageSeal
+        }
+    }
+}
+
+HunterCat {
+    passives.add {
+        BossRewards {
+            rare HunterSeal
+        }
+    }
+}
+
+ThiefCat {
+    passives.add {
+        BossRewards {
+            rare ThiefSeal
+        }
+    }
+}
+
+MedicCat {
+    passives.add {
+        BossRewards {
+            rare ClericSeal
+        }
+    }
+}
+
+FighterCat {
+    passives.add {
+        BossRewards {
+            rare FighterSeal
+        }
+    }
+}
+
+//collarless on general basis
+StacyMutant {
+    passives.add {
+        BossRewards {
+            rare ColorlessSeal
+        }
+    }
+}
+
+//collarless drop for completionist requirements
+ColorlessCat_Tutorial {
+    passives.add {
+        BossRewards {
+            rare ColorlessSeal
+        }
+    }
+}
+
+NecroCat {
+    passives.add {
+        BossRewards {
+            rare NecromancerSeal
+        }
+    }
+}
+
+TinkererCat {
+    passives.add {
+        BossRewards {
+            rare TinkererSeal
+        }
+    }
+}
+
+PsychicCat {
+    passives.add {
+        BossRewards {
+            rare PsychicSeal
+        }
+    }
+}
+
+DruidCat {
+    passives.add {
+        BossRewards {
+            rare DruidSeal
+        }
+    }
+}
+
+MonkCat {
+    passives.add {
+        BossRewards {
+            rare MonkSeal
+        }
+    }
+}
+
+JesterCat {
+    passives.add {
+        BossRewards {
+            rare JesterSeal
+        }
+    }
+}
+
+WhiteRabbit {
+	passives {
+        BossRewards {
+            rare WhiteRabbitPaw
+        }
+	}
+}
+
+Chupacabra {
+	passives {
+        BossRewards {
+            rare ChupacabraTongue
+        }
+	}
+}
+
+Hellspawn {
+	passives {
+        BossRewards {
+            rare HellHook
+        }
+	}
+}
+

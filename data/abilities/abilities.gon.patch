@@ -1,0 +1,277 @@
+BlindedOutBase {
+    template self_buff
+    
+    meta {
+        name "Blind self checker-applicator"
+        desc "Get blinded from outisde source checker"
+    }
+
+    graphics {
+        animation none
+    }
+    
+    cost {
+        infcantrip true
+        mana 0
+    }
+	
+    target {
+        target_mode direction
+        
+        aoe_mode custom
+		//120 degrees vision assumed
+        custom_aoe [
+                    [1, 1], [1, 0], [1,-1]
+					[2, 3], [2, 2], [2, 1], [2, 0], [2,-1], [2,-2], [2,-3]
+					[3, 4], [3, 3], [3, 2], [3, 1], [3, 0], [3,-1], [3,-2], [3,-3], [3,-4]
+					[4, 6], [4, 5], [4, 4], [4, 3], [4, 2], [4, 1], [4, 0], [4,-1], [4,-2], [4,-3], [4,-4], [4,-5], [4,-6]
+					[5, 7], [5, 6], [5, 5], [5, 4], [5, 3], [5, 2], [5, 1], [5, 0], [5,-1], [5,-2], [5,-3], [5,-4], [5,-5], [5,-6], [5,-7]
+					[6, 9], [6, 8], [6, 7], [6, 6], [6, 5], [6, 4], [6, 3], [6, 2], [6, 1], [6, 0], [6,-1], [6,-2], [6,-3], [6,-4], [6,-5], [6,-6], [6,-7], [6,-8], [6,-9]
+					[7,10], [7, 9], [7, 8], [7, 7], [7, 6], [7, 5], [7, 4], [7, 3], [7, 2], [7, 1], [7, 0], [7,-1], [7,-2], [7,-3], [7,-4], [7,-5], [7,-6], [7,-7], [7,-8], [7,-9], [7,-10]
+					[8,12], [8,11], [8,10], [8, 9], [8, 8], [8, 7], [8, 6], [8, 5], [8, 4], [8, 3], [8, 2], [8, 1], [8, 0], [8,-1], [8,-2], [8,-3], [8,-4], [8,-5], [8,-6], [8,-7], [8,-8], [8,-9], [8,-10], [8,-11], [8,-12]
+					[9,13], [9,12], [9,11], [9,10], [9, 9], [9, 8], [9, 7], [9, 6], [9, 5], [9, 4], [9, 3], [9, 2], [9, 1], [9, 0], [9,-1], [9,-2], [9,-3], [9,-4], [9,-5], [9,-6], [9,-7], [9,-8], [9,-9], [9,-10], [9,-11], [9,-12], [9,-13]
+					[10,15], [10,14], [10,13], [10,12], [10,11], [10,10], [10, 9], [10, 8], [10, 7], [10, 6], [10, 5], [10, 4], [10, 3], [10, 2], [10, 1], [10, 0], [10,-1], [10,-2], [10,-3], [10,-4], [10,-5], [10,-6], [10,-7], [10,-8], [10,-9], [10,-10], [10,-11], [10,-12], [10,-13], [10,-14], [10,-15]
+                   ]
+        
+        aoe_considers_character_size true
+        aoe_excludes_self true
+
+        //knockback_mode character_to_tile
+        restrictions must_have_line_of_sight
+        aoe_restrictions must_have_tag
+        target_requires_tag blinder
+    }
+	
+    damage_instance {
+        damage 0
+        type none
+		
+        effects {
+			ApplyToSource {
+				Blind 1
+			}
+        }
+    }
+}
+
+DropT2CopyCatInternal {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+	
+	self_damage {
+		effects {
+            Conditional_NotBoss { //handle the T-1000 cat copy
+				RemoveStatus T2CopyCatInternal
+            }
+		}
+	}
+}
+
+SelfDetonate {
+    template spell
+    chain_ability SelfDetonateHealth
+	
+    graphics {
+        particle Explosion
+        animation none
+    }
+	
+    target {
+        X_is current_shield
+        target_mode none
+        max_aoe 1
+        aoe_considers_character_size true
+    }
+	
+    damage_instance {
+        ai_base_score -999999
+        damage X
+        knockback 0
+        piercing true
+        cant_miss true
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+    }
+    splash_damage {
+        damage X
+        knockback 0
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+    }
+}
+SelfDetonateHealth {
+    template spell
+	
+    graphics {
+        particle Explosion
+        animation none
+    }
+	
+    target {
+        X_is current_health
+        target_mode none
+        max_aoe 1
+        aoe_considers_character_size true
+    }
+	
+    damage_instance {
+        ai_base_score -999999
+        damage X
+        knockback 1
+        piercing true
+        cant_miss true
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+		effects {
+			Vaporize 1
+		}
+    }
+    splash_damage {
+        damage X
+        knockback 1
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+    }
+}
+
+SelfDetonate2 {
+    template spell
+    chain_ability SelfDetonateHealth2
+	
+    graphics {
+        particle PartyExplosion
+        animation none
+    }
+	
+    target {
+        X_is current_shield
+        target_mode none
+        max_aoe 1
+        aoe_considers_character_size true
+    }
+	
+    damage_instance {
+        ai_base_score -999999
+        damage X
+        knockback 0
+        piercing true
+        cant_miss true
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+    }
+    splash_damage {
+        damage X
+        knockback 0
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+    }
+}
+SelfDetonateHealth2 {
+    template spell
+	
+    graphics {
+        particle PartyExplosion
+        animation none
+    }
+	
+    target {
+        X_is current_health
+        target_mode none
+        max_aoe 1
+        aoe_considers_character_size true
+    }
+	
+    damage_instance {
+        ai_base_score -999999
+        damage X
+        knockback 1
+        piercing true
+        cant_miss true
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+		effects {
+			Vaporize 1
+		}
+    }
+    splash_damage {
+        damage X
+        knockback 1
+        elements [
+            Fire
+            Napalm
+            Explosion
+        ]
+    }
+}
+
+elite_AbsorbantAbility { //this one is triggered automatically and not manually castable
+    template targeted_status
+
+    graphics {
+        animation none
+        particle MagicMissleBlast
+    }
+
+    target {
+        aoe_mode all
+        target_mode none
+        aoe_restrictions enemies_only
+    }
+    
+    damage_instance {
+        effects {
+			ImmediateUseAbility ManaBasedDamage5
+            ManaSteal 5
+            //ManaStealToHealth -1
+        }
+    }
+}
+
+ManaBasedDamage5 { //this one is triggered automatically and not manually castable
+    template spell
+
+    graphics {
+        animation none
+    }
+
+    target {
+        X_is current_mana
+        target_mode none
+        max_aoe 1
+        aoe_considers_character_size true
+    }
+    
+	self_damage {
+		damage "min(X, 5)"
+        type physical_spell
+        piercing true
+        cant_miss true
+	}
+	
+    damage_instance { }
+}
+

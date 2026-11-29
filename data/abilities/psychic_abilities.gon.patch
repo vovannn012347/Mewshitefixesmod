@@ -1,0 +1,139 @@
+Supernova {
+	chain_ability DropT2CopyCatInternal
+	self_damage {
+		effects {
+			//i needed something as unused source status, this fits as T-1000 expires his status on turn end anyway by default
+			//this may bug out if psychic force-casts blinding spells from the other sources but should be generally fine
+            Temporary {
+                status T2CopyCatInternal
+                stacks 1
+                turns 1
+                expires_on_end_turn true
+            }
+			TempPassiveWhileHasStatus {
+				status T2CopyCatInternal
+				AddTag blinder
+			}
+		}
+	}
+    damage_instance {
+        effects {
+			ForceUseAbility BlindedOutSupernova
+            Blind.overwrite 0 
+        }
+    }
+}
+
+BlindedOutSupernova {
+	variant_of BlindedOutBase
+	
+    damage_instance {
+        effects {
+			ApplyToSource {
+				Blind 3
+			}
+        }
+    }
+}
+
+Supernova2 {
+	chain_ability DropT2CopyCatInternal
+    
+    damage_instance {
+        effects {
+			ForceUseAbility BlindedOutSupernova
+            Blind.overwrite 0 
+        }
+    }
+}
+
+ChaosSwap {
+    meta {
+        desc "ABILITY_FIXED_CHAOSSWAP_DESC"
+    }
+	self_damage {
+        effects {
+			Conditional_BadRoll {
+                odds .33
+				ChangeTile GlitchTile
+			}
+        }
+	}
+}
+ChaosSwap2 {
+    meta {
+        desc "ABILITY_FIXED_CHAOSSWAP2_DESC"
+    }
+	self_damage {
+        effects {
+			Conditional_BadRoll {
+                odds .33
+				ChangeTile GlitchTile
+			}
+        }
+	}
+}
+
+
+Puppet {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Puppet2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Mimic {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Mimic2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+Hallucinate {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+Hallucinate2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+
+AncestralRecall {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+AncestralRecall2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}

@@ -1,0 +1,294 @@
+One {
+    desc "PASSIVE_FIXED_ONE_DESC"
+    1 {
+        passives.overwrite {
+            StatusEachTurnBegin {
+                Temporary {
+                    status DoubleCastSpell
+                    stacks 1
+                    turns 1
+                    expires_on_end_turn true
+                }
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_ONE2_DESC"
+        passives.overwrite {
+            StatusEachTurnBegin {
+                Temporary {
+                    status DoubleCastSpell
+                    stacks 1
+                    turns 1
+                    expires_on_end_turn true
+                }
+                Temporary {
+                    status FreeSpell
+                    stacks 1
+                    turns 1
+                    expires_on_end_turn true
+                }
+            }
+        }
+    }
+}
+
+Two {
+    desc "PASSIVE_FIXED_TWO_DESC"
+
+    1 {
+        passives.overwrite {
+            StatusEveryXSpellCasts {
+                stacks 2
+                Quivered 1
+            }
+            StatusOnTurnEndIfManaExact {
+                mana 2
+				DoubleStatus Quivered
+            }
+            StatusOnTurnEndIfCastNSpells {
+                spells 2
+				DoubleStatus Quivered
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_TWO2_DESC"
+        passives.overwrite {
+            StatusEveryXSpellCasts {
+                stacks 2
+                Quivered 1
+                MoveQuivered 1
+            }
+            StatusOnTurnEndIfManaExact {
+                mana 2
+
+				DoubleStatus Quivered
+				DoubleStatus MoveQuivered
+            }
+            StatusOnTurnEndIfCastNSpells {
+                spells 2
+
+				DoubleStatus Quivered
+				DoubleStatus MoveQuivered
+            }
+        }
+    }
+}
+
+Four {
+    desc "PASSIVE_FIXED_FOUR_DESC"
+
+    1 {
+        passives.overwrite {
+            StatusEveryXSpellCasts {
+                stacks 4
+
+                IntelligenceUp 1
+                SpellDamageUp 1
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_FOUR2_DESC"
+        passives.overwrite {
+            StatusEveryXSpellCasts {
+                stacks 4
+
+                IntelligenceUp 1
+                SpellDamageUp 1
+                KineticSpikes 1
+                DivineShield 1
+            }
+        }
+    }
+}
+
+
+Five {
+    desc "PASSIVE_FIXED_FIVE_DESC"
+
+    1 {
+        passives.overwrite {
+            StatusEveryXSpellCasts {
+                stacks 5
+
+                Shield 5
+                Temporary {
+                    status KineticSpikes
+                    stacks 5
+                    turns 1
+                    expires_on_end_turn true
+                }
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_FIVE2_DESC"
+        passives.overwrite {
+            StatusEveryXSpellCasts {
+                stacks 5
+
+                Shield 5
+                HealthGain 5
+                Temporary {
+                    status KineticSpikes
+                    stacks 5
+                    turns 1
+                    expires_on_end_turn true
+                }
+                Temporary {
+                    status DamageUp
+                    stacks 5
+                    turns 1
+                    expires_on_end_turn true
+                }
+            }
+        }
+    }
+}
+
+Overload {
+	desc "PASSIVE_FIXED_OVERLOAD_DESC"
+    1 {
+        passives.append  {
+			FreezePiercing 1
+			AddCritMultiplier 50%
+			//ManaCostReduction -5
+            ElementalManaCostReduction {
+                element [Fire Ice Electric Earth Wind Water Grass Holy Gravity]
+                reduction -5
+            }						
+			
+            ManaCostReductionTagged {
+                tag summon
+                reduction -5
+            }
+            MinimumTech 1
+			AddPassivesToSummonAbilityMinions {
+				AllStatsUp 4
+			}
+			
+			DamageNeighborTilesWhenCastSpell.merge {
+				fire {
+					damage 5
+					effects {
+						MagicWeakness 1
+					}
+				}
+				ice {
+					damage 5
+					effects {
+						MagicWeakness 1
+					}
+				}
+				lightning {
+					damage 5
+					effects {
+						MagicWeakness 1
+					}
+				}
+			}
+			
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			
+			AmplifyStatus Freeze
+			AmplifyStatus Freeze
+
+			AmplifyStatus Stun
+			AmplifyStatus Stun
+			
+			AmplifyStatus Blind
+			AmplifyStatus Blind
+			
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			
+			AmplifyStatus Bleed
+			
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_OVERLOAD2_DESC"
+        passives.append {
+            FreezePiercing 1
+			AddCritMultiplier 100%
+			//ManaCostReduction -10
+            ElementalManaCostReduction {
+                element [Fire Ice Electric Earth Wind Water Grass Holy Gravity]
+                reduction -10
+            }
+            ManaCostReductionTagged {
+                tag summon
+                reduction -10
+            }
+            MinimumTech 2
+			AddPassivesToSummonAbilityMinions {
+				AllStatsUp 8
+			}
+			DamageNeighborTilesWhenCastSpell.merge {
+				triattack {
+					damage 10
+					effects {
+						MagicWeakness 1
+					}
+				}
+			}
+			
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			AmplifyStatus Burn
+			
+			AmplifyStatus Freeze
+			AmplifyStatus Freeze
+			AmplifyStatus Freeze
+
+			AmplifyStatus Stun
+			AmplifyStatus Stun
+			AmplifyStatus Stun
+			
+			AmplifyStatus Blind
+			AmplifyStatus Blind
+			AmplifyStatus Blind
+			AmplifyStatus Blind
+			
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			AmplifyStatus Poison
+			
+			AmplifyStatus Bleed
+			AmplifyStatus Bleed
+			
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+			AmplifyStatus Slow
+        }
+    }
+}

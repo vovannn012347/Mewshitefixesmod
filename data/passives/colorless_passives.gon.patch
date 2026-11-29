@@ -1,0 +1,157 @@
+LateBloomer {
+    2 {
+        desc "PASSIVE_FIXED_LATEBLOOMER2_DESC"
+        passives {
+            LateBloomer.append {
+				StatusEachTurnEnd {
+					AllStatsUp 3
+				}
+            }
+        }
+    }
+}
+
+
+FightersSoul {
+    2 {
+        desc "PASSIVE_FIXED_FIGHTERSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Fighter
+            UpgradeLevelUpClassPassives Fighter
+        }
+    }
+}
+
+HuntersSoul {
+    2 {
+        desc "PASSIVE_FIXED_HUNTERSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Hunter
+            UpgradeLevelUpClassPassives Hunter
+        }
+    }
+}
+
+MagesSoul {
+    2 {
+        desc "PASSIVE_FIXED_MAGESOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Mage
+            UpgradeLevelUpClassPassives Mage
+        }
+    }
+}
+
+ClericsSoul {
+    2 {
+        desc "PASSIVE_FIXED_CLERICSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Medic
+            UpgradeLevelUpClassPassives Medic
+        }
+    }
+}
+
+TanksSoul {
+    2 {
+        desc "PASSIVE_FIXED_TANKSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Tank
+            UpgradeLevelUpClassPassives Tank
+        }
+    }
+}
+
+ThiefsSoul {
+    2 {
+        desc "PASSIVE_FIXED_THIEFSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Thief
+            UpgradeLevelUpClassPassives Thief
+        }
+    }
+}
+
+MonksSoul {
+    2 {
+        desc "PASSIVE_FIXED_MONKSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Monk
+            UpgradeLevelUpClassPassives Monk
+        }
+    }
+}
+
+ButchersSoul {
+    2 {
+        desc "PASSIVE_FIXED_BUTCHERSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Butcher
+            UpgradeLevelUpClassPassives Butcher
+        }
+    }
+}
+
+DruidsSoul {
+    2 {
+        desc "PASSIVE_FIXED_DRUIDSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Druid
+            UpgradeLevelUpClassPassives Druid
+        }
+    }
+}
+
+TinkerersSoul {
+    2 {
+        desc "PASSIVE_FIXED_TINKERERSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Tinkerer
+            UpgradeLevelUpClassPassives Tinkerer
+        }
+    }
+}
+
+NecromancersSoul {
+    2 {
+        desc "PASSIVE_FIXED_NECROMANCERSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Necromancer
+            UpgradeLevelUpClassPassives Necromancer
+        }
+    }
+}
+
+PsychicsSoul {
+    2 {
+        desc "PASSIVE_FIXED_PSYCHICSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Psychic
+            UpgradeLevelUpClassPassives Psychic
+        }
+    }
+}
+
+
+JestersSoul {
+    2 {
+        desc "PASSIVE_FIXED_JESTERSSOUL2_DESC"
+
+        passives {
+            UpgradeLevelUpClassActives Jester
+            UpgradeLevelUpClassPassives Jester
+        }
+    }
+}

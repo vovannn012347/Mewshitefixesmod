@@ -1,0 +1,103 @@
+Metronome {
+	chain_ability DropT2CopyCatInternal
+    meta {
+        desc "ABILITY_FIXED_METRONOME_DESC"
+    }
+	
+    cost {
+		manacost_cant_be_zero false
+        mana 3
+    }
+
+	self_damage {
+		effects {
+            Temporary {
+                status T2CopyCatInternal
+                stacks 1
+                turns 1
+                expires_on_end_turn true
+            }
+			TempPassiveWhileHasStatus {
+				status T2CopyCatInternal
+				AllyDamageReduction 0
+			}
+		}
+	} 
+}
+Metronome2 {
+	chain_ability DropT2CopyCatInternal
+    
+    meta {
+        desc "ABILITY_FIXED_METRONOME2_DESC"
+    }
+    cost {
+		manacost_cant_be_zero false
+        mana 3
+    }
+}
+
+CounterspellPlayer {
+    template self_buff
+	
+    meta {
+        name "EABILITY_COUNTERSPELL_NAME"
+        desc "EABILITY_COUNTERSPELL_DESC"
+        class Colorless
+        type_icon "misc"
+        animate_name false
+        ability_icon Counterspell
+    }
+
+    cost {
+        mana 8
+        cantrip true
+    }
+    
+    damage_instance {
+        effects {
+            Temporary {
+                status Counterspell
+                stacks 1
+                turns 1
+                expires_on_begin_turn true
+            }
+        }
+    }
+}
+CounterspellPlayer2 {
+    variant_of CounterspellPlayer
+    cost {
+        mana 4
+    }
+}
+
+
+PlayDead {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+PlayDead2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+
+PathOfTheVoid {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+PathOfTheVoid2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}

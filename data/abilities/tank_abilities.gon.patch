@@ -1,0 +1,63 @@
+BigRock {
+    template lobbed_attack
+
+    meta {
+        name "ABILITY_BIGROCK_NAME"
+        desc "ABILITY_BIGROCK_DESC"
+        class Tank
+        type_icon "melee"
+        icon_shell_frame damage
+    }
+    
+    graphics {
+        projectile Boulder
+        animation shoot
+        projectile source_weapon
+    }
+
+    cost {
+        infcantrip true
+        mana 7
+    }
+    
+    target {
+        min_range 1
+        max_range 1
+        max_aoe 0
+
+        range_excludes_blocking false
+        restrictions none
+        aoe_restrictions none
+    }
+
+    spawn.overwrite {
+	
+    }
+
+    damage_instance {
+        damage 5+bonus_melee_ability_damage
+        type melee
+        force_no_contact true
+        makes_contact false
+        cant_miss true
+        knockback 1
+		
+        effects {
+            CorpseVaporizer 1 
+            BounceObject Boulder
+        }
+    }
+}
+BigRock2 {
+    variant_of BigRock
+
+    meta {
+        desc "ABILITY_BIGROCK2_DESC"
+    }
+
+    damage_instance {
+        effects {
+            Stun 1
+        }
+    }
+}

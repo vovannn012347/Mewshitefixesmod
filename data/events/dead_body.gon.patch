@@ -1,0 +1,15 @@
+OminousSign {
+    main {
+        options {
+            loot {
+                good {
+                    reward {
+                        rare {
+                            get_item Stickman
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

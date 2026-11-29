@@ -1,0 +1,6 @@
+{
+	"title":"Fix items (and drops)",
+	"description":"Fixes multiple items like monk`s empty hand not giving permanent constitution or tatoos not counting as empty slot, slightly changes joker card behavior. Also fixes numerous item drops (bss drops and etc stuff not being dropepd anywhere). Also makes hunter 1% greenier (cumulatively).",
+	"author":"Vovikusus",
+	"version":"1.0.4"
+}

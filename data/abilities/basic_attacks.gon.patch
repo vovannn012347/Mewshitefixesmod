@@ -1,0 +1,32 @@
+BasicMagicShortRanged {
+    damage_instance {
+        damage 5+bonus_ranged_damage/2+bonus_basic_spell_damage/2+((int-5)*.5)
+    }
+}
+
+BasicMetronome {
+	self_damage {
+		effects {
+            Temporary {
+                status T2CopyCatInternal
+                stacks 1
+                turns 1
+                expires_on_end_turn true
+            }
+			TempPassiveWhileHasStatus {
+				status T2CopyCatInternal
+				AllyDamageReduction 0
+			}
+		}
+	} 
+	
+    damage_instance {
+        effects.append {
+			ApplyToSource {
+				Conditional_NotBoss {
+					RemoveStatus T2CopyCatInternal
+				}
+			}
+        }
+    }
+}
