@@ -44,7 +44,7 @@ JohnnyCryOne {
     }
 	
     bonus_passives {
-        XIsLivingCharactersWithTag washer
+        XIsLivingAlliesWithTag washer //count only washers on Johnny's side
     }
 
     damage_instance {
@@ -70,7 +70,7 @@ JohnnyCryTwo {
     }
 	
     bonus_passives {
-        XIsLivingCharactersWithTag washer
+        XIsLivingAlliesWithTag washer //count only washers on Johnny's side
     }
 
     damage_instance {
@@ -120,6 +120,7 @@ JohnnyCriesForWashers {
 
     spawn {
         object CultistWasher
+        faction self //washers join whoever controls Johnny
     }
 
     damage_instance {
@@ -145,7 +146,7 @@ JohnnyBoostsWashers {
 		max_targets 2
 
         aoe_excludes_self true
-        aoe_restrictions must_have_tag
+        aoe_restrictions [must_have_tag allies_only] //boost only Johnny's own cultists
         target_requires_tag cultist
     }
 
@@ -158,3 +159,4 @@ JohnnyBoostsWashers {
         }
     }
 }
+
