@@ -20,3 +20,20 @@ BrainInAJar {
 		}
 	}
 }
+
+//threshold: 25% max health or 5, whichever is higher
+RisingSunBandana {
+	desc "ARMOR_FIXED_RISINGSUNBANDANA_DESC"
+
+	passives.overwrite {
+		PassiveAtHealthThreshold {
+			threshold "max(X*.25, 5)"
+			mode less_or_equal
+
+			passives {
+				ExtraMovePoints 1
+				DamageUp 3
+			}
+		}
+	}
+}
