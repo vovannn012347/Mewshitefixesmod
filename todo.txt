@@ -1,0 +1,140 @@
++-fix jonny cultists faction when jonny enslaved
+ -make ability a castable conditional spawn ability with targeting to make faction be inherited
+-fix spinnerete spawns not inheriting faction
+ -make ability a castable conditional spawn ability with targeting to make faction be inherited
+-recalculate stats of bosses to go on par with 
+
+-disease disorders make heal conditions match description
+ -The Common Cold - heal condition is every round
+ -The Flu - heal condition is every round
+ -Pox - heal condition is every round
+ -Infestation - activate at the start of turn instead of at the end
+ -Ebola - heal condition is every round
+ -Covid - heal condition is every round
+
+-upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
+-rework blaster, mega blaster and robotic arm to use aux instead of status
+
+-nisshoki bandana: change the switch to (25% or 5 flat) health
+-Acute Stress Reaction: Fight: change the switch to (25% or 5 flat) health
+-Acute Stress Reaction: Flight: same
+ 
+-add food change to poison food when affected by poison
+-add counterspell to the correct pool... ? should i add it? it does not have cat animations, will test first
+-create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
+-cumulative blast -> physical_spell
+-change tracy`s special item to be super rare MOST of the times (seriously, never bought it, it does not even work that way)
+-give liquid metal-equipped cat a liquid metal dodge
+-fix soul claw (change uses max to over infinity, 
+ -at the end of combat reset to 9 + log (durability-9)
+ -at the end of the turn substract 1 from durability if above 9
+-add 1 health to 0/0 health enemies
+-fix ocarina music not triggering music passives (actually not feasible, music passives trigger of cat`s abilities only)
+-change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2
+
+-add push ability to psychic standart pool
+-add elemental attacks to mage starting attack pool (mage attack but elemental type)
+-grow head - increase head size cumulatively
+
+-jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
+
+-make a wish - add small chance to do add stat permanently and do not state it
+-path of (someone) ability - make a non-permanent ability at slot 5, like path of the void
+
+-update the absorbent to be less annoying (cast it only on non-allied faction)
+ -unify absorbent and suck stone in effect and shift it to start of respective unit turn
+ -enemies from core should retain their abilities
+ 
+-unify elite buffs with respective passives
+ -higher level elite buffs mimic the upgraded passives
+ 
+-increase prices for a rare candy to a level of rare items
+-increase food stock amount in tracy shop(one food stock is small second food stock is large) like really, 10 food is nothing at industrial-grade of 100+ cats
+-add poison food change when affected by poison
+-add counterspell to the colorless pool (mics, rare)
+
+-Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
+-Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
+-Zapphauser and Flushmaster no longer spawn gibs.
+-Dr. Mangler now play enrage animation when Mangler's Monster dies.
+-Zapphauser, Flushmaster, Bumblefoot, Dust Devil, Hitler 2 and Guillotina's Head add spawning-in animations.
+-The following enemies add spawning-in animations: Baby Deathworm, Butt Zombie, Bramble Baby, Diggy Worm, Grave Worm, Herald, Hangenbot, Tatters, Copbot, Schutzbot, Dr. Ditto and Death Worm.
+-The Gorger update damage as infinity.
+-When visiting Steven, play intro jingle to his theme
+-The Path's boss intro jingle restore.
+-Add a new(old) song selectable through the developer console, caves_old
+
+unga bunga:
+ change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
+
+
+-recalculate boss/enemy abilities to scale with stats (str/dex/int/...) instead of flat damage
+ -why: most of these units have all-5 stats and abilities with SET damage, so stat debuffs (weakness, str/dex/int down) do nothing to them
+ -scaling vars used by vanilla: bonus_melee_damage / bonus_melee_ability_damage (str), bonus_ranged_damage (dex), bonus_basic_spell_damage (int), or raw str/dex/int
+ -list = hostile units whose own abilities (attack, spells, reactions, deathrattles, all forms) have flat damage; spawn abilities skipped (their damage 5 is only AI value)
+ -format: unit (internal name) [stats]: ability flat_damage
+ -instakills (99+) listed separately, probably keep as is
+ -checked: damage done through DoDamage effects is negligible (1 case, a 1-dmg splash on an already scaling attack)
+ -Bosses:
+  -Crater Maker (AlienBeast) [str9 dex9 con9 int9 spe9 cha9]: AlienBeastScream 10  | instakill: AlienBeastEat 99999
+  -Hitler (Hitler) [all 5]: HitlerNuke 50
+  -Dreadnoughtus (MegaDinoLeg) [all 5]: MD_LegReturn 3
+  -Moon Hand (MoonHand) [all 5]: MoonHandDrop 1, MoonHandDrop_Deathrattle 1, MoonHandThrow 1  | instakill: MoonHandMegaSqueeze 999
+  -Nubs (Nubs) [str5 dex8 con5 int5 spe5 cha5]: NubsNuke 50
+  -Ornstein (Ornstein) [str4 dex5 con5 int5 spe5 cha5]: YeetTowardsBuddy 1
+  -Throbbing King (Simon) [all 5]: SimonSays_ComeHere 15, SimonSays_GoAway 15, SimonSays_Scatter 15
+  -Ultra Ornstein (UltraOrnstein) [str4 dex5 con5 int5 spe7 cha5]: XLightning 2
+  -Wall of Cats (WallOfCats_Mouth) [all 5]: WallBlow 2
+  -Wizard (Wizard) [all 5]: WizBlizzard 3, WizFlamethrower 3, WizStorm 3
+  -Guillotina (Guillotina1) [str5 dex5 con5 int5 spe4 cha5]: TinaSpit 1, TinaSpit2 1
+  -Guillotina (Guillotina2Head) [str4 dex5 con5 int5 spe8 cha5]: GuillotinaTossCollide 1, YeetTowardsBuddy 1
+  -The Father (MegaGuppy) [all 5]: MegaGuppy_SlamLeft 0/5, MegaGuppy_SlamRight 0/5
+  -The Child (TheChild) [all 5]: TheChild_ReleaseBeams 10, TheChild_Wrath 12
+  -The Destroyer (TheDestroyer) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16  | instakill: DestroyerThrowShield 99
+  -TheDestroyer2 (TheDestroyer2) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16  | instakill: DestroyerThrowShield 99
+  -Pyrophina (Pyrophina) [all 5]: PyrophinaSoloCatThrow 2, PyrophinaSoloEarthquakeStomp 1, PyrophinaSoloFlamethrower 1
+  -Pyrophina (PyrophinaVS) [all 5]: PyrophinaVSEarthquakeStomp 5, PyrophinaVSFlamethrower 5
+  -Soahc (Chaos) [str8 dex8 con8 int8 spe8 cha8]: SpreadX 8
+  -Robo-Draven's Crow (DruidCrow_Terminator) [all 5]: DCAeroblast 1
+  -Robo-Lucy (MageCat_Terminator) [all 5]: MCBlizzard 3, MCFlamethrower 3, MCStorm 3
+  -Robo-Chan Hung (MonkCat_Terminator) [all 5]: MCHadouken 8
+  -Robo-Alice (PsychicCat_Terminator) [all 5]: PsychicChoke_Enemy 2
+  -Robo-Dack (ThiefCat_Terminator) [all 5]: THC_PoisonSwat 1
+  -Throbbing King (ThrobbingKing) [all 5]: TKNG_GoAway 16, TKNG_Kneel 16, TKNG_Roulette 16, TKNG_Spread 16
+ -Minibosses:
+  -Gambit (Gambit) [str4 dex5 con5 int5 spe5 cha5 luc10]: D6Fizzle 6, D6Laser 5, D6Quake 5, D6Storm 5, D6Wrath 10
+  -Frostbiter (IceElemental) [all 5]: IceElementalBreath 5, IceElementalSpikes 5
+  -Zapphauser (LightningElemental) [str5 dex5 con3 int5 spe20 cha5]: LEBurst 2, LEReturn 5/5
+  -The Bloat (TheBloat) [all 5]: BloatFrontLaser 5, BloatLeap 4, BloatSideLaser 5
+  -Wolma Rocksnow (CaveCatMom) [all 5]: CaveMom_TossDad 1, CaveMom_TossElsewhere 1
+  -Draven's Crow (DruidCrow) [all 5]: DCAeroblast 1
+  -Paraisaria (InfestedDuo) [str5 dex5 con5 int5 spe1 cha5 luc5]: IDBrambleShot 2
+  -Lucy (MageCat) [all 5]: MCBlizzard 3, MCFlamethrower 3, MCStorm 3
+  -Chan Hung (MonkCat) [all 5]: MCHadouken 8
+  -Alice (PsychicCat) [all 5]: PsychicChoke_Enemy 2
+  -Stacy Mutant (StacyMutant) [all 5]: SM_MagicMissile 3
+  -Dack (ThiefCat) [all 5]: THC_PoisonSwat 1
+ -Enemies:
+  -Megasaucer (BigUFO) [all 5]: UFO_BigExplode 7
+  -Bomb Fly (BombFly) [str3 dex5 con5 int5 spe5 cha5]: BombFlyExplode 10
+  -Brain Drain (BrainDrain) [str3 dex3 con3 int3 spe3 cha3]: BrainDrainMagicMissile 3
+  -Cloaked Demon (CloakedDemon) [all 5]: TwistingFlames 4
+  -Cultist (Cultist) [all 5]: BBCut 1, BBExplode 7
+  -CultistBishop (CultistBishop) [all 5]: BBCut 1
+  -CultistMutant (CultistMutant) [all 5]: BBCut 1
+  -CultistWasher (CultistWasher) [all 5]: BBCut 1
+  -CultistZealot (CultistZealot) [all 5]: BBCut 1
+  -Fetus Gusher (FetusGusher) [all 5]: FetusGush 1
+  -Gamete (Gamete) [all 5]: GametePop 1
+  -Gasper (Gasper) [all 5]: ToxExplode 5
+  -Gasser (Gasser) [all 5]: GasserExplode 5
+  -G-Alien (GreyAlien) [all 5]: GA_PrimeExplode 7
+  -Mega Mutant (MegaMutant) [all 5]: MM_Quake 2
+  -Großerbot (TallBot) [all 5]: TallBotRocket 8
+  -Schpidenbot (Invader) [str3 dex5 con5 int5 spe5 cha5]: InvaderExplode 5
+  -Angelic Cat (AngelicCat) [str6 dex5 con5 int5 spe5 cha5 luc5]: AngelcatWind 3
+  -Atomic Kitten (AtomicKitten) [str3 dex5 con5 int5 spe5 cha5 luc5]: BoomerCatExplode 5
+  -Boomer (BoomerCat) [str4 dex5 con5 int5 spe5 cha5 luc5]: BoomerCatExplode 5
+  -Cancer Cat (CancerCat) [all 5]: CancerExplode 5
+  -Cat Cultist (CatCultist) [str2 dex5 con5 int5 spe5 cha5 luc5]: CultistCut 1
+  -Zombie Cat (ZombieCat) [str7 dex5 con9 int1 spe3 cha5 luc5]: ZombieFeast 10
