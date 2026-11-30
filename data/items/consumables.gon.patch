@@ -1,8 +1,4 @@
 JokerCardUsed {
-    dont_destroy_on_0 true
-}
-
-JokerCardUsed {
     name "ITEM_JOKERCARD_NAME"
     desc "ITEM_JAROFNOTHING_DESC"
     rarity common
