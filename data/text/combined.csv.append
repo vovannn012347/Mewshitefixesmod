@@ -302,3 +302,4 @@ Contra-ataca com um ataque giratório ao sofrer dano.","Вытягивает д�
 피해를 받으면 회전 공격으로 반격합니다.","自身のターン開始時に敵から最大5マナを吸収し、吸収したマナ量に等しいダメージを与える。
 ダメージを受けると回転攻撃で反撃する。","在自身回合开始时从敌人身上吸取最多5点法力，并造成等同于所吸取法力量的伤害。
 受到伤害时，会以旋转攻击进行反击。"
+"DISORDER_FIXED_BORROWEDTIME_DESC","+50% dodge chance. Doomed 3. Take 2 extra turns each round.","","+50 % de probabilidad de esquiva. 3 de condenación. Juega 2 turnos adicionales cada ronda.","Chances d'esquive&nbsp;+50&nbsp;%. Damnation&nbsp;+3. Jouez 2&nbsp;tours supplémentaires à chaque manche.","+50&nbsp;% Ausweichchance. Todesurteil&nbsp;3. Erhalte jede Runde 2&nbsp;zusätzliche Züge.","+50% probabilità di schivata. Condanna 3. Ottieni 2 turni extra ogni round.","+50% de chance de esquiva. Ruína 3. Jogue 2 turnos extras a cada rodada.","+50% к шансу уклонения. Обречённость 3. Получает 2 дополнительных хода каждый раунд.","회피 확률 +50%. 파멸 3. 매 라운드 추가 턴을 2회 얻습니다.","回避率+50%。破滅3。毎ラウンド追加ターンを2回得る。","闪避几率+50%。厄运3。每轮额外获得2个回合。"
