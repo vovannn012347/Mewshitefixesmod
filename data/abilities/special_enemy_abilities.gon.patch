@@ -160,3 +160,45 @@ JohnnyBoostsWashers {
     }
 }
 
+
+//=== Spinnerette: spiderlings are real spawns now, so they take the caster's faction ===
+QueenMinis.overwrite {
+    template spawn
+
+    meta {
+        name "EABILITY_SPAWNSPIDERLING_NAME"
+    }
+
+    tags [summon]
+
+    graphics {
+        projectile BabySpider
+        use_rotation false
+        animation web
+        lob true
+    }
+
+    target {
+        target_mode tile
+        min_range 1
+        max_range 3
+
+        max_aoe 0
+        max_targets 2
+        multihit 2
+        stagger_multihit_targets true
+
+        range_excludes_blocking true
+        aoe_restrictions [exclude_blocking]
+    }
+
+    spawn {
+        object TinySpider
+        faction self
+    }
+
+    damage_instance {
+        ai_base_score 10
+        custom_additional_ai_weight tile_close_to_enemy
+    }
+}
