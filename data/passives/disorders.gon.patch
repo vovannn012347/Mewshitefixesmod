@@ -85,13 +85,12 @@ Infestation {
 }
 
 //=== Borrowed Time: +2 extra turns every round (Doomed ticks at end of each turn, so doom comes fast) ===
+//ExtraDispersedTurns: plain passive, extra turns spread through the round (vanilla: Mad elite buff)
 BorrowedTime {
     desc "DISORDER_FIXED_BORROWEDTIME_DESC"
 
     passives {
-        StatusEachRoundBegin {
-            TakeExtraTurn 2
-        }
+        ExtraDispersedTurns 2
     }
 }
 
