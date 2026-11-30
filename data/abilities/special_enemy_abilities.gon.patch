@@ -203,7 +203,7 @@ QueenMinis.overwrite {
     }
 }
 
-//revenge-only: fired by SpiderQueen's AbilityReaction, not used by her AI patterns
+//revenge-only: fired by SpiderQueen's StatusOnTookDamage (every hit), not used by her AI patterns
 SpiderQueen_RevengeSpawn {
     template spawn
 

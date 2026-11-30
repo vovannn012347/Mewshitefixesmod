@@ -25,7 +25,7 @@ BungaThrone {
 
 //=== Spinnerette: on-damage spiderlings follow her faction ===
 //vanilla SpawnThingOnDamage spawns TinySpider with its own (enemy) faction, even when she's enslaved.
-//Replaced by a revenge reaction that casts a listed spawn ability (same pattern as Chubs/Nubs ImmediateAbilityReaction).
+//Replaced by a per-hit trigger that instantly casts a listed spawn ability with faction self.
 SpiderQueen {
     abilities {
         spells.append [
@@ -38,9 +38,12 @@ SpiderQueen {
         SpawnThingOnDamage.overwrite {
         }
 
-        AbilityReaction {
-            ability SpiderQueen_RevengeSpawn
-            chance 50%
+        //every hit: 50% good roll on her own luck, spawned instantly (like Crown of Horns)
+        StatusOnTookDamage {
+            Conditional_GoodRoll {
+                odds .5
+                ImmediateUseAbility_Instant SpiderQueen_RevengeSpawn
+            }
         }
     }
 }
