@@ -1,0 +1,12 @@
+//=== EXPERIMENT: does a pickup react to the Poison STATUS? ===
+//if Food turns into PoisonFood when something applies Poison to its tile/AOE, no ability needs a Poison element.
+//(vanilla precedent: TransformOnStatusThreshold on a druid friend, status AllStatsUp threshold 5 -> Moth)
+Food {
+    passives {
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object PoisonFood
+        }
+    }
+}
