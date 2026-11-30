@@ -1,0 +1,67 @@
+//=== Diseases: cure roll at the end of every round (matches the vanilla descriptions) ===
+
+CommonCold {
+    passives {
+        StatusOnBattleEnd.overwrite {
+        }
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 30%
+                disease CommonCold
+            }
+        }
+    }
+}
+
+Flu {
+    passives {
+        StatusOnBattleEnd.overwrite {
+        }
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 20%
+                disease Flu
+            }
+        }
+    }
+}
+
+Pox {
+    passives {
+        StatusOnBattleEnd.overwrite {
+        }
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 5%
+                disease Pox
+            }
+        }
+    }
+}
+
+Ebola {
+    passives {
+        StatusOnBattleEnd.overwrite {
+        }
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 5%
+                disease Ebola
+            }
+        }
+    }
+}
+
+Covid {
+    passives {
+        StatusOnBattleEnd.overwrite {
+        }
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 15%
+                disease Covid
+                can_apply_to_anything true
+            }
+        }
+    }
+}
