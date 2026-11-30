@@ -65,3 +65,21 @@ Covid {
         }
     }
 }
+
+//=== Infestation: spawn at the START of the turn (vanilla SpawnEachTurn fires at the end) ===
+//full overwrite here: vanilla has SpawnEachTurn twice, so SpawnEachTurn.overwrite {} can't target both
+//luck: maggot is a good roll, flea is a bad roll (same polarity as vanilla "good false")
+Infestation {
+    passives.overwrite {
+        StatusEachTurnBegin {
+            Conditional_GoodRoll {
+                odds .5
+                ForceUseAbility Infestation_SpawnMaggot
+            }
+            Conditional_BadRoll {
+                odds .15
+                ForceUseAbility Infestation_SpawnFlea
+            }
+        }
+    }
+}

@@ -1,0 +1,57 @@
+//force-cast by the Infestation disorder at the start of the turn
+
+Infestation_SpawnMaggot {
+    template spawn
+
+    tags [summon]
+
+    graphics {
+        animation none
+        lob true
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode random_tile
+        min_range 1
+        max_range 2
+        max_aoe 0
+        aoe_restrictions [exclude_blocking]
+    }
+
+    spawn {
+        object CharmedMaggot
+        faction self
+    }
+}
+
+Infestation_SpawnFlea {
+    template spawn
+
+    graphics {
+        animation none
+        lob true
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode random_tile
+        min_range 1
+        max_range 2
+        max_aoe 0
+        aoe_restrictions [exclude_blocking]
+    }
+
+    spawn {
+        object Flea
+        faction default //flea keeps its own (enemy) faction, like vanilla
+    }
+}
