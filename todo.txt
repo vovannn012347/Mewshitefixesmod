@@ -68,20 +68,21 @@ unga bunga:
  change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
 
 
--recalculate boss/enemy abilities to scale with stats (str/dex/int/...) instead of flat damage
+-recalculate boss/enemy abilities to scale with stats instead of flat damage
  -why: most of these units have all-5 stats and abilities with SET damage, so stat debuffs (weakness, str/dex/int down) do nothing to them
- -scaling vars used by vanilla: bonus_melee_damage / bonus_melee_ability_damage (str), bonus_ranged_damage (dex), bonus_basic_spell_damage (int), or raw str/dex/int
- -list = hostile units whose own abilities (attack, spells, reactions, deathrattles, all forms) have flat damage; spawn abilities skipped (their damage 5 is only AI value)
+ -scaling rules (same as vanilla attacks):
+  -melee: strength directly (bonus_melee_damage / bonus_melee_ability_damage)
+  -ranged: dex/2 (bonus_ranged_damage)
+  -magic: intelligence (vanilla mage attacks: bonus_basic_spell_damage + (int-5)*.5; this mod's mage basic attack: 5 + bonus_ranged_damage/2 + bonus_basic_spell_damage/2 + (int-5)*.5)
+  -spawn/throw abilities that hit (throw rock etc.): strength
+ -skip: instakills (99+), unused units/abilities, minimal 1-dmg self-harm
  -format: unit (internal name) [stats]: ability flat_damage
- -instakills (99+) listed separately, probably keep as is
- -checked: damage done through DoDamage effects is negligible (1 case, a 1-dmg splash on an already scaling attack)
  -Bosses:
-  -Crater Maker (AlienBeast) [str9 dex9 con9 int9 spe9 cha9]: AlienBeastScream 10  | instakill: AlienBeastEat 99999
+  -Crater Maker (AlienBeast) [str9 dex9 con9 int9 spe9 cha9]: AlienBeastScream 10
   -Hitler (Hitler) [all 5]: HitlerNuke 50
   -Dreadnoughtus (MegaDinoLeg) [all 5]: MD_LegReturn 3
-  -Moon Hand (MoonHand) [all 5]: MoonHandDrop 1, MoonHandDrop_Deathrattle 1, MoonHandThrow 1  | instakill: MoonHandMegaSqueeze 999
+  -Moon Hand (MoonHand) [all 5]: MoonHandDrop 1, MoonHandDrop_Deathrattle 1, MoonHandThrow 1
   -Nubs (Nubs) [str5 dex8 con5 int5 spe5 cha5]: NubsNuke 50
-  -Ornstein (Ornstein) [str4 dex5 con5 int5 spe5 cha5]: YeetTowardsBuddy 1
   -Throbbing King (Simon) [all 5]: SimonSays_ComeHere 15, SimonSays_GoAway 15, SimonSays_Scatter 15
   -Ultra Ornstein (UltraOrnstein) [str4 dex5 con5 int5 spe7 cha5]: XLightning 2
   -Wall of Cats (WallOfCats_Mouth) [all 5]: WallBlow 2
@@ -90,8 +91,8 @@ unga bunga:
   -Guillotina (Guillotina2Head) [str4 dex5 con5 int5 spe8 cha5]: GuillotinaTossCollide 1, YeetTowardsBuddy 1
   -The Father (MegaGuppy) [all 5]: MegaGuppy_SlamLeft 0/5, MegaGuppy_SlamRight 0/5
   -The Child (TheChild) [all 5]: TheChild_ReleaseBeams 10, TheChild_Wrath 12
-  -The Destroyer (TheDestroyer) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16  | instakill: DestroyerThrowShield 99
-  -TheDestroyer2 (TheDestroyer2) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16  | instakill: DestroyerThrowShield 99
+  -The Destroyer (TheDestroyer) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16
+  -TheDestroyer2 (TheDestroyer2) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16
   -Pyrophina (Pyrophina) [all 5]: PyrophinaSoloCatThrow 2, PyrophinaSoloEarthquakeStomp 1, PyrophinaSoloFlamethrower 1
   -Pyrophina (PyrophinaVS) [all 5]: PyrophinaVSEarthquakeStomp 5, PyrophinaVSFlamethrower 5
   -Soahc (Chaos) [str8 dex8 con8 int8 spe8 cha8]: SpreadX 8
@@ -99,7 +100,7 @@ unga bunga:
   -Robo-Lucy (MageCat_Terminator) [all 5]: MCBlizzard 3, MCFlamethrower 3, MCStorm 3
   -Robo-Chan Hung (MonkCat_Terminator) [all 5]: MCHadouken 8
   -Robo-Alice (PsychicCat_Terminator) [all 5]: PsychicChoke_Enemy 2
-  -Robo-Dack (ThiefCat_Terminator) [all 5]: THC_PoisonSwat 1
+  -Robo-Dack (ThiefCat_Terminator) [all 5]: THC_PoisonSwat 1  (check: unused, or a nightshade-like thief ability?)
   -Throbbing King (ThrobbingKing) [all 5]: TKNG_GoAway 16, TKNG_Kneel 16, TKNG_Roulette 16, TKNG_Spread 16
  -Minibosses:
   -Gambit (Gambit) [str4 dex5 con5 int5 spe5 cha5 luc10]: D6Fizzle 6, D6Laser 5, D6Quake 5, D6Storm 5, D6Wrath 10
@@ -113,17 +114,13 @@ unga bunga:
   -Chan Hung (MonkCat) [all 5]: MCHadouken 8
   -Alice (PsychicCat) [all 5]: PsychicChoke_Enemy 2
   -Stacy Mutant (StacyMutant) [all 5]: SM_MagicMissile 3
-  -Dack (ThiefCat) [all 5]: THC_PoisonSwat 1
+  -Dack (ThiefCat) [all 5]: THC_PoisonSwat 1  (check: unused, or a nightshade-like thief ability?)
  -Enemies:
   -Megasaucer (BigUFO) [all 5]: UFO_BigExplode 7
   -Bomb Fly (BombFly) [str3 dex5 con5 int5 spe5 cha5]: BombFlyExplode 10
   -Brain Drain (BrainDrain) [str3 dex3 con3 int3 spe3 cha3]: BrainDrainMagicMissile 3
   -Cloaked Demon (CloakedDemon) [all 5]: TwistingFlames 4
-  -Cultist (Cultist) [all 5]: BBCut 1, BBExplode 7
-  -CultistBishop (CultistBishop) [all 5]: BBCut 1
-  -CultistMutant (CultistMutant) [all 5]: BBCut 1
-  -CultistWasher (CultistWasher) [all 5]: BBCut 1
-  -CultistZealot (CultistZealot) [all 5]: BBCut 1
+  -Cultist (Cultist) [all 5]: BBExplode 7
   -Fetus Gusher (FetusGusher) [all 5]: FetusGush 1
   -Gamete (Gamete) [all 5]: GametePop 1
   -Gasper (Gasper) [all 5]: ToxExplode 5
@@ -138,3 +135,66 @@ unga bunga:
   -Cancer Cat (CancerCat) [all 5]: CancerExplode 5
   -Cat Cultist (CatCultist) [str2 dex5 con5 int5 spe5 cha5 luc5]: CultistCut 1
   -Zombie Cat (ZombieCat) [str7 dex5 con9 int1 spe3 cha5 luc5]: ZombieFeast 10
+ -Spawn abilities to review (only the ones that actually hit, e.g. throw rock -> strength; pure summons stay as is):
+  -Dybbuk (Dybbuk): DybbukWisps
+  -Man In The Moon (MoonHead): MoonHead_CallForHelp, MoonHead_SpawnHand
+  -Radical Rat (BomberRat): SpawnBomb
+  -Rat Pile (RatPile): SpawnRat
+  -Spinnerette (SpiderQueen): SpiderSpawn
+  -The Coven (TheCoven): CovenPestilence
+  -The Mother (TheMother): SpawnMotherSpike
+  -Throbbing King (Simon): Simon_Trash
+  -Throbbing King (SimonFlopper): SimonFlopper_SpawnMinion
+  -Tormentor (Tormentor): TormentorSpawn
+  -Trampy (Trampy): TrampyFleas
+  -Ultra Smough (UltraSmough): SpawnJunk
+  -Guillotina (Guillotina2Body): TinaTantrum
+  -Guillotina (Guillotina3Body): G3RageShake, G3Shake, G3SpawnMama
+  -Guillotina (Guillotina3Head): G3CoughFly
+  -MamaMaggotTina (MamaMaggotTina): SpawnMaggots
+  -The Creator (TheCreator): TheCreator_SpawnCloneTeam
+  -C-800 (Terminator1): T1ThrowGrenadeA, T1ThrowGrenadeB
+  -Hitler (T3Hitler): T3Spawn_Butcher, T3Spawn_Colorless, T3Spawn_Druid, T3Spawn_Fighter, T3Spawn_Hunter, T3Spawn_Jester, T3Spawn_Mage, T3Spawn_Medic, T3Spawn_Monk, T3Spawn_Necromancer, T3Spawn_Psychic, T3Spawn_Tank, T3Spawn_Thief, T3Spawn_Tinkerer
+  -Robo-Draven (DruidCat_Terminator): DCBirthSquirrel, DCT_SummonCrow
+  -Robo-Franklin (TinkererCat_Terminator): TCCatBot, TCMechSuit
+  -Robo-Pebbles (Pebbles_Terminator): T3Pebbles_BoulderDrop
+  -Throbbing King (ThrobbingKing): TKNG_Trash
+  -Throbbing King (ThrobbingKing2): TKNG_Spawn
+  -Abandoned One (AstroZombie): AZ_LoseHead
+  -Gambit (Gambit): D6Poop, RollDice
+  -Mama Maggot (MaggotLord): SpawnMaggots
+  -Pachysaurus [img:female] (GirlDino): GirlDinoPoop
+  -Rat King (RatKing): RatKing2Spawn, RatKingSpawn
+  -Draven (DruidCat): DCBirthSquirrel
+  -Franklin (TinkererCat): TCCatBot, TCMechSuit
+  -Paraisaria (InfestedDuo): IDSprout
+  -Pebbles (ColorlessCat_Tutorial): ColorlessCat_BoulderDrop
+  -Bunga's Champion (BungaWarrior1): CaveWomanBirth
+  -BungaWarrior2 (BungaWarrior2): CaveWomanBirth
+  -Carcass (Carcus): CarcusSpawn
+  -Carnibulb (Carnibulb): Sprout
+  -CaveBaby (CaveBaby): CaveWomanBirth
+  -CaveMan (CaveMan): CaveWomanBirth
+  -CaveManNoSpear (CaveManNoSpear): CaveWomanBirth
+  -CaveWoman (CaveWoman): CaveWomanBirth
+  -Caveman (CavePerson): CaveWomanBirth
+  -Chum Bag (ChumBag): ChumShot_Maggot
+  -Conjoined Husk (ConjoinedHusk): CHuskCatShade
+  -Dino Nest (DinoEggs): DinoEggsSpawn
+  -Doktorbot (DoctorBot): DoctorSpawn
+  -Dr. Beanies (BeaniesRat): SpawnBomb
+  -Floast (Floast): FloastSpawn
+  -Gamete (Gamete): GameteSpawn
+  -Gasper (Gasper): SpawnGas, SpawnGasAOE, ToxGasBlast
+  -Gasser (Gasser): SpawnGas
+  -Gatekeeper (Gatekeeper): GKSpawn
+  -Half-Human λ (CatHuman): CHSpawn
+  -Herald (BoyShade): ShadeDuplicate
+  -Hängenbot (HangerBot): HangerBotSpawn
+  -Megasaucer (BigUFO): UFO_Summon
+  -Pile (Pile): SpawnDip
+  -Robes (TallRobes): SpawnWisp
+  -Slag (Slag): SlagSpawn
+  -Throbbing Servant (Parasiter): ParasiterSpawn
+  -Throbbing Turret (ThrobbingTurret): SpawnClot
+  -WereMan (WereMan): CaveWomanBirth
