@@ -21,3 +21,30 @@ BungaThrone {
         }
     }
 }
+
+
+//=== Spinnerette: on-damage spiderlings follow her faction ===
+//vanilla SpawnThingOnDamage spawns TinySpider with its own (enemy) faction, even when she's enslaved.
+//Replaced by a revenge reaction that casts a listed spawn ability (same pattern as Chubs/Nubs ImmediateAbilityReaction).
+SpiderQueen {
+    abilities {
+        spells.append [
+            SpiderQueen_RevengeSpawn
+        ]
+    }
+
+    passives {
+        //old hardcoded spawn neutralized (kept as a valid block, never fires)
+        SpawnThingOnDamage.overwrite {
+            object TinySpider
+            good false
+            spawn_on_death_hit false
+            chance 0%
+        }
+
+        AbilityReaction {
+            ability SpiderQueen_RevengeSpawn
+            chance 50%
+        }
+    }
+}
