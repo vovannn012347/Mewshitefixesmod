@@ -21,3 +21,47 @@ wp_BucketOfAcid {
         }
     }
 }
+
+
+//=== aux instead of the CurrentWeaponDamageUp status (same mechanism as wp_ObsidianChunk) ===
+wp_AlienBlaster {
+    self_damage {
+        effects.overwrite {
+            LateStatusApplication {
+                AddWeaponAux 1
+            }
+        }
+    }
+
+    damage_instance {
+        damage item_aux+1
+    }
+}
+
+wp_MegaAlienBlaster {
+    self_damage {
+        effects.overwrite {
+            LateStatusApplication {
+                AddWeaponAux 5
+            }
+        }
+    }
+
+    damage_instance {
+        damage item_aux+1
+    }
+}
+
+wp_FuryArm {
+    self_damage {
+        effects.overwrite {
+            LateStatusApplication {
+                AddWeaponAux 1
+            }
+        }
+    }
+
+    damage_instance {
+        damage item_aux+1
+    }
+}
