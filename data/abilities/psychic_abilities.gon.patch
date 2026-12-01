@@ -144,3 +144,47 @@ CumulativeBlast {
         type physical_spell
     }
 }
+
+
+//Mind Control 2 (the psychic "brainwash"): casting it on an enemy that is already charmed captures it.
+//The charm checks run before the new charm is applied, so the first cast only charms.
+//Non-bosses: captured on the second cast. Bosses: captured on the second cast only at 5 HP or less.
+//The vanilla extra turn sat in a root-level effects block (outside damage_instance), so it is moved in here.
+MindControl2 {
+    meta {
+        desc "ABILITY_FIXED_MINDCONTROL2_DESC"
+    }
+
+    damage_instance {
+        effects.overwrite {
+            Conditional_Boss {
+                Conditional_HasStatus {
+                    status Charmed
+                    Conditional_HealthThreshold {
+                        threshold_flat 5
+                        threshold_percent 0%
+
+                        CaptureFamiliar 1
+                        FactionConversion 1
+                    }
+                }
+                Charmed 1
+            }
+            Conditional_NotBoss {
+                Conditional_HasStatus {
+                    status PermanentCharm
+                    CaptureFamiliar 1
+                    FactionConversion 1
+                } Else {
+                    Conditional_HasStatus {
+                        status Charmed
+                        CaptureFamiliar 1
+                        FactionConversion 1
+                    }
+                }
+                PermanentCharm 1
+            }
+            TakeExtraTurn 1
+        }
+    }
+}
