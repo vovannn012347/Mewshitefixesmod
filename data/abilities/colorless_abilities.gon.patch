@@ -119,3 +119,28 @@ Gassy_AssBlast2 { //only the upgrade poisons
     }
 }
 
+//Make a Wish: costs more coins; 10% chance to also get a random stat up for this battle (not permanent)
+Donate {
+    meta {
+        desc "ABILITY_FIXED_MAKEAWISH_DESC"
+    }
+
+    cost {
+        coins 3
+    }
+
+    self_damage {
+        effects {
+            RandomStatUp [1 .1]
+        }
+    }
+}
+Donate2 {
+    meta {
+        desc "ABILITY_FIXED_MAKEAWISH2_DESC"
+    }
+
+    cost {
+        coins 2
+    }
+}
