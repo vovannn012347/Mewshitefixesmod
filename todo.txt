@@ -253,3 +253,7 @@ unga bunga:
  -immune to Permanent Madness from any source
  -Call Over / Meow: unchanged on purpose (creepy behavior)
 
+-test results 2026-12-01 late
+ -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted
+ -everything else tested and works (incl. Soulless rework, ASR/Bandana, diseases, Protect the Weak, Convert 2 range)
+
