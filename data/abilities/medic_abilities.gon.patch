@@ -1,6 +1,28 @@
 //Convert 2: "an adjacent unit" - vanilla range was max_range level (= 2 at level 2)
+//Convert 2 boss capture: a boss at 5 HP or less joins too (strict flat 5 HP, no percent)
 Convert2 {
+    meta {
+        desc "ABILITY_FIXED_CONVERT2_DESC"
+    }
+
     target {
         max_range 1
+    }
+
+    damage_instance {
+        effects {
+            Conditional_Enemy {
+                Conditional_Boss {
+                    Conditional_HealthThreshold {
+                        threshold_flat 5
+                        threshold_percent 0%
+
+                        CaptureFamiliar 1
+                        FactionConversion 1
+                        FullHeal 1
+                    }
+                }
+            }
+        }
     }
 }
