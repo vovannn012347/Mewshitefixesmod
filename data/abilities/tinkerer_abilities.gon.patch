@@ -99,3 +99,15 @@ Electrolyze_Discharge {
         ]
     }
 }
+
+//Soulless (BuffImmunity) can't take this buff: refresh the weapon instead (Hone2 already refreshes)
+Hone {
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status BuffImmunity
+                RefreshWeaponAbility 1
+            }
+        }
+    }
+}

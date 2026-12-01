@@ -1,0 +1,23 @@
+//Soulless (BuffImmunity) can't take this buff: overheal refreshes the weapon instead
+Gurgitator {
+    1 {
+        passives {
+            StatusOnOverHealed {
+                Conditional_HasStatus {
+                    status BuffImmunity
+                    RefreshWeaponAbility 1
+                }
+            }
+        }
+    }
+    2 {
+        passives {
+            StatusOnOverHealed {
+                Conditional_HasStatus {
+                    status BuffImmunity
+                    RefreshWeaponAbility 1
+                }
+            }
+        }
+    }
+}
