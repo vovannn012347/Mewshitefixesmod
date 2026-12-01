@@ -1,0 +1,33 @@
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+BadGas { //BadGas2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+Burp { //base and upgrade (rot is close to poison); Burp2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+DeathWind { //DeathWind2 inherits
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
+
+FireFart { //FireFart2 inherits
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
+

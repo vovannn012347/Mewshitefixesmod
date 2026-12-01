@@ -101,3 +101,21 @@ PathOfTheVoid2 {
         ]
     }
 }
+
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+Dump { //base and upgrade; Dump2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+Gassy_AssBlast2 { //only the upgrade poisons
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+

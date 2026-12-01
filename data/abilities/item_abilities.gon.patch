@@ -65,3 +65,53 @@ wp_FuryArm {
         damage item_aux+1
     }
 }
+
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+wp_PoisonVial {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+wp_LacedNeedle {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+wp_Garbage {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+wp_UraniumRod {
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
+
+wp_IrradiatedObject_Poison { //only the poison variant
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+face_FartFace { //Robo/Steven's Fart Face inherit
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+

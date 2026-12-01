@@ -55,3 +55,21 @@ Infestation_SpawnFlea {
         faction default //flea keeps its own (enemy) faction, like vanilla
     }
 }
+
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+MiniFart {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+MegaFart {
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
+

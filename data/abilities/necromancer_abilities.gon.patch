@@ -225,3 +225,13 @@ ReaperStep2 {
         ]
     }
 }
+
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+ForbiddenFamine { //ForbiddenFamine2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+

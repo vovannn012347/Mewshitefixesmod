@@ -231,3 +231,77 @@ SpiderQueen_RevengeSpawn {
         faction self
     }
 }
+
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+AlienBeastPuke {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+AlienBeastGoop {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+ChubsGoop {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+NubsGoop {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+TrampyDump {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+SpewerBarf_Normal {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+SpewerLobbed_Normal {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+ManglerJab {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+THC_PoisonSwat {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
