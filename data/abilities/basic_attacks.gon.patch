@@ -36,11 +36,6 @@ BasicMetronome {
 BasicMagicFire {
     variant_of BasicMagicShortRanged
 
-    meta {
-        name "ABILITY_BASICMAGICFIRE_NAME"
-        desc "ABILITY_BASICMAGICFIRE_DESC"
-    }
-
     damage_instance {
         elements [
             Fire
@@ -53,11 +48,6 @@ BasicMagicFire {
 
 BasicMagicIce {
     variant_of BasicMagicShortRanged
-
-    meta {
-        name "ABILITY_BASICMAGICICE_NAME"
-        desc "ABILITY_BASICMAGICICE_DESC"
-    }
 
     //cryomage: can damage frozen units (like Ice Paws)
     bonus_passives {
@@ -81,11 +71,6 @@ BasicMagicIce {
 BasicMagicElectric {
     variant_of BasicMagicShortRanged
 
-    meta {
-        name "ABILITY_BASICMAGICELECTRIC_NAME"
-        desc "ABILITY_BASICMAGICELECTRIC_DESC"
-    }
-
     damage_instance {
         elements [
             Electric
@@ -104,11 +89,6 @@ BasicMagicElectric {
 BasicMagicPoison {
     variant_of BasicMagicShortRanged
 
-    meta {
-        name "ABILITY_BASICMAGICPOISON_NAME"
-        desc "ABILITY_BASICMAGICPOISON_DESC"
-    }
-
     damage_instance {
         elements [
             Poison
@@ -122,11 +102,6 @@ BasicMagicPoison {
 BasicMagicPiercing {
     variant_of BasicMagicShortRanged
 
-    meta {
-        name "ABILITY_BASICMAGICPIERCING_NAME"
-        desc "ABILITY_BASICMAGICPIERCING_DESC"
-    }
-
     damage_instance {
         elements [
             Shadow
@@ -139,17 +114,6 @@ BasicMagicPiercing {
 
 BasicMagicEarth {
     variant_of BasicMagicShortRanged
-
-    meta {
-        name "ABILITY_BASICMAGICEARTH_NAME"
-        desc "ABILITY_BASICMAGICEARTH_DESC"
-    }
-
-    //TODO: "can attack petrified targets" - no such keyword in our (older) vanilla data;
-    //if the current build has one (petrify piercing?), put it here like FreezePiercing:
-    //bonus_passives {
-    //    PetrifyPiercing 1
-    //}
 
     damage_instance {
         elements [
