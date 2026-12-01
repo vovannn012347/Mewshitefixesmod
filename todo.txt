@@ -244,3 +244,12 @@ unga bunga:
  -to test: food poisoned by the Poison STATUS only - use Poison Nail (straight shot, Poison 1, no element)
 -Electrolyze: broken - same pattern as the blasters (CurrentWeaponDamageUp 3 + CurrentWeaponAddElectricElement 1 applied as statuses on the cat), details pending
 
+-Soulless rework (strong disorder with a price: looks and acts like a cat, but isn't one) - DONE, to test
+ -Electrolyze: discharge arc around the cat, area +.25 per discharge (user: fine)
+ -Hone, Sharpen, Energizer, Gurgitator: refresh weapon instead of the damage buff
+ -Mixup: refresh basic attack instead of the crit buff
+ -First Strike, Bullseye: Marked on all enemies at battle start
+ -Feed: spawns an invulnerable Steel Leech
+ -immune to Permanent Madness from any source
+ -Call Over / Meow: unchanged on purpose (creepy behavior)
+
