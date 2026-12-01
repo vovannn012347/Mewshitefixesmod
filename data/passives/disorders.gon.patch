@@ -174,3 +174,10 @@ FelineAids {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
 }
+
+//Soulless: immune to Permanent Madness from any source (like Brave's StatusImmunity [... PermanentMadness])
+Soulless {
+    passives {
+        StatusImmunity [PermanentMadness]
+    }
+}
