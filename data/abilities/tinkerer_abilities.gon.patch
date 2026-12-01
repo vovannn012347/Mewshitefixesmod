@@ -35,3 +35,64 @@ RemoteDetonator2 {
         }
     }
 }
+//=== Electrolyze: if the weapon buff can't stick (Soulless = BuffImmunity, or passives that block it),
+//the charge discharges into the closest enemy within 3 tiles instead, ramping +1 each time it happens this battle ===
+Electrolyze { //Electrolyze2 inherits
+    chain_ability Electrolyze_BuffCheck
+}
+
+//runs after Electrolyze: did the hidden weapon status stick?
+Electrolyze_BuffCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status CurrentWeaponAddElectricElement
+            } Else {
+                ImmediateUseAbility Electrolyze_Discharge
+            }
+        }
+    }
+}
+
+//damage 3 (what the weapon would have gained) + 1 per previous discharge this battle
+Electrolyze_Discharge {
+    template spell
+
+    graphics {
+        particle Bolt
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode random_closest_tile
+        min_range 1
+        max_range 3
+        max_aoe 0
+        restrictions [must_have_enemy must_have_living_character]
+        X_is cast_count
+    }
+
+    damage_instance {
+        damage "3+X"
+        type spell
+        elements [
+            Electric
+        ]
+    }
+}
