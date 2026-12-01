@@ -141,6 +141,13 @@ unga bunga:
  -element on: basic attack, weapon ability, spells, explosions (bombs); Fire: Burn on all fire damage; Lightning: Charge from all electric damage
  -both paws + aspect of one element on the same cat: effects stack (double burn/stun rolls) - check it isn't absurd
 
+-Mind Control 2 capture 2026-12-02 - DONE, to test
+ -1st cast on a non-boss: permanent charm + extra turn, NOT captured; 2nd cast on the same (charmed) unit: captured + joins
+ -can the 2nd cast even target a charmed enemy? (vanilla aoe_restrictions enemies_only - if charmed units don't count as enemies, the target needs changing)
+ -boss: 1st cast Charmed 1 (vanilla); 2nd cast while still charmed at 5 HP or less: captured; above 5 HP: only charmed again
+ -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
+ -extra turn: vanilla had it outside damage_instance (probably never worked) - now inside, check it happens
+
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with
 -recalculate boss/enemy abilities to scale with stats instead of flat damage
  -why: most of these units have all-5 stats and abilities with SET damage, so stat debuffs (weakness, str/dex/int down) do nothing to them
