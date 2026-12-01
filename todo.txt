@@ -45,7 +45,7 @@ X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intende
 -add elemental attacks to mage starting attack pool (mage attack but elemental type)
 -grow head - increase head size cumulatively
 
--DONE (paws == aspect of the same element, sums of both, element on basic/weapon/spells/explosions, new descs; paws kept in the pool) jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
+-DONE (paws == aspect of the same element, sums of both, element on basic/weapon/spells/explosions, new descs; paws kept in the pool - no .remove, so both are equal) jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
 
 -make a wish - add small chance to do add stat permanently and do not state it
 -path of (someone) ability - make a non-permanent ability at slot 5, like path of the void
@@ -77,16 +77,7 @@ unga bunga:
  change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
 
 
--split physical hits from their element part (Holy, Poison, ...)
- -why: an element on the whole hit makes element-immune units immune to the physical part too
- -mechanism (vanilla precedent ChaosStacyAttack -> chain_ability ChaosStacyAttackChain): parent = physical hit without element,
-  chain_ability = 0-damage hit in the same direction/tile that only carries the element (and element-only effects)
-  -check: chained hit triggers on-hit reactions (revenge, thorns, counters) a second time; lobbed/tile chains must land on the same tile
- -Holy on physical hits: BasicMedicMelee, BasicMedicRanged, HolyWeapon (+2), LickHeal (+2, also Water), Holy Water (wp_HolyWater, also Water);
-  passives AddElementsToBasicAttack Holy: Nurse set bonus, Child's Crown
- -Poison on physical hits (just added as whole-hit element, candidates to split): Laced Needle, Dr. Mangler jab, Dack swat, Uranium Rod,
-  Irradiated Object, Trampy dump, Dump, Bad Gas, Burp, Nightshade + all AddElementsToBasicAttack Poison passives
- -user: only for abilities that do not move anything (no knockback/pull/dash), element part as an instant second hit on the same target
+-X- split physical hits from their element part - DROPPED by the user (not worth it)
 
 
 -test results 2026-12-01 (from the user)
@@ -98,7 +89,7 @@ unga bunga:
  -Acute Stress Reaction: threshold formula didn't read max HP - reworked with Temporary buffs (also Nisshoki Bandana), retest
 
 -Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
- -DONE: tier 2 only (tier 1 vanilla): allied bodies too, only enemies convert, no re-capture of familiars, no mana cost change; new tier 2 desc
+ -DONE: tier 2 only (tier 1 vanilla): any body, full HP, joins + captured, extra turn only if captured (status key guessed: CaptureFamiliar); new tier 2 desc
 
 -Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
 -Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
@@ -143,8 +134,7 @@ unga bunga:
  -Liquid Metal counts for both Cyborg and Bionic sets
 
 -Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01 - DONE, to test
- -Animate Dead 2: raises an allied body (incl. a dead cat?) to full HP without converting it; enemy body converts + becomes familiar; extra turn
- -Animate Dead 2 on an enemy that already was a familiar: no second captured-familiar mark (empty Conditional_Familiar {} Else {} - check it parses)
+ -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn ONLY when captured (dead cat: raised, no extra turn) - if never an extra turn, the status key is wrong (try CapturedFamiliar)
  -Animate Dead 1: unchanged (enemy bodies only)
  -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
  -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)
