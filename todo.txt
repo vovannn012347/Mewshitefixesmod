@@ -32,7 +32,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-increase food stock amount in tracy shop (small 20/10 coins + large 60/25 coins)
 +increase prices for a rare candy to a level of rare items (already 20 = rare price, user's earlier patch)
 +-give liquid metal-equipped cat a liquid metal dodge (+ death animation; Cyborg + Bionic sets)
-+-fix soul claw: uses max to over infinity (max_durability 999, also Bloody Soul Claw)
++-fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
  --at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas
 +-add 1 health to 0/0 health enemies
 --fix ocarina music not triggering music passives (not feasible, music passives trigger off cat`s abilities only)
@@ -115,7 +115,8 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -extra turn: vanilla had it outside damage_instance (probably never worked) - now inside, check it happens
 
 +-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02
- -Soul Claw: kills keep adding +2 uses past 7 (Bloody: past 8)
+ -Soul Claw: kills add +2 uses up to the wielder's con (con 10 -> stops at 10, 9 -> +1 only); Soulless cat: no cap
+ -if kills never repair or always repair: the formula reads the target's con/durability instead of the wielder's
  -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
  -Make a Wish: 3 coins (2 upgraded); sometimes the caster gets a random stat up
  -Suck Stone: at the start of the wearer's turn every enemy loses up to 5 mana and takes that much damage; allies keep their mana

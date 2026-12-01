@@ -428,3 +428,25 @@ Ao causar dano elétrico, ganha +1 de carga para cada ponto de dano causado.","�
 [s:.7](1ターンに1回使用可能)[/s]","花费2枚硬币，在你选择的空格子上生成一个随机拾取物。有时愿望会应验在你身上。
 [s:.7]（每回合可施放一次。）[/s]"
 "ITEM_FIXED_MESTONE_FIXED_DESC","At the start of your turn, drain up to 5 mana from each enemy and deal damage equal to the mana drained.","","Al inicio del turno, absorbe hasta 5 de maná de cada enemigo y le inflige daño equivalente al maná absorbido.","Au début de votre tour, aspire jusqu'à 5&nbsp;mana à chaque ennemi et lui inflige des dégâts égaux au mana aspiré.","Zu Beginn deines Zuges saugst du bis zu 5&nbsp;Mana von jedem Gegner ab und fügst ihm Schaden in Höhe des abgesaugten Manas zu.","All'inizio del tuo turno, risucchi fino a 5 mana da ciascun nemico e gli infliggi danni pari al mana risucchiato.","No início do seu turno, drene até 5 de mana de cada inimigo e cause dano igual à mana drenada.","В начале вашего хода высасывает до 5 маны у каждого врага и наносит урон, равный высосанной мане.","턴 시작 시 각 적에게서 마나를 최대 5 흡수하고, 흡수한 마나만큼 피해를 줍니다.","ターン開始時、各敵からマナを最大5吸収し、吸収したマナと同じダメージを与える。","在你的回合开始时，从每名敌人身上吸取至多5点法力，并造成等同于吸取法力的伤害。"
+"ITEM_FIXED_SOULCLAW_DESC","Use: A melee attack that deals damage equal to the number of uses this has left.
+When this weapon kills a unit, it gains +2 uses, up to your [img:con].","","Uso: Lanza un ataque cuerpo a cuerpo que inflige el mismo daño que usos queden.
+ Cuando el arma mata a una unidad, obtiene +2 usos, hasta tu [img:con].","Utilisation&nbsp;: une attaque au corps-à-corps qui inflige des dégâts égaux au nombre d'utilisations restantes.
+Quand cette arme tue une unité, elle gagne Utilisations +2, jusqu'à votre [img:con].","Benutzen: Ein Nahkampfangriff, dessen Schaden der Anzahl seiner verbleibenden Anwendungen entspricht.
+Wenn diese Waffe eine Einheit tötet, erhält sie +2 Anwendungen, bis zu deiner [img:con].","Uso: un attacco in mischia che infligge danni pari al numero di usi rimasti.
+Quando quest'arma uccide un'unità, ottiene +2 usi, fino alla tua [img:con].","Uso: um ataque corpo a corpo que causa dano igual ao número de usos restantes.
+Quando esta arma mata uma unidade, ganha +2 usos, até a sua [img:con].","Использование: атака ближнего боя, наносящая урон, равный числу оставшихся использований.
+Когда это оружие убивает юнита, оно получает +2 использования, но не больше вашей [img:con].","사용: 남은 사용 횟수만큼 피해를 주는 근접 공격.
+이 무기로 유닛을 처치하면 사용 횟수가 +2 증가합니다(최대 [img:con]까지).","使用：残り使用回数に等しいダメージを与える近接攻撃。
+この武器でユニットを倒すと、使用回数が+2される（最大で[img:con]まで）。","使用：进行一次近战攻击，造成等同于剩余使用次数的伤害。
+此武器击杀单位时，使用次数+2（最多不超过你的[img:con]）。"
+"ITEM_FIXED_BLOODYSOULCLAW_DESC","Use: A melee attack that deals damage equal to the number of uses this has left.
+When this weapon kills a unit, it gains +2 uses, up to your [img:con], and you heal 5 HP.","","Uso: Lanza un ataque cuerpo a cuerpo que inflige el mismo daño que usos queden.
+ Cuando el arma mata a una unidad, obtiene +2 usos, hasta tu [img:con], y esta unidad recupera 5 PS.","Utilisation&nbsp;: une attaque au corps-à-corps qui inflige des dégâts égaux au nombre d'utilisations restantes.
+Quand cette arme achève une unité, elle gagne Utilisations +2, jusqu'à votre [img:con], et vous récupérez 5&nbsp;PV.","Benutzen: Ein Nahkampfangriff, dessen Schaden der Anzahl seiner verbleibenden Anwendungen entspricht.
+Wenn diese Waffe eine Einheit tötet, erhält sie +2 Anwendungen, bis zu deiner [img:con], und du heilst 5&nbsp;LP.","Uso: un attacco in mischia che infligge danni pari al numero di usi rimasti.
+Quando quest'arma uccide un'unità, ottiene +2 usi, fino alla tua [img:con], e recuperi 5 PS.","Uso: um ataque corpo a corpo que causa dano igual ao número de usos restantes.
+Quando esta arma mata uma unidade, ganha +2 usos, até a sua [img:con], e você recupera 5 PV.","Использование: атака ближнего боя, наносящая урон, равный числу оставшихся использований.
+Когда это оружие убивает юнита, оно получает +2 использования, но не больше вашей [img:con], а вы восстанавливаете 5 ОЗ.","사용: 남은 사용 횟수만큼 피해를 주는 근접 공격.
+이 무기로 유닛을 처치하면 사용 횟수가 +2 증가하고(최대 [img:con]까지) 체력을 5 회복합니다.","使用：残り使用回数に等しいダメージを与える近接攻撃。
+この武器でユニットを倒すと、使用回数が+2され（最大で[img:con]まで）、HPを5回復する。","使用：进行一次近战攻击，造成等同于剩余使用次数的伤害。
+此武器击杀单位时，使用次数+2（最多不超过你的[img:con]），并恢复5点生命值。"

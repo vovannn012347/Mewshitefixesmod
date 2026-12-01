@@ -128,3 +128,48 @@ tk_SuckStone {
         }
     }
 }
+
+//Soul Claw self-repair capped by the wielder's constitution (uses never go above con from kills); Soulless ignores the cap
+wp_SoulClaw {
+    damage_instance {
+        effects.overwrite {
+            Conditional_SourceHasStatus { //Soulless (BuffImmunity): no cap at all
+                status BuffImmunity
+                RepairOnKill 2
+            } Else {
+                Conditional_FormulaIsPositive { //room for 2 more uses under the wielder's constitution
+                    formula "con-durability-1"
+                    RepairOnKill 2
+                } Else {
+                    Conditional_FormulaIsPositive { //room for 1
+                        formula "con-durability"
+                        RepairOnKill 1
+                    }
+                }
+            }
+        }
+    }
+}
+wp_BloodySoulClaw {
+    damage_instance {
+        effects.overwrite {
+            Conditional_SourceHasStatus { //Soulless (BuffImmunity): no cap at all
+                status BuffImmunity
+                RepairOnKill 2
+            } Else {
+                Conditional_FormulaIsPositive { //room for 2 more uses under the wielder's constitution
+                    formula "con-durability-1"
+                    RepairOnKill 2
+                } Else {
+                    Conditional_FormulaIsPositive { //room for 1
+                        formula "con-durability"
+                        RepairOnKill 1
+                    }
+                }
+            }
+            ApplyToSourceOnKill {
+                HealthGain 5
+            }
+        }
+    }
+}
