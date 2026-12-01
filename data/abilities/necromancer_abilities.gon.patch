@@ -45,11 +45,31 @@ AnimateDead {
         ]
     }
 }
+//Animate Dead 2: also raises allied bodies (healed to full); only enemies join, and an enemy that is already a familiar isn't captured again
 AnimateDead2 {
+    meta {
+        desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"
+    }
+
+    target {
+        aoe_restrictions.overwrite [must_have_corpse]
+    }
+
     damage_instance {
         elements [
             Shadow
         ]
+        effects.overwrite {
+            HealPercentMaxHP 100
+            Conditional_Enemy {
+                FactionConversion 1
+                Conditional_Familiar {
+                } Else {
+                    CaptureFamiliar 1
+                }
+            }
+            TakeExtraTurn 1
+        }
     }
 }
 
