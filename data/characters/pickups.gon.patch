@@ -44,12 +44,12 @@ BigFood {
 
         TransformOnElementInfluence {
             element Poison
-            object PoisonFood
+            object PoisonedBigFood
         }
         TransformOnStatusThreshold {
             status Poison
             threshold 1
-            object PoisonFood
+            object PoisonedBigFood
         }
     }
 }
@@ -69,12 +69,12 @@ BiggestFood {
 
         TransformOnElementInfluence {
             element Poison
-            object PoisonFood
+            object PoisonedBiggestFood
         }
         TransformOnStatusThreshold {
             status Poison
             threshold 1
-            object PoisonFood
+            object PoisonedBiggestFood
         }
     }
 }
@@ -291,6 +291,70 @@ PoisonBait {
         TransformOnElementInfluence {
             element Holy
             object Bait
+        }
+    }
+}
+
+//=== Poisoned big foods: same art as BigFood / BiggestFood, tinted green (red channel cut) ===
+//size-scaled poison; Holy purifies back to the healthy version; no Fire transform yet (no cooked-poisoned-big version)
+PoisonedBigFood {
+    variant_of FoodBase
+
+    graphics {
+        name "PICKUP_POISONEDMEDIUMFOOD_NAME"
+        tooltip "PICKUP_POISONEDMEDIUMFOOD_DESC"
+        tint [.4 1 .4 1]
+    }
+    sound {
+        alt_sounds [[HitGround Obj_FoodLand]]
+    }
+
+    passives {
+        HealthPickup {
+            stacks 0
+            frame_range [3 4]
+            stored_food_value 0
+        }
+
+        StatusCollector {
+            Poison 3
+            Slow 3
+        }
+
+        TransformOnElementInfluence {
+            element Holy
+            object BigFood
+        }
+    }
+}
+
+PoisonedBiggestFood {
+    variant_of FoodBase
+
+    graphics {
+        name "PICKUP_POISONEDBIGFOOD_NAME"
+        tooltip "PICKUP_POISONEDBIGFOOD_DESC"
+        tint [.4 1 .4 1]
+    }
+    sound {
+        alt_sounds [[HitGround Obj_FoodLand]]
+    }
+
+    passives {
+        HealthPickup {
+            stacks 0
+            frame_range [5 5]
+            stored_food_value 0
+        }
+
+        StatusCollector {
+            Poison 4
+            Slow 4
+        }
+
+        TransformOnElementInfluence {
+            element Holy
+            object BiggestFood
         }
     }
 }
