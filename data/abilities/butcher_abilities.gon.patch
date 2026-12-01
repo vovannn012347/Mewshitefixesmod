@@ -36,6 +36,13 @@ FireFart { //FireFart2 inherits
 //chained like ChaosStacyAttack -> ChaosStacyAttackChain, in the burp's direction
 Burp2 {
     chain_ability Burp2_GasCloud
+
+    //Poison 2 -> 1: the gas cloud adds +1 Poison on top
+    damage_instance {
+        effects {
+            Poison 1
+        }
+    }
 }
 
 Burp2_GasCloud {
