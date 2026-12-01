@@ -237,3 +237,10 @@ unga bunga:
   -Marshmallow (MedicCat) precedent: RunWhenLastPlayerCatIsCharmed { allow_decision_mid_turn true  legacy_savekey ... } - when your last cat is charmed she runs off with it (saved via legacy savekey, LegacySpawnSavedCatIfExists brings it back later)
 -diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn) - DONE
 
+-test results 2026-12-01 evening
+ -Alien Blaster, Mega Alien Blaster, Robotic Arm: work
+ -Burp, Trampy dump, Chubs goop: poison food (element). Nightshade (single-target melee): doesn't -> element removed from single-target melee hits
+ -poisoned food tint shows (overtinted -> softened to [.6 1 .6 1])
+ -to test: food poisoned by the Poison STATUS only - use Poison Nail (straight shot, Poison 1, no element)
+-Electrolyze: broken - same pattern as the blasters (CurrentWeaponDamageUp 3 + CurrentWeaponAddElectricElement 1 applied as statuses on the cat), details pending
+
