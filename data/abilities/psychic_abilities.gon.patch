@@ -224,3 +224,18 @@ MindControl2 {
         }
     }
 }
+
+//Grow Head: every cast also grows the head like Naegleria fowleri (CatPartsSizeScale head 1.3) for the rest of the battle.
+//Each cast adds another copy of the passive, tied to the IntelligenceUp the cast gives (lose the buff - lose that copy).
+GrowHead {
+    damage_instance {
+        effects {
+            TempPassiveWhileHasStatus {
+                status IntelligenceUp
+                CatPartsSizeScale {
+                    head 1.3
+                }
+            }
+        }
+    }
+}
