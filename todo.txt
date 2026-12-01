@@ -232,3 +232,7 @@ unga bunga:
 
 -Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
 
+-Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
+-Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
+-diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn) - DONE
+
