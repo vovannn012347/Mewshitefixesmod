@@ -53,3 +53,11 @@ RoboticArm {
         }
     }
 }
+
+//Soul Claw: no cap on uses (vanilla max = starting durability, so RepairOnKill stopped there)
+SoulClaw {
+    max_durability 999
+}
+BloodySoulClaw {
+    max_durability 999
+}
