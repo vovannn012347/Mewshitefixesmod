@@ -265,3 +265,10 @@ unga bunga:
  -0/0-health shield-only enemies get 1 health
  -Repair: lvl1 1 use no condition, lvl2 3 uses + condition
 
+
+-mage darts + Liquid Metal 2026-12-01 - DONE, to test
+ -6 darts in the mage attack pool (all show as "Magic Dart", no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
+ -Frost dart damages frozen targets (FreezePiercing)
+ -wet target + Frost dart = always Freeze; wet target + Shock dart = always Stun
+ -Liquid Metal: dodge plays liquidmetaldodge, death plays liquidmetalDying (SetAnimationAlts at battle start; unsure "dodge" is accepted there)
+ -Liquid Metal counts for both Cyborg and Bionic sets
