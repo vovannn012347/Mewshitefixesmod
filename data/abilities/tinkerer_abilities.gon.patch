@@ -59,7 +59,8 @@ Electrolyze_BuffCheck {
             Conditional_HasStatus {
                 status CurrentWeaponAddElectricElement
             } Else {
-                ImmediateUseAbility Electrolyze_Discharge
+                //Force (queued, normal cast) so cast_count counts it; Immediate skips cast bookkeeping
+                ForceUseAbility Electrolyze_Discharge
             }
         }
     }
