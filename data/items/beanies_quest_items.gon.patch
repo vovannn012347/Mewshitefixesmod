@@ -2,3 +2,15 @@ Redacted {
 	desc "ARMOR_FIXED_REDACTED_DESC"
     weightless.overwrite true
 }
+
+//Suck Stone: same effect as the Absorbent elite buff (elite_AbsorbantAbility): at the start of your turn,
+//every enemy loses up to 5 mana and takes that much damage; no longer drains your allies
+MeStone_Fixed {
+    desc "ITEM_FIXED_MESTONE_FIXED_DESC"
+
+    passives.overwrite {
+        StatusEachTurnBegin {
+            ForceUseAbility tk_SuckStone
+        }
+    }
+}
