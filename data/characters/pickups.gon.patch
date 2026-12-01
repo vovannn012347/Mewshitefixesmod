@@ -1,12 +1,296 @@
-//=== EXPERIMENT: does a pickup react to the Poison STATUS? ===
-//if Food turns into PoisonFood when something applies Poison to its tile/AOE, no ability needs a Poison element.
-//(vanilla precedent: TransformOnStatusThreshold on a druid friend, status AllStatsUp threshold 5 -> Moth)
+//=== Poison food: food turns poisonous when poisoned, like Fire cooks it ===
+//passives.overwrite = the vanilla block + new lines, because a second TransformOnElementInfluence can't be merged in.
+//- TransformOnElementInfluence { element Poison }: hits/effects carrying the Poison element (gas clouds, poison abilities)
+//- TransformOnStatusThreshold { status Poison }: in case pickups can receive the Poison status itself (under test)
+//- PoisonFood / PoisonBait: vanilla typo TransformOnElementInfluencex (Holy) fixed, so Holy purifies them
+
 Food {
-    passives {
+    passives.overwrite {
+        HealthPickup {
+            stacks 4
+            frame_range [1 2]
+            stored_food_value 1
+        }
+
+        TransformOnElementInfluence {
+            element Fire
+            object CookedFood
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object PoisonFood
+        }
         TransformOnStatusThreshold {
             status Poison
             threshold 1
             object PoisonFood
+        }
+    }
+}
+
+BigFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 7
+            frame_range [3 4]
+            stored_food_value 2
+        }
+
+        TransformOnElementInfluence {
+            element Fire
+            object CookedBigFood
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object PoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object PoisonFood
+        }
+    }
+}
+
+BiggestFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 10
+            frame_range [5 5]
+            stored_food_value 3
+        }
+
+        TransformOnElementInfluence {
+            element Fire
+            object CookedBiggestFood
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object PoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object PoisonFood
+        }
+    }
+}
+
+PurifiedPoisonFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 4
+            frame_range [17 18]
+            stored_food_value 1
+        }
+        TransformOnElementInfluence {
+            element Fire
+            object CookedPurifiedPoisonFood
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object PoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object PoisonFood
+        }
+    }
+}
+
+Bait {
+    passives.overwrite {
+        HealthPickup {
+            stacks 1
+            frame_range [8 8]
+            anything_eats true
+            stored_food_value 0
+        }
+        BaitAura {range 3}
+        TransformOnElementInfluence {
+            element Fire
+            object CookedBait
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object PoisonBait
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object PoisonBait
+        }
+    }
+}
+
+CookedFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 4
+            frame_range [9 10]
+            stored_food_value 2
+        }
+        StatusCollector {
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object CookedPoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object CookedPoisonFood
+        }
+    }
+}
+
+CookedBigFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 7
+            frame_range [11 12]
+            stored_food_value 3
+        }
+        StatusCollector {
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object CookedPoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object CookedPoisonFood
+        }
+    }
+}
+
+CookedBiggestFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 10
+            frame_range [13 13]
+            stored_food_value 4
+        }
+        StatusCollector {
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object CookedPoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object CookedPoisonFood
+        }
+    }
+}
+
+CookedPurifiedPoisonFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 4
+            frame_range [21 22]
+            stored_food_value 2
+        }
+        StatusCollector {
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object CookedPoisonFood
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object CookedPoisonFood
+        }
+    }
+}
+
+CookedBait {
+    passives.overwrite {
+        HealthPickup {
+            stacks 1
+            frame_range [16 16]
+            anything_eats true
+            stored_food_value 0
+        }
+        BaitAura {range 3}
+        StatusCollector {
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Poison
+            object CookedPoisonBait
+        }
+        TransformOnStatusThreshold {
+            status Poison
+            threshold 1
+            object CookedPoisonBait
+        }
+    }
+}
+
+PoisonFood {
+    passives.overwrite {
+        HealthPickup {
+            stacks 0
+            frame_range [6 7]
+            stored_food_value 0
+        }
+
+        StatusCollector {
+            Poison 2
+            Slow 2
+        }
+
+        TransformOnElementInfluence {
+            element Fire
+            object CookedPoisonFood
+        }
+        TransformOnElementInfluence {
+            element Holy
+            object PurifiedPoisonFood
+        }
+    }
+}
+
+PoisonBait {
+    passives.overwrite {
+        HealthPickup {
+            stacks 0
+            frame_range [19 19]
+            anything_eats true
+            stored_food_value 0
+        }
+        BaitAura {range 3}
+
+        StatusCollector {
+            Poison 2
+            Slow 2
+        }
+        TransformOnElementInfluence {
+            element Fire
+            object CookedPoisonBait
+        }
+        TransformOnElementInfluence {
+            element Holy
+            object Bait
         }
     }
 }
