@@ -234,5 +234,6 @@ unga bunga:
 
 -Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
 -Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
+  -Marshmallow (MedicCat) precedent: RunWhenLastPlayerCatIsCharmed { allow_decision_mid_turn true  legacy_savekey ... } - when your last cat is charmed she runs off with it (saved via legacy savekey, LegacySpawnSavedCatIfExists brings it back later)
 -diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn) - DONE
 
