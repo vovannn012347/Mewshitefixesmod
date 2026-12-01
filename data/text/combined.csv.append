@@ -316,3 +316,91 @@ Contra-ataca com um ataque giratório ao sofrer dano.","Вытягивает д�
 "PICKUP_COOKEDPOISONEDBIGFOOD_DESC","Gain Poison 4, Slow 4 and +1 [img:str] if eaten.","","Obtiene 4 de veneno, 4 de ralentización y +1 [img:str] al zampársela.","Inflige Poison +4&nbsp;et Lenteur +4, confère [img:str] +1.","Erhalte Gift&nbsp;4, Verlangsamung&nbsp;4 und +1&nbsp;[img:str].","Infligge Veleno 4, Rallentamento 4 e +1 alla [img:str] quando viene mangiato.","Obtenha veneno 4, lentidão 4 e +1 de [img:str] ao comer.","При поедании: Яд 4, Замедление 4 и +1 [img:str].","먹으면 중독 4, 둔화 4, [img:str] +1을 얻습니다.","食べると毒4、鈍足4を受け、[img:str]+1を得る。","食用后获得中毒4、减速4和+1[img:str]。"
 "FAMILIAR_LEECH_STEEL_NAME","Steel Leech","","Sanguijuela de acero","Sangsue blindée","Stahlblutegel","Sanguisuga d'Acciaio","Sanguessuga de Aço","Стальная пиявка","강철 거머리","鋼鉄のヒル","钢铁水蛭"
 "ABILITY_FIXED_REPAIR2_DESC","Repair 3 uses to all of your or an adjacent unit's equipment and restore its condition.","","Repara 3 usos de todo el equipamiento de esta unidad o de una adyacente y restaura su estado.","Vous réparez 3&nbsp;utilisations pour tout votre équipement ou celui d'une unité adjacente et restaurez son état.","Stelle 3&nbsp;Anwendungen für alle deine Ausrüstungsteile oder die einer benachbarten Einheit wieder her und stelle ihren Zustand wieder her.","Ripristini 3 utilizzi a tutto il tuo equipaggiamento o a quello di un'unità adiacente e ne ripristini le condizioni.","Repare 3 usos de todo o equipamento seu ou de uma unidade adjacente e restaure sua condição.","Восстанавливает 3 использования всему снаряжению вашему или соседнего юнита и чинит его состояние.","자신 또는 인접한 유닛의 모든 장비 사용 횟수를 3회 복구하고 상태를 수리합니다.","自分または隣接ユニットの全装備の使用回数を3回分修理し、状態を回復する。","为自己或相邻单位的所有装备修复3次使用次数并恢复其状态。"
+"ABILITY_FIXED_ETERNALSERVITUDE2_DESC","Resurrect an enemy or allied body to full HP. Enemies join your team. The unit takes an extra turn after this one.","","Reanima un cadáver enemigo o aliado con todos sus PS. Los enemigos se unen a tu grupo. La unidad juega un turno extra después de este.","Vous réanimez un cadavre ennemi ou allié avec la totalité de ses PV. Les ennemis rejoignent votre équipe. L'unité joue un tour supplémentaire après celui-ci.","Belebe eine gegnerische oder verbündete Leiche mit vollen LP. Gegner treten deinem Team bei. Die Einheit erhält nach diesem einen zusätzlichen Zug.","Resuscita un cadavere nemico o alleato con tutti i PS. I nemici si uniscono alla tua squadra. L'unità ottiene un turno extra dopo questo.","Ressuscite um corpo inimigo ou aliado com todo o PV. Inimigos se juntam à sua equipe. A unidade joga um turno extra depois deste.","Воскрешает тело врага или союзника с полным здоровьем. Враги переходят на вашу сторону. Юнит получает дополнительный ход после этого.","적 또는 아군의 시체를 체력을 가득 채워 부활시킵니다. 적은 아군이 됩니다. 해당 유닛은 이번 턴 이후 추가 턴을 얻습니다.","敵または味方の死体をHP全快で蘇生する。敵は味方になる。そのユニットはこのターンの後に追加ターンを得る。","将敌方或友方尸体复活并回满生命值。敌人会加入你的队伍。该单位在此回合后获得一个额外回合。"
+"ABILITY_FIXED_CONVERT2_DESC","Inflict Charm 2 on an adjacent unit. Non-boss enemies with less than 25% health join your party. Bosses with 5 HP or less join too.","","Inflige 2 de embrujo a una unidad adyacente. Los enemigos que no sean jefes con menos del 25 % de salud se unen a tu grupo. Los jefes con 5 PS o menos también se unen.","Inflige Charme&nbsp;+2 à une unité adjacente. Les ennemis qui ne sont pas des boss avec moins de 25&nbsp;% de santé rejoignent votre équipe. Les boss avec 5&nbsp;PV ou moins aussi.","Verursacht Bezauberung&nbsp;2 bei einer angrenzenden Einheit. Gegner, die keine Bosse sind und weniger als 25&nbsp;% Gesundheit haben, schließen sich dir an. Bosse mit 5&nbsp;LP oder weniger ebenfalls.","Infligge Fascino 2 a un'unità adiacente. I nemici non boss con meno del 25% di salute si uniscono al tuo gruppo. Anche i boss con 5 PS o meno.","Aplica encanto 2 a uma unidade adjacente. Inimigos que não são chefes com menos de 25% de vida se juntam ao seu grupo. Chefes com 5 PV ou menos também.","Накладывает Очарование 2 на соседнего юнита. Враги, не являющиеся боссами, с менее чем 25% здоровья присоединяются к вам. Боссы с 5 ОЗ или меньше — тоже.","인접한 유닛에게 매혹 2를 부여합니다. 체력이 25% 미만인 보스가 아닌 적은 아군이 됩니다. 체력이 5 이하인 보스도 아군이 됩니다.","隣接するユニットに魅了2を付与する。HPが25%未満のボス以外の敵は仲間になる。HPが5以下のボスも仲間になる。","对相邻单位施加魅惑2。生命值低于25%的非首领敌人会加入你的队伍。生命值不超过5的首领也会加入。"
+"PASSIVE_FIXED_FIREELEMENT_DESC","Fire immunity. Your basic attack, weapon, spells and explosions deal Fire damage. Your basic attack inflicts Burn 2.
+Inflict Burn 1 on units that contact you.
+Your Fire element damage is increased by 1 and inflicts +1 Burn.","","Inmunidad al fuego. El ataque básico, el arma, los hechizos y las explosiones infligen daño de fuego. El ataque básico inflige 2 de quemadura.
+Inflige 1 de quemadura a las unidades que entran en contacto contigo.
+El daño de fuego aumenta en 1 e inflige +1 de quemadura.","Résistance au feu. Votre attaque de base, votre arme, vos sorts et vos explosions infligent des dégâts de feu. Votre attaque de base inflige Brûlure&nbsp;+2.
+Inflige Brûlure&nbsp;+1 aux unités qui vous touchent.
+Vos dégâts de feu augmentent de 1 et infligent Brûlure&nbsp;+1.","Immun gegen Feuer. Grundangriff, Waffe, Zauber und Explosionen verursachen Feuerschaden. Dein Grundangriff verursacht Verbrennung&nbsp;2.
+Einheiten, die dich berühren, erleiden Verbrennung&nbsp;1.
+Dein Feuerschaden ist um 1 erhöht und verursacht +1 Verbrennung.","Immunità al fuoco. Attacco base, arma, incantesimi ed esplosioni infliggono danno da fuoco. L'attacco base infligge Bruciatura 2.
+Infliggi Bruciatura 1 alle unità che ti toccano.
+Il tuo danno da fuoco aumenta di 1 e infligge +1 Bruciatura.","Imunidade a fogo. Ataque básico, arma, encantamentos e explosões causam dano de fogo. O ataque básico aplica queimadura 2.
+Aplica queimadura 1 em unidades que encostam em você.
+Seu dano de fogo aumenta em 1 e aplica +1 de queimadura.","Иммунитет к огню. Базовая атака, оружие, заклинания и взрывы наносят урон огнём. Базовая атака накладывает Горение 2.
+Накладывает Горение 1 на касающихся вас юнитов.
+Ваш урон огнём увеличен на 1 и накладывает +1 Горение.","화염 면역. 기본 공격, 무기, 주문, 폭발이 화염 피해를 줍니다. 기본 공격이 화상 2를 부여합니다.
+자신과 접촉한 유닛에게 화상 1을 부여합니다.
+화염 피해가 1 증가하고 화상을 +1 부여합니다.","火炎無効。基本攻撃、武器、呪文、爆発が火炎ダメージを与える。基本攻撃は火傷2を付与する。
+接触したユニットに火傷1を付与する。
+火炎ダメージが1増加し、火傷を+1付与する。","免疫火焰。基础攻击、武器、法术和爆炸造成火焰伤害。基础攻击施加燃烧2。
+对接触你的单位施加燃烧1。
+你的火焰伤害提高1，并额外施加1层燃烧。"
+"PASSIVE_FIXED_FIREELEMENT2_DESC","Fire immunity. Your basic attack, weapon, spells and explosions deal Fire damage. Your basic attack inflicts Burn 5.
+Inflict Burn 3 on units that contact you.
+Your Fire element damage is increased by 2 and inflicts +3 Burn.","","Inmunidad al fuego. El ataque básico, el arma, los hechizos y las explosiones infligen daño de fuego. El ataque básico inflige 5 de quemadura.
+Inflige 3 de quemadura a las unidades que entran en contacto contigo.
+El daño de fuego aumenta en 2 e inflige +3 de quemadura.","Résistance au feu. Votre attaque de base, votre arme, vos sorts et vos explosions infligent des dégâts de feu. Votre attaque de base inflige Brûlure&nbsp;+5.
+Inflige Brûlure&nbsp;+3 aux unités qui vous touchent.
+Vos dégâts de feu augmentent de 2 et infligent Brûlure&nbsp;+3.","Immun gegen Feuer. Grundangriff, Waffe, Zauber und Explosionen verursachen Feuerschaden. Dein Grundangriff verursacht Verbrennung&nbsp;5.
+Einheiten, die dich berühren, erleiden Verbrennung&nbsp;3.
+Dein Feuerschaden ist um 2 erhöht und verursacht +3 Verbrennung.","Immunità al fuoco. Attacco base, arma, incantesimi ed esplosioni infliggono danno da fuoco. L'attacco base infligge Bruciatura 5.
+Infliggi Bruciatura 3 alle unità che ti toccano.
+Il tuo danno da fuoco aumenta di 2 e infligge +3 Bruciatura.","Imunidade a fogo. Ataque básico, arma, encantamentos e explosões causam dano de fogo. O ataque básico aplica queimadura 5.
+Aplica queimadura 3 em unidades que encostam em você.
+Seu dano de fogo aumenta em 2 e aplica +3 de queimadura.","Иммунитет к огню. Базовая атака, оружие, заклинания и взрывы наносят урон огнём. Базовая атака накладывает Горение 5.
+Накладывает Горение 3 на касающихся вас юнитов.
+Ваш урон огнём увеличен на 2 и накладывает +3 Горение.","화염 면역. 기본 공격, 무기, 주문, 폭발이 화염 피해를 줍니다. 기본 공격이 화상 5를 부여합니다.
+자신과 접촉한 유닛에게 화상 3을 부여합니다.
+화염 피해가 2 증가하고 화상을 +3 부여합니다.","火炎無効。基本攻撃、武器、呪文、爆発が火炎ダメージを与える。基本攻撃は火傷5を付与する。
+接触したユニットに火傷3を付与する。
+火炎ダメージが2増加し、火傷を+3付与する。","免疫火焰。基础攻击、武器、法术和爆炸造成火焰伤害。基础攻击施加燃烧5。
+对接触你的单位施加燃烧3。
+你的火焰伤害提高2，并额外施加3层燃烧。"
+"PASSIVE_FIXED_ICEELEMENT_DESC","Ice immunity. You can damage frozen units. Your basic attack, weapon, spells and explosions deal Ice damage. Your basic attack inflicts Slow 2 and has a 20% chance to Freeze.
+Units that contact you take 1 Ice Damage, Slow 2, and have a 5% chance to Freeze.","","Inmunidad al hielo. Puede dañar a unidades congeladas. El ataque básico, el arma, los hechizos y las explosiones infligen daño de hielo. El ataque básico inflige 2 de ralentización y tiene un 20 % de probabilidad de congelar.
+Las unidades que entran en contacto contigo sufren 1 de daño de hielo, 2 de ralentización y tienen un 5 % de probabilidad de sufrir congelación.","Résistance au gel. Vous pouvez infliger des dégâts aux unités gelées. Votre attaque de base, votre arme, vos sorts et vos explosions infligent des dégâts de glace. Votre attaque de base inflige Lenteur&nbsp;+2 et a 20&nbsp;% de chances de geler.
+Les unités qui vous touchent subissent 1&nbsp;dégât de glace, Lenteur&nbsp;+2 et ont 5&nbsp;% de chances d'être gelées.","Immun gegen Eis. Du kannst eingefrorene Einheiten verletzen. Grundangriff, Waffe, Zauber und Explosionen verursachen Eisschaden. Dein Grundangriff verursacht Verlangsamung&nbsp;2 und friert mit 20%iger Wahrscheinlichkeit ein.
+Einheiten, die dich berühren, erleiden 1&nbsp;Eisschaden, Verlangsamung&nbsp;2 und frieren mit 5%iger Wahrscheinlichkeit ein.","Immunità al ghiaccio. Puoi infliggere danno alle unità congelate. Attacco base, arma, incantesimi ed esplosioni infliggono danno da ghiaccio. L'attacco base infligge Rallentamento 2 e ha il 20% di probabilità di congelare.
+Le unità che ti toccano subiscono 1 danno da ghiaccio, Rallentamento 2 e hanno il 5% di probabilità di essere congelate.","Imunidade a gelo. Pode causar dano a unidades congeladas. Ataque básico, arma, encantamentos e explosões causam dano de gelo. O ataque básico aplica lentidão 2 e tem 20% de chance de congelar.
+Unidades que encostam em você sofrem 1 de dano de gelo, lentidão 2 e têm 5% de chance de congelar.","Иммунитет ко льду. Может ранить замороженных. Базовая атака, оружие, заклинания и взрывы наносят урон льдом. Базовая атака накладывает Замедление 2 и с шансом 20% замораживает.
+Касающиеся вас юниты получают 1 урона льдом, Замедление 2 и с шансом 5% замерзают.","냉기 면역. 빙결된 유닛에게도 피해를 줄 수 있습니다. 기본 공격, 무기, 주문, 폭발이 냉기 피해를 줍니다. 기본 공격이 둔화 2를 부여하고 20% 확률로 빙결시킵니다.
+자신과 접촉한 유닛은 냉기 피해 1과 둔화 2를 받고 5% 확률로 빙결됩니다.","氷無効。凍結したユニットにもダメージを与えられる。基本攻撃、武器、呪文、爆発が氷ダメージを与える。基本攻撃は鈍足2を付与し、20%の確率で凍結させる。
+接触したユニットは氷ダメージ1と鈍足2を受け、5%の確率で凍結する。","免疫冰霜。可以伤害被冻结的单位。基础攻击、武器、法术和爆炸造成冰霜伤害。基础攻击施加减速2，并有20%几率冻结。
+接触你的单位受到1点冰霜伤害和减速2，并有5%几率被冻结。"
+"PASSIVE_FIXED_ICEELEMENT2_DESC","+2 Brace. Ice immunity. You can damage frozen units. Your basic attack, weapon, spells and explosions deal Ice damage. Your basic attack inflicts Slow 5 and has a 50% chance to Freeze.
+Units that contact you take 3 Ice Damage, Slow 2, and have a 15% chance to Freeze.","","+2 de refuerzo e inmunidad al hielo. Puede dañar a unidades congeladas. El ataque básico, el arma, los hechizos y las explosiones infligen daño de hielo. El ataque básico inflige 5 de ralentización y tiene un 50 % de probabilidad de congelar.
+Las unidades que entran en contacto contigo sufren 3 de daño de hielo, 2 de ralentización y tienen un 15 % de probabilidad de sufrir congelación.","Garde&nbsp;+2. Résistance au gel. Vous pouvez infliger des dégâts aux unités gelées. Votre attaque de base, votre arme, vos sorts et vos explosions infligent des dégâts de glace. Votre attaque de base inflige Lenteur&nbsp;+5 et a 50&nbsp;% de chances de geler.
+Les unités qui vous touchent subissent 3&nbsp;dégâts de glace, Lenteur&nbsp;+2 et ont 15&nbsp;% de chances d'être gelées.","+2&nbsp;Abwehr. Immun gegen Eis. Du kannst eingefrorene Einheiten verletzen. Grundangriff, Waffe, Zauber und Explosionen verursachen Eisschaden. Dein Grundangriff verursacht Verlangsamung&nbsp;5 und friert mit 50%iger Wahrscheinlichkeit ein.
+Einheiten, die dich berühren, erleiden 3&nbsp;Eisschaden, Verlangsamung&nbsp;2 und frieren mit 15%iger Wahrscheinlichkeit ein.","+2 alla Guardia. Immunità al ghiaccio. Puoi infliggere danno alle unità congelate. Attacco base, arma, incantesimi ed esplosioni infliggono danno da ghiaccio. L'attacco base infligge Rallentamento 5 e ha il 50% di probabilità di congelare.
+Le unità che ti toccano subiscono 3 danni da ghiaccio, Rallentamento 2 e hanno il 15% di probabilità di essere congelate.","+2 de defesa. Imunidade a gelo. Pode causar dano a unidades congeladas. Ataque básico, arma, encantamentos e explosões causam dano de gelo. O ataque básico aplica lentidão 5 e tem 50% de chance de congelar.
+Unidades que encostam em você sofrem 3 de dano de gelo, lentidão 2 e têm 15% de chance de congelar.","+2 Стойкость. Иммунитет ко льду. Может ранить замороженных. Базовая атака, оружие, заклинания и взрывы наносят урон льдом. Базовая атака накладывает Замедление 5 и с шансом 50% замораживает.
+Касающиеся вас юниты получают 3 урона льдом, Замедление 2 и с шансом 15% замерзают.","버티기 +2. 냉기 면역. 빙결된 유닛에게도 피해를 줄 수 있습니다. 기본 공격, 무기, 주문, 폭발이 냉기 피해를 줍니다. 기본 공격이 둔화 5를 부여하고 50% 확률로 빙결시킵니다.
+자신과 접촉한 유닛은 냉기 피해 3과 둔화 2를 받고 15% 확률로 빙결됩니다.","踏ん張り+2。氷無効。凍結したユニットにもダメージを与えられる。基本攻撃、武器、呪文、爆発が氷ダメージを与える。基本攻撃は鈍足5を付与し、50%の確率で凍結させる。
+接触したユニットは氷ダメージ3と鈍足2を受け、15%の確率で凍結する。","+2格挡。免疫冰霜。可以伤害被冻结的单位。基础攻击、武器、法术和爆炸造成冰霜伤害。基础攻击施加减速5，并有50%几率冻结。
+接触你的单位受到3点冰霜伤害和减速2，并有15%几率被冻结。"
+"PASSIVE_FIXED_LIGHTNINGELEMENT_DESC","Electric immunity. Your basic attack, weapon, spells and explosions deal Electric damage. Your basic attack deals +2 damage and has a 15% chance to Stun.
+When you deal Electric Damage, gain +1 Charge.","","Inmunidad eléctrica. El ataque básico, el arma, los hechizos y las explosiones infligen daño eléctrico. El ataque básico inflige +2 de daño y tiene un 15 % de probabilidad de aturdir.
+Cuando inflige daño eléctrico, obtiene +1 carga.","Résistance à l'électricité. Votre attaque de base, votre arme, vos sorts et vos explosions infligent des dégâts électriques. Votre attaque de base inflige +2&nbsp;dégâts et a 15&nbsp;% de chances d'étourdir.
+Charge&nbsp;+1 lorsque vous infligez des dégâts électriques.","Immun gegen Elektrizität. Grundangriff, Waffe, Zauber und Explosionen verursachen Elektroschaden. Dein Grundangriff verursacht +2&nbsp;Schaden und betäubt mit 15%iger Wahrscheinlichkeit.
+Wenn du elektrischen Schaden verursachst, erhältst du +1&nbsp;Aufladung.","Immunità all'elettricità. Attacco base, arma, incantesimi ed esplosioni infliggono danno elettrico. L'attacco base infligge +2 danni e ha il 15% di probabilità di stordire.
+Quando infliggi danno elettrico, ottieni +1 Carica.","Imunidade a eletricidade. Ataque básico, arma, encantamentos e explosões causam dano elétrico. O ataque básico causa +2 de dano e tem 15% de chance de atordoar.
+Ao causar dano elétrico, ganha +1 de carga.","Иммунитет к электричеству. Базовая атака, оружие, заклинания и взрывы наносят урон электричеством. Базовая атака наносит +2 урона и с шансом 15% оглушает.
+Нанося урон электричеством, получаете +1 Заряд.","전기 면역. 기본 공격, 무기, 주문, 폭발이 전기 피해를 줍니다. 기본 공격이 피해를 +2 더 주고 15% 확률로 기절시킵니다.
+전기 피해를 주면 충전을 +1 얻습니다.","電撃無効。基本攻撃、武器、呪文、爆発が電撃ダメージを与える。基本攻撃のダメージが+2され、15%の確率でスタンさせる。
+電撃ダメージを与えるとチャージを+1得る。","免疫电击。基础攻击、武器、法术和爆炸造成电击伤害。基础攻击额外造成2点伤害，并有15%几率眩晕。
+造成电击伤害时，获得+1充能。"
+"PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC","Electric immunity. Your basic attack, weapon, spells and explosions deal Electric damage. Your basic attack deals +4 damage and has a 40% chance to Stun.
+When you deal Electric Damage, gain +1 Charge for each point of damage dealt.","","Inmunidad eléctrica. El ataque básico, el arma, los hechizos y las explosiones infligen daño eléctrico. El ataque básico inflige +4 de daño y tiene un 40 % de probabilidad de aturdir.
+Cuando inflige daño eléctrico, obtiene +1 carga por cada punto de daño infligido.","Résistance à l'électricité. Votre attaque de base, votre arme, vos sorts et vos explosions infligent des dégâts électriques. Votre attaque de base inflige +4&nbsp;dégâts et a 40&nbsp;% de chances d'étourdir.
+Charge&nbsp;+1 pour chaque point de dégâts infligés lorsque vous infligez des dégâts électriques.","Immun gegen Elektrizität. Grundangriff, Waffe, Zauber und Explosionen verursachen Elektroschaden. Dein Grundangriff verursacht +4&nbsp;Schaden und betäubt mit 40%iger Wahrscheinlichkeit.
+Wenn du elektrischen Schaden verursachst, erhältst du +1&nbsp;Aufladung für jeden verursachten Schadenspunkt.","Immunità all'elettricità. Attacco base, arma, incantesimi ed esplosioni infliggono danno elettrico. L'attacco base infligge +4 danni e ha il 40% di probabilità di stordire.
+Quando infliggi danno elettrico, ottieni +1 Carica per ogni punto di danno inflitto.","Imunidade a eletricidade. Ataque básico, arma, encantamentos e explosões causam dano elétrico. O ataque básico causa +4 de dano e tem 40% de chance de atordoar.
+Ao causar dano elétrico, ganha +1 de carga para cada ponto de dano causado.","Иммунитет к электричеству. Базовая атака, оружие, заклинания и взрывы наносят урон электричеством. Базовая атака наносит +4 урона и с шансом 40% оглушает.
+Нанося урон электричеством, получаете +1 Заряд за каждую единицу урона.","전기 면역. 기본 공격, 무기, 주문, 폭발이 전기 피해를 줍니다. 기본 공격이 피해를 +4 더 주고 40% 확률로 기절시킵니다.
+전기 피해를 주면 준 피해 1당 충전을 +1 얻습니다.","電撃無効。基本攻撃、武器、呪文、爆発が電撃ダメージを与える。基本攻撃のダメージが+4され、40%の確率でスタンさせる。
+電撃ダメージを与えると、与えたダメージ1につきチャージを+1得る。","免疫电击。基础攻击、武器、法术和爆炸造成电击伤害。基础攻击额外造成4点伤害，并有40%几率眩晕。
+造成电击伤害时，每造成1点伤害获得+1充能。"

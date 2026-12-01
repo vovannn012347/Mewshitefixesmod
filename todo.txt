@@ -1,9 +1,7 @@
-+-fix jonny cultists faction when jonny enslaved
+X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intended, not a bug, leave it
  -make ability a castable conditional spawn ability with targeting to make faction be inherited
 -fix spinnerete spawns not inheriting faction
  -make ability a castable conditional spawn ability with targeting to make faction be inherited
--recalculate stats of bosses to go on par with 
-
 -disease disorders make heal conditions match description
  -The Common Cold - heal condition is every round
  -The Flu - heal condition is every round
@@ -47,7 +45,7 @@
 -add elemental attacks to mage starting attack pool (mage attack but elemental type)
 -grow head - increase head size cumulatively
 
--jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
+-DONE (paws == aspect of the same element, sums of both, element on basic/weapon/spells/explosions, new descs; paws kept in the pool) jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
 
 -make a wish - add small chance to do add stat permanently and do not state it
 -path of (someone) ability - make a non-permanent ability at slot 5, like path of the void
@@ -79,6 +77,81 @@ unga bunga:
  change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
 
 
+-split physical hits from their element part (Holy, Poison, ...)
+ -why: an element on the whole hit makes element-immune units immune to the physical part too
+ -mechanism (vanilla precedent ChaosStacyAttack -> chain_ability ChaosStacyAttackChain): parent = physical hit without element,
+  chain_ability = 0-damage hit in the same direction/tile that only carries the element (and element-only effects)
+  -check: chained hit triggers on-hit reactions (revenge, thorns, counters) a second time; lobbed/tile chains must land on the same tile
+ -Holy on physical hits: BasicMedicMelee, BasicMedicRanged, HolyWeapon (+2), LickHeal (+2, also Water), Holy Water (wp_HolyWater, also Water);
+  passives AddElementsToBasicAttack Holy: Nurse set bonus, Child's Crown
+ -Poison on physical hits (just added as whole-hit element, candidates to split): Laced Needle, Dr. Mangler jab, Dack swat, Uranium Rod,
+  Irradiated Object, Trampy dump, Dump, Bad Gas, Burp, Nightshade + all AddElementsToBasicAttack Poison passives
+ -user: only for abilities that do not move anything (no knockback/pull/dash), element part as an instant second hit on the same target
+
+
+-test results 2026-12-01 (from the user)
+ -Borrowed Time: works
+ -Infestation: works on turn start
+ -Flu, Pox, Ebola, Covid: in testing
+ -Spinnerette: empty SpawnThingOnDamage.overwrite {} spawned default fleas at 100% (empty overwrite = defaults, not removal) - fixed by the user locally
+ -Jonny charmed: cultists don't change faction - CROSSED OUT (not a bug)
+ -Acute Stress Reaction: threshold formula didn't read max HP - reworked with Temporary buffs (also Nisshoki Bandana), retest
+
+-Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
+ -DONE: tier 2 only (tier 1 vanilla): allied bodies too, only enemies convert, no re-capture of familiars, no mana cost change; new tier 2 desc
+
+-Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
+-Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
+ -DONE: bosses at 5 HP or less join (flat 5, no percent); NO last-enemy check - no keyword/formula for it in our data; new desc
+  -Marshmallow (MedicCat) precedent: RunWhenLastPlayerCatIsCharmed { allow_decision_mid_turn true  legacy_savekey ... } - when your last cat is charmed she runs off with it (saved via legacy savekey, LegacySpawnSavedCatIfExists brings it back later)
+-diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn) - DONE
+
+-test results 2026-12-01 evening
+ -Alien Blaster, Mega Alien Blaster, Robotic Arm: work
+ -Burp, Trampy dump, Chubs goop: poison food (element). Nightshade (single-target melee): doesn't -> element removed from single-target melee hits
+ -poisoned food tint shows (overtinted -> softened to [.6 1 .6 1])
+ -to test: food poisoned by the Poison STATUS only - use Poison Nail (straight shot, Poison 1, no element)
+-Electrolyze: broken - same pattern as the blasters (CurrentWeaponDamageUp 3 + CurrentWeaponAddElectricElement 1 applied as statuses on the cat), details pending
+
+-Soulless rework (strong disorder with a price: looks and acts like a cat, but isn't one) - DONE, to test
+ -Electrolyze: discharge arc around the cat, area +.25 per discharge (user: fine)
+ -Hone, Sharpen, Energizer, Gurgitator: refresh weapon instead of the damage buff
+ -Mixup: refresh basic attack instead of the crit buff
+ -First Strike, Bullseye: Marked on all enemies at battle start
+ -Feed: spawns an invulnerable Steel Leech
+ -immune to Permanent Madness from any source
+ -Call Over / Meow: unchanged on purpose (creepy behavior)
+
+-test results 2026-12-01 late
+ -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted
+ -everything else tested and works (incl. Soulless rework, ASR/Bandana, diseases, Protect the Weak, Convert 2 range)
+
+-quick batch 2026-12-01 - DONE, to test
+ -cumulative blast -> physical_spell
+ -counterspell -> colorless pool; push -> psychic pool
+ -rare candy (LevelUp in combat shops) already 20 = rare price (user's earlier patch)
+ -Tracy: food stocks small 20/10 coins + large 60/25 coins; special item rare 2 / very rare 1 (special day, 15+ tier)
+ -0/0-health shield-only enemies get 1 health
+ -Repair: lvl1 1 use no condition, lvl2 3 uses + condition
+
+
+-mage darts + Liquid Metal 2026-12-01 - DONE, to test
+ -6 darts in the mage attack pool (all show as "Magic Dart", no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
+ -Frost dart damages frozen targets (FreezePiercing)
+ -wet target + Frost dart = always Freeze; wet target + Shock dart = always Stun
+ -Liquid Metal: dodge plays liquidmetaldodge, death plays liquidmetalDying (SetAnimationAlts at battle start; unsure "dodge" is accepted there)
+ -Liquid Metal counts for both Cyborg and Bionic sets
+
+-Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01 - DONE, to test
+ -Animate Dead 2: raises an allied body (incl. a dead cat?) to full HP without converting it; enemy body converts + becomes familiar; extra turn
+ -Animate Dead 2 on an enemy that already was a familiar: no second captured-familiar mark (empty Conditional_Familiar {} Else {} - check it parses)
+ -Animate Dead 1: unchanged (enemy bodies only)
+ -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
+ -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)
+ -element on: basic attack, weapon ability, spells, explosions (bombs); Fire: Burn on all fire damage; Lightning: Charge from all electric damage
+ -both paws + aspect of one element on the same cat: effects stack (double burn/stun rolls) - check it isn't absurd
+
+-LAST (after all other planned todos): recalculate stats of bosses to go on par with
 -recalculate boss/enemy abilities to scale with stats instead of flat damage
  -why: most of these units have all-5 stats and abilities with SET damage, so stat debuffs (weakness, str/dex/int down) do nothing to them
  -scaling rules (same as vanilla attacks):
@@ -209,66 +282,3 @@ unga bunga:
   -Throbbing Servant (Parasiter): ParasiterSpawn
   -Throbbing Turret (ThrobbingTurret): SpawnClot
   -WereMan (WereMan): CaveWomanBirth
-
-
--split physical hits from their element part (Holy, Poison, ...)
- -why: an element on the whole hit makes element-immune units immune to the physical part too
- -mechanism (vanilla precedent ChaosStacyAttack -> chain_ability ChaosStacyAttackChain): parent = physical hit without element,
-  chain_ability = 0-damage hit in the same direction/tile that only carries the element (and element-only effects)
-  -check: chained hit triggers on-hit reactions (revenge, thorns, counters) a second time; lobbed/tile chains must land on the same tile
- -Holy on physical hits: BasicMedicMelee, BasicMedicRanged, HolyWeapon (+2), LickHeal (+2, also Water), Holy Water (wp_HolyWater, also Water);
-  passives AddElementsToBasicAttack Holy: Nurse set bonus, Child's Crown
- -Poison on physical hits (just added as whole-hit element, candidates to split): Laced Needle, Dr. Mangler jab, Dack swat, Uranium Rod,
-  Irradiated Object, Trampy dump, Dump, Bad Gas, Burp, Nightshade + all AddElementsToBasicAttack Poison passives
-
-
--test results 2026-12-01 (from the user)
- -Borrowed Time: works
- -Infestation: works on turn start
- -Flu, Pox, Ebola, Covid: in testing
- -Spinnerette: empty SpawnThingOnDamage.overwrite {} spawned default fleas at 100% (empty overwrite = defaults, not removal) - fixed by the user locally
- -Jonny charmed: cultists don't change faction (faction self doesn't follow charm?) - check enslaved (FactionConversion) vs charmed
- -Acute Stress Reaction: threshold formula didn't read max HP - reworked with Temporary buffs (also Nisshoki Bandana), retest
-
--Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
-
--Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
--Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
-  -Marshmallow (MedicCat) precedent: RunWhenLastPlayerCatIsCharmed { allow_decision_mid_turn true  legacy_savekey ... } - when your last cat is charmed she runs off with it (saved via legacy savekey, LegacySpawnSavedCatIfExists brings it back later)
--diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn) - DONE
-
--test results 2026-12-01 evening
- -Alien Blaster, Mega Alien Blaster, Robotic Arm: work
- -Burp, Trampy dump, Chubs goop: poison food (element). Nightshade (single-target melee): doesn't -> element removed from single-target melee hits
- -poisoned food tint shows (overtinted -> softened to [.6 1 .6 1])
- -to test: food poisoned by the Poison STATUS only - use Poison Nail (straight shot, Poison 1, no element)
--Electrolyze: broken - same pattern as the blasters (CurrentWeaponDamageUp 3 + CurrentWeaponAddElectricElement 1 applied as statuses on the cat), details pending
-
--Soulless rework (strong disorder with a price: looks and acts like a cat, but isn't one) - DONE, to test
- -Electrolyze: discharge arc around the cat, area +.25 per discharge (user: fine)
- -Hone, Sharpen, Energizer, Gurgitator: refresh weapon instead of the damage buff
- -Mixup: refresh basic attack instead of the crit buff
- -First Strike, Bullseye: Marked on all enemies at battle start
- -Feed: spawns an invulnerable Steel Leech
- -immune to Permanent Madness from any source
- -Call Over / Meow: unchanged on purpose (creepy behavior)
-
--test results 2026-12-01 late
- -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted
- -everything else tested and works (incl. Soulless rework, ASR/Bandana, diseases, Protect the Weak, Convert 2 range)
-
--quick batch 2026-12-01 - DONE, to test
- -cumulative blast -> physical_spell
- -counterspell -> colorless pool; push -> psychic pool
- -rare candy (LevelUp in combat shops) already 20 = rare price (user's earlier patch)
- -Tracy: food stocks small 20/10 coins + large 60/25 coins; special item rare 2 / very rare 1 (special day, 15+ tier)
- -0/0-health shield-only enemies get 1 health
- -Repair: lvl1 1 use no condition, lvl2 3 uses + condition
-
-
--mage darts + Liquid Metal 2026-12-01 - DONE, to test
- -6 darts in the mage attack pool (all show as "Magic Dart", no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
- -Frost dart damages frozen targets (FreezePiercing)
- -wet target + Frost dart = always Freeze; wet target + Shock dart = always Stun
- -Liquid Metal: dodge plays liquidmetaldodge, death plays liquidmetalDying (SetAnimationAlts at battle start; unsure "dodge" is accepted there)
- -Liquid Metal counts for both Cyborg and Bionic sets
