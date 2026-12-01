@@ -143,7 +143,8 @@ unga bunga:
 
 -Mind Control 2 capture 2026-12-02 - DONE, to test
  -1st cast on a non-boss: permanent charm + extra turn, NOT captured; 2nd cast on the same (charmed) unit: captured + joins
- -can the 2nd cast even target a charmed enemy? (vanilla aoe_restrictions enemies_only - if charmed units don't count as enemies, the target needs changing)
+ -Mind Control 1+2 now target any living unit; allies get only Charmed 1 (not permanent); 2nd cast on a charmed ally: FactionConversion back to your side, no capture
+ -unit charmed by Convert (Charmed 2), then Mind Control 2: captured right away
  -boss: 1st cast Charmed 1 (vanilla); 2nd cast while still charmed at 5 HP or less: captured; above 5 HP: only charmed again
  -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
  -extra turn: vanilla had it outside damage_instance (probably never worked) - now inside, check it happens
