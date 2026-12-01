@@ -21,15 +21,61 @@ BrainInAJar {
 	}
 }
 
-//threshold: 25% max health or 5, whichever is higher
+//+3 damage and an extra move while at 25% max health or 5, whichever is higher (Temporary buffs)
 RisingSunBandana {
 	desc "ARMOR_FIXED_RISINGSUNBANDANA_DESC"
 
-	passives {
-		PassiveAtHealthThreshold {
-			threshold "max(X*.25, 5)"
-		}
-	}
+    passives {
+        //vanilla flat-5 passive switched off (its threshold can't take a formula/percent)
+        PassiveAtHealthThreshold.overwrite {
+            threshold 0
+            mode less_or_equal
+            passives {
+            }
+        }
+        //low health = 25% max HP or 5, whichever is higher (same check as Medic's Convert 2)
+        //1) every own turn start: buff for one round (until the next own turn start)
+        StatusEachTurnBegin {
+            Conditional_HealthThreshold {
+                threshold_flat 5
+                threshold_percent 25%
+                Temporary {
+                    status DamageUp
+                    stacks 3
+                    turns 1
+                    expires_on_begin_turn true
+                }
+                Temporary {
+                    status ExtraMovePoints
+                    stacks 1
+                    turns 1
+                    expires_on_begin_turn true
+                }
+            }
+        }
+        //2) when hit (once per turn) and now low: buff right away, so revenge/counters get it too
+        StatusOnTookDamage {
+            Conditional_FirstApplicationThisTurn {
+                key RisingSunBandana_LowHealth
+                Conditional_HealthThreshold {
+                    threshold_flat 5
+                    threshold_percent 25%
+                    Temporary {
+                        status DamageUp
+                        stacks 3
+                        turns 1
+                        expires_on_begin_turn true
+                    }
+                    Temporary {
+                        status ExtraMovePoints
+                        stacks 1
+                        turns 1
+                        expires_on_begin_turn true
+                    }
+                }
+            }
+        }
+    }
 }
 
 ToxicCanister {

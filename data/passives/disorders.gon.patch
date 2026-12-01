@@ -96,13 +96,44 @@ BorrowedTime {
     }
 }
 
-//=== Acute Stress Reaction: threshold is 25% max health or 5, whichever is higher ===
+//=== Acute Stress Reaction: +6 while at 25% max health or 5, whichever is higher (Temporary buffs, see below) ===
 ASRFight {
     desc "DISORDER_FIXED_ASRFIGHT_DESC"
 
     passives {
-        StatsAtLowHealth {
-            threshold "max(X*.25, 5)"
+        //vanilla flat-5 passive switched off (its threshold can't take a formula/percent)
+        StatsAtLowHealth.overwrite {
+            threshold 0
+        }
+        //low health = 25% max HP or 5, whichever is higher (same check as Medic's Convert 2)
+        //1) every own turn start: buff for one round (until the next own turn start)
+        StatusEachTurnBegin {
+            Conditional_HealthThreshold {
+                threshold_flat 5
+                threshold_percent 25%
+                Temporary {
+                    status StrengthUp
+                    stacks 6
+                    turns 1
+                    expires_on_begin_turn true
+                }
+            }
+        }
+        //2) when hit (once per turn) and now low: buff right away, so revenge/counters get it too
+        StatusOnTookDamage {
+            Conditional_FirstApplicationThisTurn {
+                key ASRFight_LowHealth
+                Conditional_HealthThreshold {
+                    threshold_flat 5
+                    threshold_percent 25%
+                    Temporary {
+                        status StrengthUp
+                        stacks 6
+                        turns 1
+                        expires_on_begin_turn true
+                    }
+                }
+            }
         }
     }
 }
@@ -111,8 +142,39 @@ ASRFlight {
     desc "DISORDER_FIXED_ASRFLIGHT_DESC"
 
     passives {
-        StatsAtLowHealth {
-            threshold "max(X*.25, 5)"
+        //vanilla flat-5 passive switched off (its threshold can't take a formula/percent)
+        StatsAtLowHealth.overwrite {
+            threshold 0
+        }
+        //low health = 25% max HP or 5, whichever is higher (same check as Medic's Convert 2)
+        //1) every own turn start: buff for one round (until the next own turn start)
+        StatusEachTurnBegin {
+            Conditional_HealthThreshold {
+                threshold_flat 5
+                threshold_percent 25%
+                Temporary {
+                    status SpeedUp
+                    stacks 6
+                    turns 1
+                    expires_on_begin_turn true
+                }
+            }
+        }
+        //2) when hit (once per turn) and now low: buff right away, so revenge/counters get it too
+        StatusOnTookDamage {
+            Conditional_FirstApplicationThisTurn {
+                key ASRFlight_LowHealth
+                Conditional_HealthThreshold {
+                    threshold_flat 5
+                    threshold_percent 25%
+                    Temporary {
+                        status SpeedUp
+                        stacks 6
+                        turns 1
+                        expires_on_begin_turn true
+                    }
+                }
+            }
         }
     }
 }
