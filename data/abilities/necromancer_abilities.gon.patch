@@ -46,7 +46,8 @@ AnimateDead {
     }
 }
 //Animate Dead 2: any body (ally or enemy), full HP, joins and is captured; extra turn only for a unit that was already captured
-//(player cats are uncapturable, so they just get raised)
+//PlayerCat and everything with variant_of PlayerCat (shades, mini-mes, clones, flesh golem...) has properties { uncapturable true },
+//so those just get raised; CustomEnemyCat sets uncapturable false + capture_as_cat true - dropping uncapturable lets cats be captured here too
 AnimateDead2 {
     meta {
         desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"

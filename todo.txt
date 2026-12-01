@@ -134,7 +134,7 @@ unga bunga:
  -Liquid Metal counts for both Cyborg and Bionic sets
 
 -Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01 - DONE, to test
- -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat: raised, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
+ -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat / anything variant_of PlayerCat (uncapturable true): raised, not captured, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
  -Animate Dead 1: unchanged (enemy bodies only)
  -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
  -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)
