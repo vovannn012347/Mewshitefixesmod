@@ -22,7 +22,7 @@ X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intende
   Poison element on the chosen abilities; AddElementsToBasicAttack Poison on the poison basic-attack passives
  -still open:
   -Burp 2 poison cloud: DONE (chain spawn of Gasper's GasCloud in front), test the tile placement
-  -Control Plants: add a second ability that applies poison, launched right after (consecutively)
+  -X- Control Plants: second poison ability launched right after - DROPPED by the user (no second-ability chaining)
   -enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse):
    where it makes sense, allow targeting a tile + poison influence on the tile as a SEPARATE hit (see split section below)
   -Wither: logically should wither food into a rotten version (no rotten food pickup exists in vanilla)
