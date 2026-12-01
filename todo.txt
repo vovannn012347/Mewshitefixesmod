@@ -23,9 +23,9 @@ X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intende
  -still open:
   -Burp 2 poison cloud: DONE (chain spawn of Gasper's GasCloud in front), test the tile placement
   -X- Control Plants: second poison ability launched right after - DROPPED by the user (no second-ability chaining)
-  -enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse):
+  -X- SKIPPED by the user: enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse):
    where it makes sense, allow targeting a tile + poison influence on the tile as a SEPARATE hit (see split section below)
-  -Wither: logically should wither food into a rotten version (no rotten food pickup exists in vanilla)
+  -X- SKIPPED by the user: Wither: logically should wither food into a rotten version (no rotten food pickup exists in vanilla)
   -Crohn's poop: DONE (Poison element); Pickpocket 2: no (not a tile effect); RNG Cannon 2: no element (status only)
   -Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood: DONE (green tint); open: Fire on them (no cooked-poisoned-big version), real art later?
   -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
@@ -114,7 +114,7 @@ unga bunga:
  -Call Over / Meow: unchanged on purpose (creepy behavior)
 
 -test results 2026-12-01 late
- -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted
+ -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted (dead TransformOnStatusThreshold lines in the food patch: left as is - SKIPPED by the user)
  -everything else tested and works (incl. Soulless rework, ASR/Bandana, diseases, Protect the Weak, Convert 2 range)
 
 -quick batch 2026-12-01 - DONE, to test
