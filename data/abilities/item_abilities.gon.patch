@@ -75,7 +75,31 @@ wp_PoisonVial {
     }
 }
 
+wp_LacedNeedle {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
 wp_Garbage {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+wp_UraniumRod {
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
+
+wp_IrradiatedObject_Poison { //only the poison variant
     damage_instance {
         elements [
             Poison
