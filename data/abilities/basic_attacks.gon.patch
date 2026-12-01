@@ -32,7 +32,7 @@ BasicMetronome {
 }
 
 //=== Mage elemental basic attacks: Magic Dart (this mod's damage formula is inherited via variant_of) + element + 1 of its status
-//(Stun as a 15% chance like Lightning Paws, Slow instead of Freeze like Ice Paws' guaranteed part - a guaranteed Stun/Freeze would lock enemies)
+//Fire Burn 1 | Frost Slow 1, Freeze if wet, hits frozen | Shock Stun if wet, else 15% | Poison 1 | Piercing (Shadow) Bleed 1 | Earth Petrify 1
 BasicMagicFire {
     variant_of BasicMagicShortRanged
 
@@ -59,12 +59,21 @@ BasicMagicIce {
         desc "ABILITY_BASICMAGICICE_DESC"
     }
 
+    //cryomage: can damage frozen units (like Ice Paws)
+    bonus_passives {
+        FreezePiercing 1
+    }
+
     damage_instance {
         elements [
             Ice
         ]
         effects {
             Slow 1
+            Conditional_HasStatus { //guaranteed Freeze on a wet target
+                status Wet
+                Freeze 1
+            }
         }
     }
 }
@@ -82,7 +91,72 @@ BasicMagicElectric {
             Electric
         ]
         effects {
-            Stun [1 .15]
+            Conditional_HasStatus { //guaranteed Stun on a wet target, 15% otherwise
+                status Wet
+                Stun 1
+            } Else {
+                Stun [1 .15]
+            }
+        }
+    }
+}
+
+BasicMagicPoison {
+    variant_of BasicMagicShortRanged
+
+    meta {
+        name "ABILITY_BASICMAGICPOISON_NAME"
+        desc "ABILITY_BASICMAGICPOISON_DESC"
+    }
+
+    damage_instance {
+        elements [
+            Poison
+        ]
+        effects {
+            Poison 1
+        }
+    }
+}
+
+BasicMagicPiercing {
+    variant_of BasicMagicShortRanged
+
+    meta {
+        name "ABILITY_BASICMAGICPIERCING_NAME"
+        desc "ABILITY_BASICMAGICPIERCING_DESC"
+    }
+
+    damage_instance {
+        elements [
+            Shadow
+        ]
+        effects {
+            Bleed 1
+        }
+    }
+}
+
+BasicMagicEarth {
+    variant_of BasicMagicShortRanged
+
+    meta {
+        name "ABILITY_BASICMAGICEARTH_NAME"
+        desc "ABILITY_BASICMAGICEARTH_DESC"
+    }
+
+    //TODO: "can attack petrified targets" - no such keyword in our (older) vanilla data;
+    //if the current build has one (petrify piercing?), put it here like FreezePiercing:
+    //bonus_passives {
+    //    PetrifyPiercing 1
+    //}
+
+    damage_instance {
+        elements [
+            Earth
+        ]
+        effects {
+            Petrify 1
         }
     }
 }
