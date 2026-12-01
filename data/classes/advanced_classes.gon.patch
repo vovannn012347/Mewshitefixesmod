@@ -1,0 +1,6 @@
+//Push in the psychic standard pool
+Psychic {
+    ability_pool.append [
+        Push
+    ]
+}
