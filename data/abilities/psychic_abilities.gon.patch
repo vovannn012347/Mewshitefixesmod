@@ -137,3 +137,10 @@ AncestralRecall2 {
         ]
     }
 }
+
+//Cumulative Blast hits as a physical spell (CumulativeBlast2 inherits)
+CumulativeBlast {
+    damage_instance {
+        type physical_spell
+    }
+}
