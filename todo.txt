@@ -20,19 +20,16 @@
 -Acute Stress Reaction: Flight: same
  
 -add food change to poison food when affected by poison
- -step 1 (TEST, commit 83c451e): Food has TransformOnStatusThreshold { status Poison threshold 1 object PoisonFood }
-  -poison a tile with food on it / hit it with a poison AOE: if Food turns into PoisonFood, pickups take statuses -> copy that to all foods and skip step 2
- -step 2 (only if step 1 fails): poison by element, like Fire cooks food
-  -foods: passives.overwrite with HealthPickup + the existing Fire transform + TransformOnElementInfluence { element Poison ... }
-   (Food/BigFood/BiggestFood -> PoisonFood, Bait -> PoisonBait, Cooked* -> CookedPoisonFood, PurifiedPoisonFood -> PoisonFood?)
-  -add elements [Poison] to every ability that poisons and can reach a tile (melee hits the tile in front, lobbed/spell target tiles, straight shots are lines)
-   -already have Poison: BumbleButt, ButtFart, ForbiddenFart, ForbiddenFart2, Indigestion_Fart, Indigestion_Fart2, Malaise2, PoisonGas, PoisonGas2, wp_MiniNuke
-   -skip (self-use or must land on an enemy): HemDeathPop, HemShot, cm_ExperimentX, cm_RottenMeat
-   -to add (59, variants may inherit from the parent): AlienBeastGoop, AlienBeastPuke, BadGas, BadGas2, BloatyExplodey, Burp2, CatGoop, CherubMelee, ChubsGoop, ControlPlantsPartTwo2, CraterCreeperGush, CrohnsPoop, DeathWind, DeathWind2, Dump2, FireFart, FireFart2, ForbiddenFamine, ForbiddenFamine2, G3PrisonSpit, G3Scream_Hex, GasBlast, Gassy_AssBlast2, InvaderAttack, LoveBotCounter, ManglerJab, MegaFart, MiniFart, Nightshade, Nightshade2, NubsGoop, PickPocket2, PoisonKnife, PoisonNail, PoisonNail2, PoisonShot, PoopCatMelee, RNGCannon2, RattleSnakeAttack, RattleSnakeTrap, ScorpionSting, SkunkTail, SpewerBarf_Normal, SpewerLobbed_Normal, SpewerSuckNormal, THC_PoisonSwat, TrampyDump, VenomBarrage, VenomBarrage2, face_FartFace, face_FartFaceFixed, wp_BucketOfAcid, wp_Garbage, wp_HarpyClaw, wp_IrradiatedObject_Poison, wp_LacedNeedle, wp_PoisonVial, wp_RustyRazor, wp_UraniumRod
-  -passives that add Poison to basic attacks (basic attacks can be widened by Split Shot / Love Song / Shrapnel): add AddElementsToBasicAttack Poison next to AddStatusToBasicAttack (vanilla pairs them the same way, e.g. AddElementsToBasicAttack Holy)
-   -Creepy (elite), Fecal set, InfestedDuo, Snake, Needlecat, PoisonFrog, mutations legs 326 / eyes 342 / tail 302, 318 / mouth 304, 1500, Tapeworm, BeeStinger, ToxicCanister, ThiefTattoo, CursedHairball, PutridPile, Pox, FelineAids, Covid, DirtyClaws 2, BroodMother 2 + TaintedMother 1/2 (minion/charmed passives), PoisonTips 1/2
-   -Wither (psychic): adds Poison to element abilities - those already have an element, decide whether Poison gets added too
- -also: vanilla typo TransformOnElementInfluencex (Holy) on PoisonFood and PoisonBait - Holy never purifies them; fix?
+ -DONE (7a34a4e, b1118ef, af2ac90): all foods transform on Poison element AND Poison status; Holy typo fixed;
+  Poison element on the chosen abilities; AddElementsToBasicAttack Poison on the poison basic-attack passives
+ -still open:
+  -Burp 2: should also spawn a poison cloud
+  -Control Plants: add a second ability that applies poison, launched right after (consecutively)
+  -enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse):
+   where it makes sense, allow targeting a tile + poison influence on the tile as a SEPARATE hit (see split section below)
+  -Wither: logically should wither food into a rotten version (no rotten food pickup exists in vanilla)
+  -unanswered: Crohn's Disease poop (spawn), Pickpocket 2, RNG Cannon 2
+  -idea: large food blocking non-lobbed projectiles and moving in a direction - not started
 -add counterspell to the correct pool... ? should i add it? it does not have cat animations, will test first
 -create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 -cumulative blast -> physical_spell
@@ -211,3 +208,15 @@ unga bunga:
   -Throbbing Servant (Parasiter): ParasiterSpawn
   -Throbbing Turret (ThrobbingTurret): SpawnClot
   -WereMan (WereMan): CaveWomanBirth
+
+
+-split physical hits from their element part (Holy, Poison, ...)
+ -why: an element on the whole hit makes element-immune units immune to the physical part too
+ -mechanism (vanilla precedent ChaosStacyAttack -> chain_ability ChaosStacyAttackChain): parent = physical hit without element,
+  chain_ability = 0-damage hit in the same direction/tile that only carries the element (and element-only effects)
+  -check: chained hit triggers on-hit reactions (revenge, thorns, counters) a second time; lobbed/tile chains must land on the same tile
+ -Holy on physical hits: BasicMedicMelee, BasicMedicRanged, HolyWeapon (+2), LickHeal (+2, also Water), Holy Water (wp_HolyWater, also Water);
+  passives AddElementsToBasicAttack Holy: Nurse set bonus, Child's Crown
+ -Poison on physical hits (just added as whole-hit element, candidates to split): Laced Needle, Dr. Mangler jab, Dack swat, Uranium Rod,
+  Irradiated Object, Trampy dump, Dump, Bad Gas, Burp, Nightshade + all AddElementsToBasicAttack Poison passives
+
