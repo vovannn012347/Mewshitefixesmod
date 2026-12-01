@@ -303,7 +303,7 @@ PoisonedBigFood {
     graphics {
         name "PICKUP_POISONEDMEDIUMFOOD_NAME"
         tooltip "PICKUP_POISONEDMEDIUMFOOD_DESC"
-        tint [.4 1 .4 1]
+        tint [.6 1 .6 1]
     }
     sound {
         alt_sounds [[HitGround Obj_FoodLand]]
@@ -338,7 +338,7 @@ PoisonedBiggestFood {
     graphics {
         name "PICKUP_POISONEDBIGFOOD_NAME"
         tooltip "PICKUP_POISONEDBIGFOOD_DESC"
-        tint [.4 1 .4 1]
+        tint [.6 1 .6 1]
     }
     sound {
         alt_sounds [[HitGround Obj_FoodLand]]
@@ -375,7 +375,7 @@ CookedPoisonedBigFood {
     graphics {
         name "PICKUP_COOKEDPOISONEDMEDIUMFOOD_NAME"
         tooltip "PICKUP_COOKEDPOISONEDMEDIUMFOOD_DESC"
-        tint [.4 1 .4 1]
+        tint [.6 1 .6 1]
     }
     sound {
         alt_sounds [[HitGround Obj_FoodLand]]
@@ -407,7 +407,7 @@ CookedPoisonedBiggestFood {
     graphics {
         name "PICKUP_COOKEDPOISONEDBIGFOOD_NAME"
         tooltip "PICKUP_COOKEDPOISONEDBIGFOOD_DESC"
-        tint [.4 1 .4 1]
+        tint [.6 1 .6 1]
     }
     sound {
         alt_sounds [[HitGround Obj_FoodLand]]
