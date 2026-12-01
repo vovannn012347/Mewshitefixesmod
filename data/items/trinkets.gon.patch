@@ -17,7 +17,17 @@ EmptyHand {
 LiquidMetal {
 	
 	desc "ITEM_FIXED_LIQUIDMETAL_DESC"
-	set Cyborg
+	set [Cyborg, Bionic]
+
+	passives {
+		//Terminator 2 liquid metal look: dodge and death animations
+		StatusOnBattleStart {
+			SetAnimationAlts {
+				dying liquidmetalDying
+				dodge liquidmetaldodge
+			}
+		}
+	}
 }
 
 PentagramSigil {
