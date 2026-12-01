@@ -257,3 +257,11 @@ unga bunga:
  -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted
  -everything else tested and works (incl. Soulless rework, ASR/Bandana, diseases, Protect the Weak, Convert 2 range)
 
+-quick batch 2026-12-01 - DONE, to test
+ -cumulative blast -> physical_spell
+ -counterspell -> colorless pool; push -> psychic pool
+ -rare candy (LevelUp in combat shops) already 20 = rare price (user's earlier patch)
+ -Tracy: food stocks small 20/10 coins + large 60/25 coins; special item rare 2 / very rare 1 (special day, 15+ tier)
+ -0/0-health shield-only enemies get 1 health
+ -Repair: lvl1 1 use no condition, lvl2 3 uses + condition
+
