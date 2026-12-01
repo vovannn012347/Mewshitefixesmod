@@ -73,3 +73,11 @@ MegaFart {
     }
 }
 
+
+CrohnsPoop { //Crohn's Disease: the poop burst poisons the area around (and food on it)
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
