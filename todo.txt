@@ -1,66 +1,71 @@
-X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intended, not a bug, leave it
- -make ability a castable conditional spawn ability with targeting to make faction be inherited
--fix spinnerete spawns not inheriting faction
- -make ability a castable conditional spawn ability with targeting to make faction be inherited
--disease disorders make heal conditions match description
- -The Common Cold - heal condition is every round
- -The Flu - heal condition is every round
- -Pox - heal condition is every round
- -Infestation - activate at the start of turn instead of at the end
- -Ebola - heal condition is every round
- -Covid - heal condition is every round
+markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot / will not be done | - open
 
--upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
--rework blaster, mega blaster and robotic arm to use aux instead of status
+--fix jonny cultists faction when jonny enslaved - not a bug, works as intended, leave it
++fix spinnerete spawns not inheriting faction (spawn with good roll; empty overwrite spawned fleas - fixed with chance 0)
++disease disorders make heal conditions match description
+ +The Common Cold, The Flu, Pox, Ebola, Covid - heal condition every round
+ +Infestation - activate at the start of turn instead of at the end
 
--nisshoki bandana: change the switch to (25% or 5 flat) health
--Acute Stress Reaction: Fight: change the switch to (25% or 5 flat) health
--Acute Stress Reaction: Flight: same
- 
--add food change to poison food when affected by poison
- -DONE (7a34a4e, b1118ef, af2ac90): all foods transform on Poison element AND Poison status; Holy typo fixed;
-  Poison element on the chosen abilities; AddElementsToBasicAttack Poison on the poison basic-attack passives
- -still open:
-  -Burp 2 poison cloud: DONE (chain spawn of Gasper's GasCloud in front), test the tile placement
-  -X- Control Plants: second poison ability launched right after - DROPPED by the user (no second-ability chaining)
-  -X- SKIPPED by the user: enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse):
-   where it makes sense, allow targeting a tile + poison influence on the tile as a SEPARATE hit (see split section below)
-  -X- SKIPPED by the user: Wither: logically should wither food into a rotten version (no rotten food pickup exists in vanilla)
-  -Crohn's poop: DONE (Poison element); Pickpocket 2: no (not a tile effect); RNG Cannon 2: no element (status only)
-  -Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood: DONE (green tint); open: Fire on them (no cooked-poisoned-big version), real art later?
-  -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
--add counterspell to the correct pool... ? should i add it? it does not have cat animations, will test first
--LATER (user): create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
--cumulative blast -> physical_spell
--change tracy`s special item to be super rare MOST of the times (seriously, never bought it, it does not even work that way)
--give liquid metal-equipped cat a liquid metal dodge
--DONE (max_durability 999 on Soul Claw + Bloody Soul Claw; the decay below is not done - no keyword for item durability formulas) fix soul claw (change uses max to over infinity, 
- -at the end of combat reset to 9 + log (durability-9)
- -at the end of the turn substract 1 from durability if above 9
--add 1 health to 0/0 health enemies
--fix ocarina music not triggering music passives (actually not feasible, music passives trigger of cat`s abilities only)
--change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2
++upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
++rework blaster, mega blaster and robotic arm to use aux instead of status
 
--add push ability to psychic standart pool
--add elemental attacks to mage starting attack pool (mage attack but elemental type)
--DONE (each cast adds Naegleria's CatPartsSizeScale head 1.3 for the battle, tied to the cast's IntelligenceUp) grow head - increase head size cumulatively
++nisshoki bandana: change the switch to (25% or 5 flat) health (Temporary buffs)
++Acute Stress Reaction: Fight / Flight: change the switch to (25% or 5 flat) health (Temporary buffs)
 
--DONE (paws == aspect of the same element, sums of both, element on basic/weapon/spells/explosions, new descs; paws kept in the pool - no .remove, so both are equal) jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
++add food change to poison food when affected by poison (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives)
+ --food reacting to the Poison STATUS: TransformOnStatusThreshold does nothing on pickups (dead lines left in the food patch)
+ +-Burp 2 poison cloud (chain spawn of Gasper's GasCloud in front) - check the tile placement
+ +-Crohn's poop: Poison element
+ --Pickpocket 2: not a tile effect; RNG Cannon 2: status only, no element
+ +-Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint)
+ -Fire on poisoned Big/Biggest food (no cooked-poisoned-big version), real art later?
+ -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
+ --Control Plants: second poison ability launched right after - dropped (no second-ability chaining)
+ --enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse): tile poison - skipped
+ --Wither: wither food into a rotten version - skipped (no rotten food pickup in vanilla)
+ --Nightshade and other single-target melee hits: element doesn't poison food - element removed
 
--DONE (10% RandomStatUp for the battle, not permanent; 3 coins / 2 coins upgraded; hinted as "Sometimes the wish is for you.") make a wish - add small chance to do add stat permanently and do not state it
--path of (someone) ability - make a non-permanent ability at slot 5, like path of the void
++-add counterspell to the colorless pool (misc, rare) - no cat animations, check it looks ok
+-LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
++-cumulative blast -> physical_spell
++-change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, 15+ tier)
++-increase food stock amount in tracy shop (small 20/10 coins + large 60/25 coins)
++increase prices for a rare candy to a level of rare items (already 20 = rare price, user's earlier patch)
++-give liquid metal-equipped cat a liquid metal dodge (+ death animation; Cyborg + Bionic sets)
++-fix soul claw: uses max to over infinity (max_durability 999, also Bloody Soul Claw)
+ --at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas
++-add 1 health to 0/0 health enemies
+--fix ocarina music not triggering music passives (not feasible, music passives trigger off cat`s abilities only)
++-change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2 (lvl1 1 use, lvl2 3 uses + condition)
 
--DONE (Absorbent already reworked earlier: elite turn start, enemies only, drain 5 + damage; Suck Stone now the same at the start of your turn, enemies only) update the absorbent to be less annoying (cast it only on non-allied faction)
- -unify absorbent and suck stone in effect and shift it to start of respective unit turn
++-add push ability to psychic standart pool
++-add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart)
++-grow head - increase head size cumulatively (Naegleria's head size per cast for the battle)
++-jam together mage`s elemental paws and elementalist passives (paws == aspect, sums of both, element on basic/weapon/spells/explosions, new descs)
+ --scrub elemental paws out of mage`s pool - no .remove, so both are equal instead
+
++-make a wish - small chance of a random stat up (for the battle, not permanent), hinted in the desc; 3 coins / 2 upgraded
+-path of (someone) ability - make a non-permanent ability at slot 5, like path of the void (waiting for the user: what exactly)
+
++update the absorbent to be less annoying: elite turn start, enemies only, drain up to 5 mana + that much damage (earlier patch)
+ +-suck stone: same effect, start of the wearer's turn, enemies only
  -enemies from core should retain their abilities
- 
--LATER (user): unify elite buffs with respective passives
+
+-LATER: unify elite buffs with respective passives
  -higher level elite buffs mimic the upgraded passives
- 
--increase prices for a rare candy to a level of rare items
--increase food stock amount in tracy shop(one food stock is small second food stock is large) like really, 10 food is nothing at industrial-grade of 100+ cats
--add poison food change when affected by poison
--add counterspell to the colorless pool (mics, rare)
+
++-Animate Dead 2: any body, full HP, joins + captured, extra turn only if it was captured before (status key guessed: CaptureFamiliar); tier 1 vanilla
++Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
++Convert 2: range back to 1
+ +-Convert 2: bosses at 5 HP or less join (flat 5)
+ --Convert 2: only if the boss is the last enemy standing - no keyword/formula for it in our data
++-Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); extra turn moved into damage_instance
+ -Mind Control descriptions still say "Charm an enemy" (allies too now) - user to decide
++diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn)
++Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
++Soulless rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose
+--split physical hits from their element part - dropped (no second-ability chaining)
+--Jonny charmed: cultists don't change faction - not a bug
 
 -Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
 -Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
@@ -73,67 +78,27 @@ X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intende
 -The Path's boss intro jingle restore.
 -Add a new(old) song selectable through the developer console, caves_old
 
-unga bunga:
- change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
+-unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
 
 
--X- split physical hits from their element part - DROPPED by the user (not worth it)
+=== to test (+- items above, details) ===
 
-
--test results 2026-12-01 (from the user)
- -Borrowed Time: works
- -Infestation: works on turn start
- -Flu, Pox, Ebola, Covid: in testing
- -Spinnerette: empty SpawnThingOnDamage.overwrite {} spawned default fleas at 100% (empty overwrite = defaults, not removal) - fixed by the user locally
- -Jonny charmed: cultists don't change faction - CROSSED OUT (not a bug)
- -Acute Stress Reaction: threshold formula didn't read max HP - reworked with Temporary buffs (also Nisshoki Bandana), retest
-
--Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
- -DONE: tier 2 only (tier 1 vanilla): any body, full HP, joins + captured, extra turn only if it was already captured before (status key guessed: CaptureFamiliar); new tier 2 desc
-
--Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
--Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
- -DONE: bosses at 5 HP or less join (flat 5, no percent); NO last-enemy check - no keyword/formula for it in our data; new desc
-  -Marshmallow (MedicCat) precedent: RunWhenLastPlayerCatIsCharmed { allow_decision_mid_turn true  legacy_savekey ... } - when your last cat is charmed she runs off with it (saved via legacy savekey, LegacySpawnSavedCatIfExists brings it back later)
--diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn) - DONE
-
--test results 2026-12-01 evening
- -Alien Blaster, Mega Alien Blaster, Robotic Arm: work
- -Burp, Trampy dump, Chubs goop: poison food (element). Nightshade (single-target melee): doesn't -> element removed from single-target melee hits
- -poisoned food tint shows (overtinted -> softened to [.6 1 .6 1])
- -to test: food poisoned by the Poison STATUS only - use Poison Nail (straight shot, Poison 1, no element)
--Electrolyze: broken - same pattern as the blasters (CurrentWeaponDamageUp 3 + CurrentWeaponAddElectricElement 1 applied as statuses on the cat), details pending
-
--Soulless rework (strong disorder with a price: looks and acts like a cat, but isn't one) - DONE, to test
- -Electrolyze: discharge arc around the cat, area +.25 per discharge (user: fine)
- -Hone, Sharpen, Energizer, Gurgitator: refresh weapon instead of the damage buff
- -Mixup: refresh basic attack instead of the crit buff
- -First Strike, Bullseye: Marked on all enemies at battle start
- -Feed: spawns an invulnerable Steel Leech
- -immune to Permanent Madness from any source
- -Call Over / Meow: unchanged on purpose (creepy behavior)
-
--test results 2026-12-01 late
- -food does NOT react to the Poison STATUS (TransformOnStatusThreshold does nothing on pickups) - element reaction is enough; Burp test reverted (dead TransformOnStatusThreshold lines in the food patch: left as is - SKIPPED by the user)
- -everything else tested and works (incl. Soulless rework, ASR/Bandana, diseases, Protect the Weak, Convert 2 range)
-
--quick batch 2026-12-01 - DONE, to test
++-quick batch 2026-12-01
  -cumulative blast -> physical_spell
  -counterspell -> colorless pool; push -> psychic pool
- -rare candy (LevelUp in combat shops) already 20 = rare price (user's earlier patch)
  -Tracy: food stocks small 20/10 coins + large 60/25 coins; special item rare 2 / very rare 1 (special day, 15+ tier)
  -0/0-health shield-only enemies get 1 health
  -Repair: lvl1 1 use no condition, lvl2 3 uses + condition
 
 
--mage darts + Liquid Metal 2026-12-01 - DONE, to test
++-mage darts + Liquid Metal 2026-12-01
  -6 darts in the mage attack pool (all show as "Magic Dart", no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
  -Frost dart damages frozen targets (FreezePiercing)
  -wet target + Frost dart = always Freeze; wet target + Shock dart = always Stun
  -Liquid Metal: dodge plays liquidmetaldodge, death plays liquidmetalDying (SetAnimationAlts at battle start; unsure "dodge" is accepted there)
  -Liquid Metal counts for both Cyborg and Bionic sets
 
--Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01 - DONE, to test
++-Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01
  -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat / anything variant_of PlayerCat (uncapturable true): raised, not captured, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
  -Animate Dead 1: unchanged (enemy bodies only)
  -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
@@ -141,7 +106,7 @@ unga bunga:
  -element on: basic attack, weapon ability, spells, explosions (bombs); Fire: Burn on all fire damage; Lightning: Charge from all electric damage
  -both paws + aspect of one element on the same cat: effects stack (double burn/stun rolls) - check it isn't absurd
 
--Mind Control 2 capture 2026-12-02 - DONE, to test
++-Mind Control capture 2026-12-02
  -1st cast on a non-boss: permanent charm + extra turn, NOT captured; 2nd cast on the same (charmed) unit: captured + joins
  -Mind Control 1+2 now target any living unit; allies get only Charmed 1 (not permanent); 2nd cast on a charmed ally: FactionConversion back to your side, no capture
  -unit charmed by Convert (Charmed 2), then Mind Control 2: captured right away
@@ -149,7 +114,7 @@ unga bunga:
  -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
  -extra turn: vanilla had it outside damage_instance (probably never worked) - now inside, check it happens
 
--Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02 - DONE, to test
++-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02
  -Soul Claw: kills keep adding +2 uses past 7 (Bloody: past 8)
  -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
  -Make a Wish: 3 coins (2 upgraded); sometimes the caster gets a random stat up
