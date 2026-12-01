@@ -51,6 +51,9 @@ Roundworm {
 Tapeworm {
 	desc "PARASITE_FIXED_TAPEWORM_DESC"
     weightless.overwrite true
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
 }
 
 Malaria {

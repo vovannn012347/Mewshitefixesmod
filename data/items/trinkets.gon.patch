@@ -48,3 +48,9 @@ ChupacabraTongue {
 		}
     }
 }
+
+BeeStinger {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}

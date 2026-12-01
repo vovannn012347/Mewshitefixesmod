@@ -1,0 +1,35 @@
+BroodMother {
+    2 {
+        passives {
+            AddPassivesToMinions {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+            AddPassivesToCharmed {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+        }
+    }
+}
+
+TaintedMother {
+    1 {
+        passives {
+            AddPassivesToMinions {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+            AddPassivesToCharmed {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+        }
+    }
+    2 {
+        passives {
+            AddPassivesToMinions {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+            AddPassivesToCharmed {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+        }
+    }
+}

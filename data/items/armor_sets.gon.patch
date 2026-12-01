@@ -18,6 +18,9 @@ TankTattoo {
 ThiefTattoo {
 	desc "ARMOR_FIXED_THIEFTATTOO_DESC"
     weightless.overwrite true
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
 }
 
 

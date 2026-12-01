@@ -28,6 +28,7 @@ Flu {
 
 Pox {
     passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
         StatusOnBattleEnd.overwrite {
         }
         StatusEachRoundEnd {
@@ -54,6 +55,7 @@ Ebola {
 
 Covid {
     passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
         StatusOnBattleEnd.overwrite {
         }
         StatusEachRoundEnd {
@@ -112,5 +114,11 @@ ASRFlight {
         StatsAtLowHealth {
             threshold "max(X*.25, 5)"
         }
+    }
+}
+
+FelineAids {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
 }

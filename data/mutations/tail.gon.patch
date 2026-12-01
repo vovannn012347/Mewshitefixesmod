@@ -1,0 +1,12 @@
+tail {
+    302 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+    318 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+}

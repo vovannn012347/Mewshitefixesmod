@@ -155,3 +155,11 @@ JestersSoul {
         }
     }
 }
+
+DirtyClaws {
+    2 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+}

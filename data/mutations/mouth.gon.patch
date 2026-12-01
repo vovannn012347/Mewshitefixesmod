@@ -1,0 +1,12 @@
+mouth {
+    304 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+    1500 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+}

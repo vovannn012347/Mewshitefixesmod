@@ -7,3 +7,15 @@ BirdPoopHat {
 	desc "ARMOR_FIXED_BIRDPOOPHAT_DESC"
     weightless.overwrite true
 }
+
+CursedHairball {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
+
+PutridPile {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
