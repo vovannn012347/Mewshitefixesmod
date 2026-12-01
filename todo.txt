@@ -23,13 +23,14 @@
  -DONE (7a34a4e, b1118ef, af2ac90): all foods transform on Poison element AND Poison status; Holy typo fixed;
   Poison element on the chosen abilities; AddElementsToBasicAttack Poison on the poison basic-attack passives
  -still open:
-  -Burp 2: should also spawn a poison cloud
+  -Burp 2 poison cloud: DONE (chain spawn of Gasper's GasCloud in front), test the tile placement
   -Control Plants: add a second ability that applies poison, launched right after (consecutively)
   -enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse):
    where it makes sense, allow targeting a tile + poison influence on the tile as a SEPARATE hit (see split section below)
   -Wither: logically should wither food into a rotten version (no rotten food pickup exists in vanilla)
-  -unanswered: Crohn's Disease poop (spawn), Pickpocket 2, RNG Cannon 2
-  -idea: large food blocking non-lobbed projectiles and moving in a direction - not started
+  -Crohn's poop: DONE (Poison element); Pickpocket 2: no (not a tile effect); RNG Cannon 2: no element (status only)
+  -Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood: DONE (green tint); open: Fire on them (no cooked-poisoned-big version), real art later?
+  -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
 -add counterspell to the correct pool... ? should i add it? it does not have cat animations, will test first
 -create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 -cumulative blast -> physical_spell
