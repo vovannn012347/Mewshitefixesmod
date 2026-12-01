@@ -1,5 +1,35 @@
+//food stocks: one small, one large (10 food is nothing for 100+ cats)
+TracyHouseShop {
+    item_groups {
+        guaranteed_food { //small food stock
+            Food {
+                amount 20
+                cost 10
+            }
+        }
+        mostly_food { //large food stock
+            Food {
+                amount 60
+                cost 25
+            }
+        }
+    }
+}
+
 TracyHouseShopSpecialDay {
     item_groups {
+        guaranteed_food { //small food stock
+            Food {
+                amount 20
+                cost 10
+            }
+        }
+        mostly_food { //large food stock
+            Food {
+                amount 60
+                cost 25
+            }
+        }
         special_item {
             Item {
                 pool tracy_houseshop_bonusrare
