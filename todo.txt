@@ -89,7 +89,7 @@ unga bunga:
  -Acute Stress Reaction: threshold formula didn't read max HP - reworked with Temporary buffs (also Nisshoki Bandana), retest
 
 -Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
- -DONE: tier 2 only (tier 1 vanilla): any body, full HP, joins + captured, extra turn only if captured (status key guessed: CaptureFamiliar); new tier 2 desc
+ -DONE: tier 2 only (tier 1 vanilla): any body, full HP, joins + captured, extra turn only if it was already captured before (status key guessed: CaptureFamiliar); new tier 2 desc
 
 -Protect the Weak 2: threshold 10 HP (description says 10, data had 5) - DONE
 -Convert 2: range back to 1 - DONE; still to do: allow capturing a BOSS too, with a strict 5 HP condition (not 25%), only if the boss is the last enemy standing (mimic Marshmallow)
@@ -134,7 +134,7 @@ unga bunga:
  -Liquid Metal counts for both Cyborg and Bionic sets
 
 -Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01 - DONE, to test
- -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn ONLY when captured (dead cat: raised, no extra turn) - if never an extra turn, the status key is wrong (try CapturedFamiliar)
+ -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat: raised, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
  -Animate Dead 1: unchanged (enemy bodies only)
  -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
  -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)

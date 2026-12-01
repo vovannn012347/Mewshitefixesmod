@@ -45,7 +45,7 @@ AnimateDead {
         ]
     }
 }
-//Animate Dead 2: any body (ally or enemy), full HP, joins and is captured; the extra turn only if the capture took
+//Animate Dead 2: any body (ally or enemy), full HP, joins and is captured; extra turn only for a unit that was already captured
 //(player cats are uncapturable, so they just get raised)
 AnimateDead2 {
     meta {
@@ -63,11 +63,11 @@ AnimateDead2 {
         effects.overwrite {
             HealPercentMaxHP 100
             FactionConversion 1
-            CaptureFamiliar 1
-            Conditional_HasStatus { //status name guessed from the effect name - if no extra turn in game, try CapturedFamiliar
+            Conditional_HasStatus { //already captured before death -> extra turn; status name guessed from the effect name - if no extra turn in game, try CapturedFamiliar
                 status CaptureFamiliar
                 TakeExtraTurn 1
             }
+            CaptureFamiliar 1
         }
     }
 }
