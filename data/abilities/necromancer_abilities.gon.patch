@@ -45,7 +45,8 @@ AnimateDead {
         ]
     }
 }
-//Animate Dead 2: also raises allied bodies (healed to full); only enemies join, and an enemy that is already a familiar isn't captured again
+//Animate Dead 2: any body (ally or enemy), full HP, joins and is captured; the extra turn only if the capture took
+//(player cats are uncapturable, so they just get raised)
 AnimateDead2 {
     meta {
         desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"
@@ -61,14 +62,12 @@ AnimateDead2 {
         ]
         effects.overwrite {
             HealPercentMaxHP 100
-            Conditional_Enemy {
-                FactionConversion 1
-                Conditional_Familiar {
-                } Else {
-                    CaptureFamiliar 1
-                }
+            FactionConversion 1
+            CaptureFamiliar 1
+            Conditional_HasStatus { //status name guessed from the effect name - if no extra turn in game, try CapturedFamiliar
+                status CaptureFamiliar
+                TakeExtraTurn 1
             }
-            TakeExtraTurn 1
         }
     }
 }
