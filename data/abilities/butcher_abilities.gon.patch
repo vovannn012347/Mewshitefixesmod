@@ -31,3 +31,41 @@ FireFart { //FireFart2 inherits
     }
 }
 
+
+//=== Burp 2 leaves a poison cloud (Gasper's GasCloud: Poison 1 to anything inside, Poison element) ===
+//chained like ChaosStacyAttack -> ChaosStacyAttackChain, in the burp's direction
+Burp2 {
+    chain_ability Burp2_GasCloud
+}
+
+Burp2_GasCloud {
+    template spawn
+
+    graphics {
+        animation none
+        lob true
+        lob_height 0
+        lob_yoff -.5
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode direction
+        aoe_mode line
+        min_aoe 1
+        max_aoe 1
+        aoe_excludes_self true
+        aoe_restrictions none
+    }
+
+    spawn {
+        object GasCloud
+        faction default
+        first_turn initiative
+        layer gas
+    }
+}
