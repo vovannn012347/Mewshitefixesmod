@@ -111,3 +111,25 @@ Hone {
         }
     }
 }
+
+//Repair: level 1 repairs 1 use (no condition repair anymore), level 2 repairs 3 uses + condition (was: all uses)
+Repair {
+    damage_instance {
+        effects.overwrite {
+            RepairAll 1
+        }
+    }
+}
+
+Repair2 {
+    meta {
+        desc "ABILITY_FIXED_REPAIR2_DESC"
+    }
+
+    damage_instance {
+        effects.overwrite {
+            RepairAll 3
+            RepairAllCondition 1
+        }
+    }
+}
