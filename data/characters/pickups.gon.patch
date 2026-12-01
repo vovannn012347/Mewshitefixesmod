@@ -165,12 +165,12 @@ CookedBigFood {
 
         TransformOnElementInfluence {
             element Poison
-            object CookedPoisonFood
+            object CookedPoisonedBigFood
         }
         TransformOnStatusThreshold {
             status Poison
             threshold 1
-            object CookedPoisonFood
+            object CookedPoisonedBigFood
         }
     }
 }
@@ -188,12 +188,12 @@ CookedBiggestFood {
 
         TransformOnElementInfluence {
             element Poison
-            object CookedPoisonFood
+            object CookedPoisonedBiggestFood
         }
         TransformOnStatusThreshold {
             status Poison
             threshold 1
-            object CookedPoisonFood
+            object CookedPoisonedBiggestFood
         }
     }
 }
@@ -296,7 +296,7 @@ PoisonBait {
 }
 
 //=== Poisoned big foods: same art as BigFood / BiggestFood, tinted green (red channel cut) ===
-//size-scaled poison; Holy purifies back to the healthy version; no Fire transform yet (no cooked-poisoned-big version)
+//size-scaled poison; Fire cooks them into the cooked poisoned versions; Holy purifies back to the healthy version
 PoisonedBigFood {
     variant_of FoodBase
 
@@ -321,6 +321,10 @@ PoisonedBigFood {
             Slow 3
         }
 
+        TransformOnElementInfluence {
+            element Fire
+            object CookedPoisonedBigFood
+        }
         TransformOnElementInfluence {
             element Holy
             object BigFood
@@ -353,8 +357,78 @@ PoisonedBiggestFood {
         }
 
         TransformOnElementInfluence {
+            element Fire
+            object CookedPoisonedBiggestFood
+        }
+        TransformOnElementInfluence {
             element Holy
             object BiggestFood
+        }
+    }
+}
+
+//=== Cooked poisoned big foods: cooked art (frames 11-12 / 13), same green tint, +1 Str like CookedPoisonFood; Holy -> the healthy cooked food ===
+
+CookedPoisonedBigFood {
+    variant_of FoodBase
+
+    graphics {
+        name "PICKUP_COOKEDPOISONEDMEDIUMFOOD_NAME"
+        tooltip "PICKUP_COOKEDPOISONEDMEDIUMFOOD_DESC"
+        tint [.4 1 .4 1]
+    }
+    sound {
+        alt_sounds [[HitGround Obj_FoodLand]]
+    }
+
+    passives {
+        HealthPickup {
+            stacks 0
+            frame_range [11 12]
+            stored_food_value 0
+        }
+
+        StatusCollector {
+            Poison 3
+            Slow 3
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Holy
+            object CookedBigFood
+        }
+    }
+}
+
+CookedPoisonedBiggestFood {
+    variant_of FoodBase
+
+    graphics {
+        name "PICKUP_COOKEDPOISONEDBIGFOOD_NAME"
+        tooltip "PICKUP_COOKEDPOISONEDBIGFOOD_DESC"
+        tint [.4 1 .4 1]
+    }
+    sound {
+        alt_sounds [[HitGround Obj_FoodLand]]
+    }
+
+    passives {
+        HealthPickup {
+            stacks 0
+            frame_range [13 13]
+            stored_food_value 0
+        }
+
+        StatusCollector {
+            Poison 4
+            Slow 4
+            StrengthUp 1
+        }
+
+        TransformOnElementInfluence {
+            element Holy
+            object CookedBiggestFood
         }
     }
 }
