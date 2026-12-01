@@ -193,11 +193,3 @@ Outskirts2 {
 }
 
 //=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-Nightshade { //Nightshade2 inherits
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-

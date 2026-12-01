@@ -289,19 +289,3 @@ SpewerLobbed_Normal {
     }
 }
 
-ManglerJab {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-THC_PoisonSwat {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
