@@ -113,3 +113,34 @@ PoisonFrog {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
 }
+
+//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
+SkeletonShambler {
+    properties {
+        health 1
+    }
+}
+
+SkeletonShamblerCorpse {
+    properties {
+        health 1
+    }
+}
+
+SnakeyBones {
+    properties {
+        health 1
+    }
+}
+
+LoveBot {
+    properties {
+        health 1
+    }
+}
+
+SecurityBot {
+    properties {
+        health 1
+    }
+}

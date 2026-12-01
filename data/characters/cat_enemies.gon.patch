@@ -1,0 +1,24 @@
+//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
+SkeletonCat {
+    properties {
+        health 1
+    }
+}
+
+SkeletonCatCorpse {
+    properties {
+        health 1
+    }
+}
+
+TallSkeletonCat {
+    properties {
+        health 1
+    }
+}
+
+TallSkeletonCatCorpse {
+    properties {
+        health 1
+    }
+}
