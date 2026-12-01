@@ -221,3 +221,14 @@ unga bunga:
  -Poison on physical hits (just added as whole-hit element, candidates to split): Laced Needle, Dr. Mangler jab, Dack swat, Uranium Rod,
   Irradiated Object, Trampy dump, Dump, Bad Gas, Burp, Nightshade + all AddElementsToBasicAttack Poison passives
 
+
+-test results 2026-12-01 (from the user)
+ -Borrowed Time: works
+ -Infestation: works on turn start
+ -Flu, Pox, Ebola, Covid: in testing
+ -Spinnerette: empty SpawnThingOnDamage.overwrite {} spawned default fleas at 100% (empty overwrite = defaults, not removal) - fixed by the user locally
+ -Jonny charmed: cultists don't change faction (faction self doesn't follow charm?) - check enslaved (FactionConversion) vs charmed
+ -Acute Stress Reaction: threshold formula didn't read max HP - reworked with Temporary buffs (also Nisshoki Bandana), retest
+
+-Animate Dead: should also target allied units/corpses; don't add the captured-familiar status if the unit already has one; it's seriously underpowered for what it does - buff
+
