@@ -36,7 +36,7 @@ RemoteDetonator2 {
     }
 }
 //=== Electrolyze: if the weapon buff can't stick (Soulless = BuffImmunity, or passives that block it),
-//the charge discharges into the closest enemy within 3 tiles instead, ramping +1 each time it happens this battle ===
+//the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 per discharge this battle ===
 Electrolyze { //Electrolyze2 inherits
     chain_ability Electrolyze_BuffCheck
 }
@@ -66,7 +66,8 @@ Electrolyze_BuffCheck {
     }
 }
 
-//damage 3 (what the weapon would have gained) + 1 per previous discharge this battle
+//arcs into every neighbouring tile like an Electric Nail; the area grows by .25 per discharge this battle
+//(area 1 = the 4 neighbours, 2 after 4 discharges, 3 after 8...), damage 3 = what the weapon would have gained
 Electrolyze_Discharge {
     template spell
 
@@ -81,16 +82,17 @@ Electrolyze_Discharge {
     }
 
     target {
-        target_mode random_closest_tile
-        min_range 1
-        max_range 3
-        max_aoe 0
-        restrictions [must_have_enemy must_have_living_character]
+        target_mode none
+        aoe_mode standard
+        min_aoe 1
+        max_aoe "1+X*.25"
+        aoe_considers_character_size true
+        aoe_excludes_self true
         X_is cast_count
     }
 
     damage_instance {
-        damage "3+X"
+        damage 3
         type spell
         elements [
             Electric
