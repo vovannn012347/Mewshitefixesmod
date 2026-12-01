@@ -9,9 +9,13 @@ BadGas { //BadGas2 inherits
 
 Burp { //base and upgrade (rot is close to poison); Burp2 inherits
     damage_instance {
-        elements [
-            Poison
-        ]
+        //TEMP for the food test (Poison STATUS only): element commented out, Poison 1 added
+        //elements [
+        //    Poison
+        //]
+        effects {
+            Poison 1
+        }
     }
 }
 
