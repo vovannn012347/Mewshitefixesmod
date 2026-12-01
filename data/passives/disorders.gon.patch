@@ -1,9 +1,7 @@
-//=== Diseases: cure roll at the end of every round (matches the vanilla descriptions) ===
+//=== Diseases: cure roll at the end of every round (matches the vanilla descriptions); the vanilla end-of-battle roll stays ===
 
 CommonCold {
     passives {
-        StatusOnBattleEnd.overwrite {
-        }
         StatusEachRoundEnd {
             CureDisease {
                 chance 30%
@@ -15,8 +13,6 @@ CommonCold {
 
 Flu {
     passives {
-        StatusOnBattleEnd.overwrite {
-        }
         StatusEachRoundEnd {
             CureDisease {
                 chance 20%
@@ -29,8 +25,6 @@ Flu {
 Pox {
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-        StatusOnBattleEnd.overwrite {
-        }
         StatusEachRoundEnd {
             CureDisease {
                 chance 5%
@@ -42,8 +36,6 @@ Pox {
 
 Ebola {
     passives {
-        StatusOnBattleEnd.overwrite {
-        }
         StatusEachRoundEnd {
             CureDisease {
                 chance 5%
@@ -56,8 +48,6 @@ Ebola {
 Covid {
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-        StatusOnBattleEnd.overwrite {
-        }
         StatusEachRoundEnd {
             CureDisease {
                 chance 15%
