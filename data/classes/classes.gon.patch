@@ -13,3 +13,12 @@ Colorless {
         CounterspellPlayer
     ]
 }
+
+//Mage starting attack pool: Magic Dart + the 3 elemental darts
+Mage {
+    attack_pool.append [
+        BasicMagicFire
+        BasicMagicIce
+        BasicMagicElectric
+    ]
+}
