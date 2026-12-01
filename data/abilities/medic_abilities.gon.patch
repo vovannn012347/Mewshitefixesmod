@@ -1,0 +1,6 @@
+//Convert 2: "an adjacent unit" - vanilla range was max_range level (= 2 at level 2)
+Convert2 {
+    target {
+        max_range 1
+    }
+}
