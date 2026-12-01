@@ -292,3 +292,352 @@ Overload {
         }
     }
 }
+//=== Elemental paws == elemental aspect (same element): both carry the sum of both passives,
+//and the element goes on everything: basic attack, weapon, spells, explosions
+BurningPaws {
+    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
+    1 {
+        passives.overwrite {
+            InnateElement Fire
+            ElementImmune Fire
+            StatusImmunity [Burn]
+            AddElementsToBasicAttack Fire
+            AddElementsToWeapon Fire
+            AddElementsToSpells Fire
+            AddStatusToExplosions {
+                AddElement Fire
+            }
+            AddStatusToBasicAttack {
+                Burn 2
+            }
+            AddStatusToElementDamage {
+                element Fire
+                Burn 1
+            }
+            AddDamageToElementDamage {
+                element Fire
+                damage 1
+            }
+            MeleeRevengeDamage {
+                damage 0
+                effects {
+                    VisualFXTile BurnTrigger
+                }
+                elements [
+                    Fire
+                ]
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
+        passives.overwrite {
+            InnateElement Fire
+            ElementImmune Fire
+            StatusImmunity [Burn]
+            AddElementsToBasicAttack Fire
+            AddElementsToWeapon Fire
+            AddElementsToSpells Fire
+            AddStatusToExplosions {
+                AddElement Fire
+            }
+            AddStatusToBasicAttack {
+                Burn 5
+            }
+            AddStatusToElementDamage {
+                element Fire
+                Burn 3
+            }
+            AddDamageToElementDamage {
+                element Fire
+                damage 2
+            }
+            MeleeRevengeDamage {
+                damage 0
+                effects {
+                    VisualFXTile BurnTrigger
+                }
+                elements [
+                    Fire
+                ]
+            }
+        }
+    }
+}
+
+FireArmor {
+    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
+    1 {
+        passives.overwrite {
+            InnateElement Fire
+            ElementImmune Fire
+            StatusImmunity [Burn]
+            AddElementsToBasicAttack Fire
+            AddElementsToWeapon Fire
+            AddElementsToSpells Fire
+            AddStatusToExplosions {
+                AddElement Fire
+            }
+            AddStatusToBasicAttack {
+                Burn 2
+            }
+            AddStatusToElementDamage {
+                element Fire
+                Burn 1
+            }
+            AddDamageToElementDamage {
+                element Fire
+                damage 1
+            }
+            MeleeRevengeDamage {
+                damage 0
+                effects {
+                    VisualFXTile BurnTrigger
+                }
+                elements [
+                    Fire
+                ]
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
+        passives.overwrite {
+            InnateElement Fire
+            ElementImmune Fire
+            StatusImmunity [Burn]
+            AddElementsToBasicAttack Fire
+            AddElementsToWeapon Fire
+            AddElementsToSpells Fire
+            AddStatusToExplosions {
+                AddElement Fire
+            }
+            AddStatusToBasicAttack {
+                Burn 5
+            }
+            AddStatusToElementDamage {
+                element Fire
+                Burn 3
+            }
+            AddDamageToElementDamage {
+                element Fire
+                damage 2
+            }
+            MeleeRevengeDamage {
+                damage 0
+                effects {
+                    VisualFXTile BurnTrigger
+                }
+                elements [
+                    Fire
+                ]
+            }
+        }
+    }
+}
+
+IcePaws {
+    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
+    1 {
+        passives.overwrite {
+            InnateElement Ice
+            ElementImmune Ice
+            StatusImmunity [Freeze, Slow]
+            FreezePiercing 1
+            AddElementsToBasicAttack Ice
+            AddElementsToWeapon Ice
+            AddElementsToSpells Ice
+            AddStatusToExplosions {
+                AddElement Ice
+            }
+            AddStatusToBasicAttack {
+                Freeze [1 .20]
+                Slow 2
+            }
+            MeleeRevengeDamage {
+                damage 1
+                effects {
+                    Slow 2
+                    Freeze [1, .05]
+                    VisualFXTile IcePoof
+                }
+                elements [
+                    Ice
+                ]
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
+        passives.overwrite {
+            InnateElement Ice
+            ElementImmune Ice
+            StatusImmunity [Freeze, Slow]
+            FreezePiercing 1
+            Brace 2
+            AddElementsToBasicAttack Ice
+            AddElementsToWeapon Ice
+            AddElementsToSpells Ice
+            AddStatusToExplosions {
+                AddElement Ice
+            }
+            AddStatusToBasicAttack {
+                Freeze [1 .5]
+                Slow 5
+            }
+            MeleeRevengeDamage {
+                damage 3
+                effects {
+                    Slow 2
+                    Freeze [1, .15]
+                    VisualFXTile IcePoof
+                }
+                elements [
+                    Ice
+                ]
+            }
+        }
+    }
+}
+
+IceArmor {
+    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
+    1 {
+        passives.overwrite {
+            InnateElement Ice
+            ElementImmune Ice
+            StatusImmunity [Freeze, Slow]
+            FreezePiercing 1
+            AddElementsToBasicAttack Ice
+            AddElementsToWeapon Ice
+            AddElementsToSpells Ice
+            AddStatusToExplosions {
+                AddElement Ice
+            }
+            AddStatusToBasicAttack {
+                Freeze [1 .20]
+                Slow 2
+            }
+            MeleeRevengeDamage {
+                damage 1
+                effects {
+                    Slow 2
+                    Freeze [1, .05]
+                    VisualFXTile IcePoof
+                }
+                elements [
+                    Ice
+                ]
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
+        passives.overwrite {
+            InnateElement Ice
+            ElementImmune Ice
+            StatusImmunity [Freeze, Slow]
+            FreezePiercing 1
+            Brace 2
+            AddElementsToBasicAttack Ice
+            AddElementsToWeapon Ice
+            AddElementsToSpells Ice
+            AddStatusToExplosions {
+                AddElement Ice
+            }
+            AddStatusToBasicAttack {
+                Freeze [1 .5]
+                Slow 5
+            }
+            MeleeRevengeDamage {
+                damage 3
+                effects {
+                    Slow 2
+                    Freeze [1, .15]
+                    VisualFXTile IcePoof
+                }
+                elements [
+                    Ice
+                ]
+            }
+        }
+    }
+}
+
+LightningPaws {
+    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
+    1 {
+        passives.overwrite {
+            InnateElement Electric
+            ElementImmune Electric
+            LightningAspectCharge 0
+            AddElementsToBasicAttack Electric
+            AddElementsToWeapon Electric
+            AddElementsToSpells Electric
+            AddStatusToExplosions {
+                AddElement Electric
+            }
+            AddStatusToBasicAttack {
+                Stun [1 .15]
+            }
+            AddDamageToBasicAttack 2
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
+        passives.overwrite {
+            InnateElement Electric
+            ElementImmune Electric
+            LightningAspectCharge 1
+            AddElementsToBasicAttack Electric
+            AddElementsToWeapon Electric
+            AddElementsToSpells Electric
+            AddStatusToExplosions {
+                AddElement Electric
+            }
+            AddStatusToBasicAttack {
+                Stun [1 .40]
+            }
+            AddDamageToBasicAttack 4
+        }
+    }
+}
+
+LightningArmor {
+    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
+    1 {
+        passives.overwrite {
+            InnateElement Electric
+            ElementImmune Electric
+            LightningAspectCharge 0
+            AddElementsToBasicAttack Electric
+            AddElementsToWeapon Electric
+            AddElementsToSpells Electric
+            AddStatusToExplosions {
+                AddElement Electric
+            }
+            AddStatusToBasicAttack {
+                Stun [1 .15]
+            }
+            AddDamageToBasicAttack 2
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
+        passives.overwrite {
+            InnateElement Electric
+            ElementImmune Electric
+            LightningAspectCharge 1
+            AddElementsToBasicAttack Electric
+            AddElementsToWeapon Electric
+            AddElementsToSpells Electric
+            AddStatusToExplosions {
+                AddElement Electric
+            }
+            AddStatusToBasicAttack {
+                Stun [1 .40]
+            }
+            AddDamageToBasicAttack 4
+        }
+    }
+}
