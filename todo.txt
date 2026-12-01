@@ -30,11 +30,11 @@ X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intende
   -Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood: DONE (green tint); open: Fire on them (no cooked-poisoned-big version), real art later?
   -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
 -add counterspell to the correct pool... ? should i add it? it does not have cat animations, will test first
--create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
+-LATER (user): create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 -cumulative blast -> physical_spell
 -change tracy`s special item to be super rare MOST of the times (seriously, never bought it, it does not even work that way)
 -give liquid metal-equipped cat a liquid metal dodge
--fix soul claw (change uses max to over infinity, 
+-DONE (max_durability 999 on Soul Claw + Bloody Soul Claw; the decay below is not done - no keyword for item durability formulas) fix soul claw (change uses max to over infinity, 
  -at the end of combat reset to 9 + log (durability-9)
  -at the end of the turn substract 1 from durability if above 9
 -add 1 health to 0/0 health enemies
@@ -43,18 +43,18 @@ X-fix jonny cultists faction when jonny enslaved - CROSSED OUT: works as intende
 
 -add push ability to psychic standart pool
 -add elemental attacks to mage starting attack pool (mage attack but elemental type)
--grow head - increase head size cumulatively
+-DONE (each cast adds Naegleria's CatPartsSizeScale head 1.3 for the battle, tied to the cast's IntelligenceUp) grow head - increase head size cumulatively
 
 -DONE (paws == aspect of the same element, sums of both, element on basic/weapon/spells/explosions, new descs; paws kept in the pool - no .remove, so both are equal) jam together mage`s elemental paws and elementalist passives (and make them add their effects to EVERYTHING) and scrub elemental paws THE FUCK out of mage`s pool
 
--make a wish - add small chance to do add stat permanently and do not state it
+-DONE (10% RandomStatUp for the battle, not permanent; 3 coins / 2 coins upgraded; hinted as "Sometimes the wish is for you.") make a wish - add small chance to do add stat permanently and do not state it
 -path of (someone) ability - make a non-permanent ability at slot 5, like path of the void
 
--update the absorbent to be less annoying (cast it only on non-allied faction)
+-DONE (Absorbent already reworked earlier: elite turn start, enemies only, drain 5 + damage; Suck Stone now the same at the start of your turn, enemies only) update the absorbent to be less annoying (cast it only on non-allied faction)
  -unify absorbent and suck stone in effect and shift it to start of respective unit turn
  -enemies from core should retain their abilities
  
--unify elite buffs with respective passives
+-LATER (user): unify elite buffs with respective passives
  -higher level elite buffs mimic the upgraded passives
  
 -increase prices for a rare candy to a level of rare items
@@ -148,6 +148,12 @@ unga bunga:
  -boss: 1st cast Charmed 1 (vanilla); 2nd cast while still charmed at 5 HP or less: captured; above 5 HP: only charmed again
  -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
  -extra turn: vanilla had it outside damage_instance (probably never worked) - now inside, check it happens
+
+-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02 - DONE, to test
+ -Soul Claw: kills keep adding +2 uses past 7 (Bloody: past 8)
+ -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
+ -Make a Wish: 3 coins (2 upgraded); sometimes the caster gets a random stat up
+ -Suck Stone: at the start of the wearer's turn every enemy loses up to 5 mana and takes that much damage; allies keep their mana
 
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with
 -recalculate boss/enemy abilities to scale with stats instead of flat damage
