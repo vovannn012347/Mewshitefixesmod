@@ -112,7 +112,7 @@ Hone {
     }
 }
 
-//Repair: level 1 repairs 1 use (no condition repair anymore), level 2 repairs 1 use + 75% (two 50% rolls) for 1 more + condition (was: all uses)
+//Repair: level 1 repairs 1 use (no condition repair anymore), level 2 repairs 1 use + two separate 50% rolls for +1 each + condition (was: all uses)
 Repair {
     damage_instance {
         effects.overwrite {
@@ -129,9 +129,13 @@ Repair2 {
     damage_instance {
         effects.overwrite {
             RepairAll 1
-            Conditional_FormulaIsPositive { //wrapper so a second RepairAll can sit in the same block
+            Conditional_FormulaIsPositive { //wrapper (always true) so more RepairAll lines can sit in one block
                 formula 1
-                RepairAll [1 .75] //1 more use: two 50% (luck-affected) rolls = 75%
+                RepairAll [1 .5] //roll 1: 50%, luck-affected
+                Conditional_FormulaIsPositive {
+                    formula 1
+                    RepairAll [1 .5] //roll 2: 50%, independent - 25% none, 50% one, 25% two extra uses
+                }
             }
             RepairAllCondition 1
         }
