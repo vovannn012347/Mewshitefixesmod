@@ -66,7 +66,9 @@ AnimateDead2 {
             FactionConversion 1
             Conditional_HasStatus { //already captured before death -> extra turn; status name guessed from the effect name - if no extra turn in game, try CapturedFamiliar
                 status CaptureFamiliar
-                TakeExtraTurn 1
+                TakeBonusTurnWithAIControl { //turn right after this one, AI controlled (Stopwatch Fixed / Mind Control 2)
+                    include_spells true
+                }
             }
             CaptureFamiliar 1
         }
