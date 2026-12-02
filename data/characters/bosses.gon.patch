@@ -146,3 +146,10 @@ HitlerHead {
     }
 	
 }
+
+//hidden tag so cats can find a hostile Lord Bunga (unga bunga legible lyrics)
+LordBunga {
+    properties {
+        hidden_tag lordbunga
+    }
+}

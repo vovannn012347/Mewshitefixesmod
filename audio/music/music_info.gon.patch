@@ -20,3 +20,12 @@ tutorial {
 
 	intro "tutorial/katfight_intro.ogg"
 }
+
+//Lord Bunga fight heard by a cat with 0 or less intelligence: the boss layer becomes the radio version with legible lyrics (Tuff, the Jurassic radio song)
+jurassic_legible {
+	map    "jurassic/jurassic_map.ogg"
+	battle "jurassic/jurassic_battle.ogg"
+	boss   "radio/songs/tuff.ogg"
+	event  "jurassic/jurassic_event.ogg"
+	midi   "jurassic/jurassic_midi.mid"
+}

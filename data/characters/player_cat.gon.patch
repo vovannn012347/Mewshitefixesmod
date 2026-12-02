@@ -1,0 +1,12 @@
+//unga bunga: a cat with 0 or less intelligence hears Lord Bunga's song with legible lyrics
+//checked at the start of each of its turns, so a cat dropping to 0 int mid-fight (Path of the Fighter...) also switches it
+PlayerCat {
+    passives {
+        StatusEachTurnBegin {
+            Conditional_FormulaIsPositive {
+                formula 1-int
+                ImmediateUseAbility_Instant UngaBungaLegible
+            }
+        }
+    }
+}
