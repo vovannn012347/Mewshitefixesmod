@@ -252,7 +252,8 @@ PsychicPush {
         type_icon "magic"
     }
 
-    graphics {
+    graphics.overwrite { //same as Alice's reaction (Telekinesis)
+        particle MagicMissleBlast
         animation psyAttack1
     }
 
