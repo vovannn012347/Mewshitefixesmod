@@ -10,7 +10,7 @@ TracyHouseShop {
         mostly_food { //large food stock
             Food {
                 amount [80 100] //random 80-100 (range syntax from event food rewards)
-                cost 40
+                cost [50 63] //small stock rate (10 coins / 20 food) +25%: 80 -> 50, 100 -> 62.5; rolled separately from the amount
             }
         }
     }
@@ -27,7 +27,7 @@ TracyHouseShopSpecialDay {
         mostly_food { //large food stock
             Food {
                 amount [80 100] //random 80-100 (range syntax from event food rewards)
-                cost 40
+                cost [50 63] //small stock rate (10 coins / 20 food) +25%: 80 -> 50, 100 -> 62.5; rolled separately from the amount
             }
         }
         special_item {
