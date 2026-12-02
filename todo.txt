@@ -14,10 +14,10 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 
 +add food change to poison food when affected by poison (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives)
  --food reacting to the Poison STATUS: TransformOnStatusThreshold does nothing on pickups (dead lines left in the food patch)
- +-Burp 2 poison cloud (chain spawn of Gasper's GasCloud in front) - check the tile placement
- +-Crohn's poop: Poison element
+ +Burp 2 poison cloud (chain spawn of Gasper's GasCloud in front)
+ +Crohn's poop: Poison element
  --Pickpocket 2: not a tile effect; RNG Cannon 2: status only, no element
- +-Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint)
+ +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint)
  -Fire on poisoned Big/Biggest food (no cooked-poisoned-big version), real art later?
  -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
  --Control Plants: second poison ability launched right after - dropped (no second-ability chaining)
@@ -29,16 +29,16 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 -LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 +-cumulative blast -> physical_spell
 +-change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, 15+ tier)
-+-increase food stock amount in tracy shop (small 20/10 coins + large 60/25 coins)
++-increase food stock amount in tracy shop (small 20/10 coins + large random 80-100/25 coins)
 +increase prices for a rare candy to a level of rare items (already 20 = rare price, user's earlier patch)
 +-give liquid metal-equipped cat a liquid metal dodge (+ death animation; Cyborg + Bionic sets)
 +-fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
  --at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas
 +-add 1 health to 0/0 health enemies
 --fix ocarina music not triggering music passives (not feasible, music passives trigger off cat`s abilities only)
-+-change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2 (lvl1 1 use, lvl2 3 uses + condition)
++-change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2 (lvl1 1 use, lvl2 1 use + 75% for 1 more + condition)
 
-+-add push ability to psychic standart pool
++-add push ability to psychic standart pool: Psychic Push (basic pull reversed: same damage/range, pushes away, Push icon, 2 mana cantrip; upgrade pushes 2)
 +-add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart)
 +-grow head - increase head size cumulatively (Naegleria's head size per cast for the battle)
 +-jam together mage`s elemental paws and elementalist passives (paws == aspect, sums of both, element on basic/weapon/spells/explosions, new descs)
@@ -85,14 +85,14 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 
 +-quick batch 2026-12-01
  -cumulative blast -> physical_spell
- -counterspell -> colorless pool; push -> psychic pool
- -Tracy: food stocks small 20/10 coins + large 60/25 coins; special item rare 2 / very rare 1 (special day, 15+ tier)
+ -counterspell -> colorless pool; Psychic Push in the psychic pool: pushes 1 tile (2 upgraded), 2+spell damage, any range, Push's icon
+ -Tracy: food stocks small 20/10 coins + large 80-100/25 coins (random - if the amount shows 0 or breaks, the [80 100] range isn't accepted in shops); special item rare 2 / very rare 1 (special day, 15+ tier)
  -0/0-health shield-only enemies get 1 health
- -Repair: lvl1 1 use no condition, lvl2 3 uses + condition
+ -Repair: lvl1 1 use no condition, lvl2 1 use + 75% chance for 1 more + condition
 
 
 +-mage darts + Liquid Metal 2026-12-01
- -6 darts in the mage attack pool (all show as "Magic Dart", no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
+ -6 darts in the mage attack pool (all show as "Magic Dart" with the Magic Dart icon, no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
  -Frost dart damages frozen targets (FreezePiercing)
  -wet target + Frost dart = always Freeze; wet target + Shock dart = always Stun
  -Liquid Metal: dodge plays liquidmetaldodge, death plays liquidmetalDying (SetAnimationAlts at battle start; unsure "dodge" is accepted there)
