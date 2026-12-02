@@ -74,16 +74,21 @@ JohnnyCryTwo {
     }
 
     damage_instance {
-        effects.overwrite {
-			Conditional_FormulaIsPositive {
-				formula 3-X
+        effects.overwrite { //decide on the washer count BEFORE spawning (X may be re-counted after the first spawn)
+			Conditional_FormulaIsPositive { //0-1 washers alive: room for 2
+				formula 2-X
 				ImmediateUseAbility JohnnyCriesForWashers
-				Conditional_FormulaIsPositive {
-					formula 2-X
+				Conditional_FormulaIsPositive { //always true, only a wrapper so the second spawn can sit here
+					formula 1
 					ImmediateUseAbility JohnnyCriesForWashers
 				}
 			} Else {
-				ImmediateUseAbility JohnnyBoostsWashers
+				Conditional_FormulaIsPositive { //2 washers alive: room for 1
+					formula 3-X
+					ImmediateUseAbility JohnnyCriesForWashers
+				} Else {
+					ImmediateUseAbility JohnnyBoostsWashers
+				}
 			}
         }
     }
