@@ -44,7 +44,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-jam together mage`s elemental paws and elementalist passives (paws == aspect, sums of both, element on basic/weapon/spells/explosions, new descs)
  --scrub elemental paws out of mage`s pool - no .remove, so both are equal instead
 
-+-make a wish - small chance of a random stat up (for the battle, not permanent), hinted in the desc; 3 coins / 2 upgraded
++-make a wish - hidden 5% chance of a random permanent stat point (vanilla cost and text)
 +-path of (someone) ability - make a non-permanent ability at slot 5, like path of the void: every Path of the <class> conjures a random (tier 2: upgraded) spell of its class into the bonus slot, class conditions kept, 3 mana / 2 upgraded, Jester from any class; descs (English in all languages)
 
 +update the absorbent to be less annoying: elite turn start, enemies only, drain up to 5 mana + that much damage (earlier patch)
@@ -120,7 +120,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -Soul Claw: kills add +2 uses up to the wielder's con (con 10 -> stops at 10, 9 -> +1 only); Soulless cat: no cap
  -if kills never repair or always repair: the formula reads the target's con/durability instead of the wielder's - fallback: move the checks into ApplyToSource logic
  -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
- -Make a Wish: 3 coins (2 upgraded); sometimes the caster gets a random stat up
+ -Make a Wish: vanilla cost/text; rarely (5%) the caster gets +1 to a random stat permanently (check the cat's stats after the battle)
  -Suck Stone: at the start of the wearer's turn every enemy loses up to 5 mana and takes that much damage; allies keep their mana
 
 +-Rainbow's dynamic music + spawn-in animations (built in)
