@@ -1,4 +1,3 @@
-//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
 Guillotina2Head {
      graphics.append {
 		spawnin_animation call

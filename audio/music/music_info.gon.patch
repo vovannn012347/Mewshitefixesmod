@@ -1,4 +1,3 @@
-//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
 steven_office {
 	boss ["npcthemes/steven_intro.ogg", "npcthemes/steven.ogg"]
 }

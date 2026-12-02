@@ -1,5 +1,5 @@
 DustDevil {
-    graphics.append { //Rainbow: spawn-in animation
+    graphics.append {
 		spawnin_animation portin
     }
 
@@ -11,7 +11,7 @@ DustDevil {
 }
 
 TheCoven {
-    abilities { //Rainbow: dynamic music
+    abilities {
         spells.append [
 			SetMusicToBattle
         ]
@@ -21,7 +21,7 @@ TheCoven {
         BossRewards {
             rare ThePact
         }
-        AbilityOnBattleStart_UseAI 	SetMusicToBattle	//Rainbow: needed so the music can get overwritten
+        AbilityOnBattleStart_UseAI 	SetMusicToBattle
     }
 }
 
@@ -41,12 +41,11 @@ SpiderQueen {
     abilities {
         spells.append [
             SpiderQueen_RevengeSpawn
-			SetMusicToBattle //Rainbow: dynamic music
+			SetMusicToBattle
         ]
     }
 
     passives {
-        //Rainbow: dynamic music (battle layer on the ceiling, boss layer on the ground)
         AbilityOnBattleStart_UseAI 	SetMusicToBattle
         FormChanger {
             Default_Ground {
@@ -82,7 +81,6 @@ SpiderQueen {
     }
 }
 
-//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
 Bumblefoot {
     graphics.append {
 		spawnin_animation cry

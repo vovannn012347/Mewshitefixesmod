@@ -36,7 +36,7 @@ JohnnyCryOne {
     template self_buff
 
     graphics {
-		dont_visualize_ai true //Rainbow: no AI visualization
+		dont_visualize_ai true
         animation cry1
     }
 	
@@ -63,7 +63,7 @@ JohnnyCryTwo {
     template self_buff
 
     graphics {
-		dont_visualize_ai true //Rainbow: no AI visualization
+		dont_visualize_ai true
         animation cry2
     }
 	
@@ -312,7 +312,6 @@ THC_PoisonSwat {
     }
 }
 
-//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
 ManglerEnrage {
     template self_buff
     

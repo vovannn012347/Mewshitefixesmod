@@ -145,7 +145,6 @@ SecurityBot {
     }
 }
 
-//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
 BabyDeathWorm {
     graphics.append {
 		spawnin_animation portin
