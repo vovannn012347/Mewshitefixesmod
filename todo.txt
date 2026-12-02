@@ -116,7 +116,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 
 +-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02
  -Soul Claw: kills add +2 uses up to the wielder's con (con 10 -> stops at 10, 9 -> +1 only); Soulless cat: no cap
- -if kills never repair or always repair: the formula reads the target's con/durability instead of the wielder's
+ -if kills never repair or always repair: the formula reads the target's con/durability instead of the wielder's - fallback: move the checks into ApplyToSource logic
  -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
  -Make a Wish: 3 coins (2 upgraded); sometimes the caster gets a random stat up
  -Suck Stone: at the start of the wearer's turn every enemy loses up to 5 mana and takes that much damage; allies keep their mana
