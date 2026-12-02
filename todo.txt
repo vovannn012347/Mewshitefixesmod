@@ -68,6 +68,11 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 --Jonny charmed: cultists don't change faction - not a bug
 
 //built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus), 2026-12-02:
+//so, someone found out those issues and said he is posting the fixes on moddb... and i did not find them there...
+//so since the author does not make the fixes widely available i will do it in their place
+//and he does not own the fixes anyway
+//also - those fixes provide with important update: cats with zero int can swap the music to correct version mid-fight
+//and since we are hearing through cat`s ears - we literally hear the legible version all along, get it?
 +-Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
 +-Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
 +-Zapphauser and Flushmaster no longer spawn gibs.
