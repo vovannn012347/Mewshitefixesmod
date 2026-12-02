@@ -45,7 +45,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  --scrub elemental paws out of mage`s pool - no .remove, so both are equal instead
 
 +-make a wish - small chance of a random stat up (for the battle, not permanent), hinted in the desc; 3 coins / 2 upgraded
--path of (someone) ability - make a non-permanent ability at slot 5, like path of the void (waiting for the user: what exactly)
++-path of (someone) ability - make a non-permanent ability at slot 5, like path of the void: every Path of the <class> conjures a random (tier 2: upgraded) spell of its class into the bonus slot, class conditions kept, 3 mana / 2 upgraded, Jester from any class; descs (English in all languages)
 
 +update the absorbent to be less annoying: elite turn start, enemies only, drain up to 5 mana + that much damage (earlier patch)
  +-suck stone: same effect, start of the wearer's turn, enemies only
@@ -60,7 +60,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  +-Convert 2: bosses at 5 HP or less join (flat 5)
  --Convert 2: only if the boss is the last enemy standing - no keyword/formula for it in our data
 +-Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); extra turn moved into damage_instance
- -Mind Control descriptions still say "Charm an enemy" (allies too now) - user to decide
+ --Mind Control descriptions: "Charm an enemy" left as is (user)
 +diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn)
 +Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
 +Soulless rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose
@@ -130,6 +130,12 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -no AI tile highlight on Johnny's cries and Coven spells; Gorger shows the infinity damage warning
  -Steven's office: intro jingle, then his theme; caves_old selectable from the console
  -Spinnerette still spawns spiderlings on hit (our patch) next to the music switch
+
++-Path of the <class> 2026-12-02
+ -each Path (Mage, Hunter, Thief, Fighter, Tank, Cleric, Butcher, Psychic, Tinkerer, Monk, Druid, Necromancer, Jester) puts a random spell of its class into the bonus slot (slot 5) instead of turning itself into one; the Path spell stays
+ -tier 2: upgraded spell; costs 3 mana (tier 2: 2)
+ -class conditions still apply: Hunter only on a kill, Thief only on a crit, Butcher needs food, Necromancer a corpse, Tank 5 HP or less, Psychic full mana, Druid grass
+ -Jester: conjures from any class (ConjureBonusAbility random - may include colorless)
 
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with
 -recalculate boss/enemy abilities to scale with stats instead of flat damage
