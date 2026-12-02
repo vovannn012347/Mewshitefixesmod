@@ -67,8 +67,9 @@ SpiderQueen {
             }
         }
 
-        //old hardcoded spawn removed
+        //old hardcoded spawn removed (an empty overwrite resets to defaults = fleas at 100%, so chance 0%)
         SpawnThingOnDamage.overwrite {
+            chance 0%
         }
 
         //every hit: 50% good roll on her own luck, spawned instantly (like Crown of Horns)
