@@ -29,7 +29,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 -LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 +-cumulative blast -> physical_spell
 +-change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, 15+ tier)
-+-increase food stock amount in tracy shop (small 20/10 coins + large random 80-100/40 coins)
++-increase food stock amount in tracy shop (small 20/10 coins + large random 80-100 / random 50-63 coins)
 +increase prices for a rare candy to a level of rare items (already 20 = rare price, user's earlier patch)
 +-give liquid metal-equipped cat a liquid metal dodge (+ death animation; Cyborg + Bionic sets)
 +-fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
@@ -87,7 +87,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-quick batch 2026-12-01
  -cumulative blast -> physical_spell
  -counterspell -> colorless pool; Psychic Push in the psychic pool: pushes 1 tile (2 upgraded), 2+spell damage, any range, Push's icon
- -Tracy: food stocks small 20/10 coins + large 80-100/40 coins (random - if the amount shows 0 or breaks, the [80 100] range isn't accepted in shops); special item rare 2 / very rare 1 (special day, 15+ tier)
+ -Tracy: food stocks small 20/10 coins + large 80-100 food / 50-63 coins (random, rolled separately - if the amount shows 0 or breaks, the [80 100] range isn't accepted in shops); special item rare 2 / very rare 1 (special day, 15+ tier)
  -0/0-health shield-only enemies get 1 health
  -Repair: lvl1 1 use no condition, lvl2 1 use + two 50% rolls (+0/+1/+2: 25/50/25%) + condition
 
@@ -113,7 +113,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -unit charmed by Convert (Charmed 2), then Mind Control 2: captured right away
  -boss: 1st cast Charmed 1 (vanilla); 2nd cast while still charmed at 5 HP or less: captured; above 5 HP: only charmed again
  -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
- -extra turn: vanilla had it outside damage_instance (probably never worked) - now inside, check it happens
+ -extra turn: TakeBonusTurnWithAIControl (Stopwatch Fixed) - the target acts right after the cast, charm/AI controlled; vanilla had TakeExtraTurn outside damage_instance
 
 +-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02
  -Soul Claw: kills add +2 uses up to the wielder's con (con 10 -> stops at 10, 9 -> +1 only); Soulless cat: no cap
