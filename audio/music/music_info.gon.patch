@@ -1,0 +1,23 @@
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+steven_office {
+	boss ["npcthemes/steven_intro.ogg", "npcthemes/steven.ogg"]
+}
+
+caves_old {
+	map    "caves_old/caves_map.ogg"
+	battle "caves_old/caves_battle.ogg"
+	boss   "caves_old/caves_boss.ogg"
+	event  "caves_old/caves_event.ogg"
+	midi   "caves/caves_midi.mid"
+
+	intro  "moon/moon_intro.ogg"
+}
+
+tutorial {
+	map    "tutorial/katfight_map.ogg"
+	battle "tutorial/katfight_battle.ogg"
+	boss   "tutorial/katfight_boss.ogg"
+	event  "tutorial/katfight_event.ogg"
+
+	intro "tutorial/katfight_intro.ogg"
+}

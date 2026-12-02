@@ -5,3 +5,18 @@ GlowingBear {
         }
     }
 }
+
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+Flushmaster {
+    graphics.append {
+		spawnin_animation portin
+		nosplatter true
+    }
+}
+
+LightningElemental {
+    graphics.append {
+		spawnin_animation portin
+		nosplatter true
+    }
+}

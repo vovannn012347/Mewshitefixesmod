@@ -1,0 +1,39 @@
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+Guillotina2Head {
+     graphics.append {
+		spawnin_animation call
+    }
+
+    abilities {        
+        spells.append [
+            SetMusicToBattle
+        ]
+    }
+
+    passives {
+        FormChanger {
+            Normal { 
+                passives {
+					DeathRattle.append {
+						ability SetMusicToBattleTina2
+						pop_corpse false
+						is_dying_animation true
+					}
+                }
+            }
+        }
+    }
+}
+
+Guillotina3Body {
+
+    abilities {        
+        spells.append [
+            SetMusicToBattle
+        ]
+    }
+
+    passives.append {
+		AbilityOnBattleStart_UseAI 	SetMusicToBattle	//needed to do this so music can get overwritten
+    }
+}

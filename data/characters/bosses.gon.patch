@@ -1,4 +1,8 @@
 DustDevil {
+    graphics.append { //Rainbow: spawn-in animation
+		spawnin_animation portin
+    }
+
     passives {
         BossRewards {
             rare DustDevilsHorn
@@ -7,10 +11,17 @@ DustDevil {
 }
 
 TheCoven {
+    abilities { //Rainbow: dynamic music
+        spells.append [
+			SetMusicToBattle
+        ]
+    }
+
     passives {
         BossRewards {
             rare ThePact
         }
+        AbilityOnBattleStart_UseAI 	SetMusicToBattle	//Rainbow: needed so the music can get overwritten
     }
 }
 
@@ -30,10 +41,32 @@ SpiderQueen {
     abilities {
         spells.append [
             SpiderQueen_RevengeSpawn
+			SetMusicToBattle //Rainbow: dynamic music
         ]
     }
 
     passives {
+        //Rainbow: dynamic music (battle layer on the ceiling, boss layer on the ground)
+        AbilityOnBattleStart_UseAI 	SetMusicToBattle
+        FormChanger {
+            Default_Ground {
+				passives.append {
+					SwitchMusic {
+						new_music same
+						new_layer boss
+					}
+				}
+            }
+			Default_Ceiling {
+                passives.append {
+					SwitchMusic {
+						new_music same
+						new_layer battle
+					}
+                }
+            }
+        }
+
         //old hardcoded spawn removed
         SpawnThingOnDamage.overwrite {
         }
@@ -46,4 +79,71 @@ SpiderQueen {
             }
         }
     }
+}
+
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+Bumblefoot {
+    graphics.append {
+		spawnin_animation cry
+    }
+}
+
+Dybbuk {
+    passives {
+        FormChanger {
+            Default {
+                passives.append {
+					SwitchMusic {
+						new_music same
+						new_layer boss
+					}
+                }
+            }
+            Possessing {
+                animation_suffix "Possessing"
+                passives.append {
+					SwitchMusic {
+						new_music same
+						new_layer battle
+					}
+                }
+            }
+            LastHit {
+				passives.append {
+					SwitchMusic {
+						new_music same
+						new_layer boss
+					}
+                }
+            }
+            Bully {
+				passives.append {
+					SwitchMusic {
+						new_music same
+						new_layer battle
+					}
+                }
+            }
+        }
+    }
+}
+
+HitlerHead {
+    graphics.append {
+		spawnin_animation yell1
+    }
+
+    abilities {
+        move DoNothing
+        attack DoNothing
+
+        spells.append [
+			SetMusicToBattle
+        ]
+    }
+
+    passives.append {
+        AbilityOnBattleStart_UseAI 	SetMusicToBattle //sets music	
+    }
+	
 }

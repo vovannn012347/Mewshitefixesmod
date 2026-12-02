@@ -144,3 +144,94 @@ SecurityBot {
         health 1
     }
 }
+
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+BabyDeathWorm {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+BrambleBaby {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+BoyShade {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+ButtZombie {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+CopBot {
+    graphics.append {
+		spawnin_animation reload
+    }
+}
+
+DeathWorm {
+    graphics.append {
+		spawnin_animation appear
+    }
+}
+
+DrDitto {
+    graphics.append {
+		spawnin_animation revive
+    }
+}
+
+GraveWorm {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+HangerBot {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+Tatters {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+TenTickles {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+SoldierBot {
+    graphics.append {
+		spawnin_animation reload
+    }
+}
+
+SwappyMaggot {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+Reaper {
+    graphics.append {
+		spawnin_animation portin
+    }
+}
+
+Gorger {
+    graphics.append {
+		show_infinity_damage_warning true
+    }
+}

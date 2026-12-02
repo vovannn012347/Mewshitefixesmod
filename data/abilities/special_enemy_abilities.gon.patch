@@ -36,6 +36,7 @@ JohnnyCryOne {
     template self_buff
 
     graphics {
+		dont_visualize_ai true //Rainbow: no AI visualization
         animation cry1
     }
 	
@@ -62,6 +63,7 @@ JohnnyCryTwo {
     template self_buff
 
     graphics {
+		dont_visualize_ai true //Rainbow: no AI visualization
         animation cry2
     }
 	
@@ -310,3 +312,89 @@ THC_PoisonSwat {
     }
 }
 
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+ManglerEnrage {
+    template self_buff
+    
+    graphics.overwrite { 
+        animation monsterdeath
+    }
+}
+
+SetMusicToBattle {
+    template self_buff
+	
+	damage_instance {
+		effects {
+			SwitchMusic {
+				new_music same
+				new_layer battle
+			}
+		}
+	}
+}
+
+CovenRise1 {
+    template lobbed_attack
+
+    graphics.overwrite { 
+        animation rise
+        dont_visualize_ai true
+        projectile FireProjectile
+    }
+}
+
+CovenFamine {
+    template spell
+
+    graphics.append {
+		dont_visualize_ai true
+    }
+}
+
+CovenWar {
+    template lobbed_attack
+
+    graphics.append {
+		dont_visualize_ai true
+    }
+}
+
+CovenSummon {
+    template self_buff
+
+    graphics.append {
+		dont_visualize_ai true
+    }
+}
+
+TormentorRuneAbsorb {
+    template spell
+    
+    damage_instance {
+        effects {
+			SwitchMusic.append {
+				new_music core
+				new_layer boss
+			}
+        }
+    }
+}
+
+HitlerHeadTransform {
+    template self_buff
+    chain_ability HitlerHeadTransform_Chain
+
+    graphics.append {
+		dont_visualize_ai true
+    }
+	
+	damage_instance.append {
+		effects {
+			SwitchMusic {
+				new_music same
+				new_layer boss
+			}
+		}
+	}
+}

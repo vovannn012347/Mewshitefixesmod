@@ -1,0 +1,21 @@
+//=== built in: "Dynamic Music and Spawning Animations" by Rainbow (dynamic boss music, spawn-in animations, AI visualization off, no gibs) ===
+G3SpawnMama {
+    template spawn
+    chain_ability G3Rage
+
+    self_damage {
+	    effects.append {
+			SwitchMusic {
+				new_music same
+				new_layer boss
+			}
+        }
+    }
+}
+
+SetMusicToBattleTina2 {
+    variant_of SetMusicToBattle
+	    graphics {
+			animation dying
+    }
+}
