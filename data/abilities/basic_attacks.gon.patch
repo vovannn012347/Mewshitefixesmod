@@ -36,6 +36,10 @@ BasicMetronome {
 BasicMagicFire {
     variant_of BasicMagicShortRanged
 
+    meta {
+        ability_icon BasicMagicShortRanged
+    }
+
     damage_instance {
         elements [
             Fire
@@ -48,6 +52,10 @@ BasicMagicFire {
 
 BasicMagicIce {
     variant_of BasicMagicShortRanged
+
+    meta {
+        ability_icon BasicMagicShortRanged
+    }
 
     //cryomage: can damage frozen units (like Ice Paws)
     bonus_passives {
@@ -71,6 +79,10 @@ BasicMagicIce {
 BasicMagicElectric {
     variant_of BasicMagicShortRanged
 
+    meta {
+        ability_icon BasicMagicShortRanged
+    }
+
     damage_instance {
         elements [
             Electric
@@ -89,6 +101,10 @@ BasicMagicElectric {
 BasicMagicPoison {
     variant_of BasicMagicShortRanged
 
+    meta {
+        ability_icon BasicMagicShortRanged
+    }
+
     damage_instance {
         elements [
             Poison
@@ -102,6 +118,10 @@ BasicMagicPoison {
 BasicMagicPiercing {
     variant_of BasicMagicShortRanged
 
+    meta {
+        ability_icon BasicMagicShortRanged
+    }
+
     damage_instance {
         elements [
             Shadow
@@ -114,6 +134,10 @@ BasicMagicPiercing {
 
 BasicMagicEarth {
     variant_of BasicMagicShortRanged
+
+    meta {
+        ability_icon BasicMagicShortRanged
+    }
 
     damage_instance {
         elements [
