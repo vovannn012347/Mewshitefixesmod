@@ -29,14 +29,14 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 -LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 +-cumulative blast -> physical_spell
 +-change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, 15+ tier)
-+-increase food stock amount in tracy shop (small 20/10 coins + large random 80-100/25 coins)
++-increase food stock amount in tracy shop (small 20/10 coins + large random 80-100/40 coins)
 +increase prices for a rare candy to a level of rare items (already 20 = rare price, user's earlier patch)
 +-give liquid metal-equipped cat a liquid metal dodge (+ death animation; Cyborg + Bionic sets)
 +-fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
  --at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas
 +-add 1 health to 0/0 health enemies
 --fix ocarina music not triggering music passives (not feasible, music passives trigger off cat`s abilities only)
-+-change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2 (lvl1 1 use, lvl2 1 use + 75% for 1 more + condition)
++-change "repair all" to repair 2-3 uses on equipment instead of full repair, move condition repair to tier 2 (lvl1 1 use, lvl2 1 use + two separate 50% rolls for +1 each + condition)
 
 +-add push ability to psychic standart pool: Psychic Push (basic pull reversed: same damage/range, pushes away, Push icon, 2 mana cantrip; upgrade pushes 2)
 +-add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart)
@@ -81,14 +81,15 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 -unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party
 
 
++-Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
 === to test (+- items above, details) ===
 
 +-quick batch 2026-12-01
  -cumulative blast -> physical_spell
  -counterspell -> colorless pool; Psychic Push in the psychic pool: pushes 1 tile (2 upgraded), 2+spell damage, any range, Push's icon
- -Tracy: food stocks small 20/10 coins + large 80-100/25 coins (random - if the amount shows 0 or breaks, the [80 100] range isn't accepted in shops); special item rare 2 / very rare 1 (special day, 15+ tier)
+ -Tracy: food stocks small 20/10 coins + large 80-100/40 coins (random - if the amount shows 0 or breaks, the [80 100] range isn't accepted in shops); special item rare 2 / very rare 1 (special day, 15+ tier)
  -0/0-health shield-only enemies get 1 health
- -Repair: lvl1 1 use no condition, lvl2 1 use + 75% chance for 1 more + condition
+ -Repair: lvl1 1 use no condition, lvl2 1 use + two 50% rolls (+0/+1/+2: 25/50/25%) + condition
 
 
 +-mage darts + Liquid Metal 2026-12-01
