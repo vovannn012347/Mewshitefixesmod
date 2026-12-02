@@ -173,7 +173,7 @@ MindControl {
 //an uncharmed one is only charmed - the first cast can never capture.
 //Non-bosses: captured on the second cast. Bosses: captured on the second cast only at 5 HP or less, else charmed again.
 //Allies only ever get Charmed 1; a charmed ally hit again gets FactionConversion back to your side (cats are uncapturable).
-//The vanilla extra turn sat in a root-level effects block (outside damage_instance); it is now an immediate bonus turn in here.
+//The vanilla extra turn sat in a root-level effects block (outside damage_instance, so it never fired); it is moved in here.
 MindControl2 {
     meta {
         desc "ABILITY_FIXED_MINDCONTROL2_DESC"
@@ -220,9 +220,7 @@ MindControl2 {
                     }
                 }
             }
-            TakeBonusTurnWithAIControl { //extra turn right after this one, AI (= charm) controlled - like the Stopwatch (Fixed); TakeExtraTurn waited for the unit's own turn
-                include_spells true
-            }
+            TakeExtraTurn 1
         }
     }
 }

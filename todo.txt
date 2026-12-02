@@ -101,7 +101,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -Liquid Metal counts for both Cyborg and Bionic sets
 
 +-Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01
- -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; immediate AI-controlled bonus turn (TakeBonusTurnWithAIControl) ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat / anything variant_of PlayerCat (uncapturable true): raised, not captured, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
+ -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn (vanilla TakeExtraTurn) ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat / anything variant_of PlayerCat (uncapturable true): raised, not captured, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
  -Animate Dead 1: unchanged (enemy bodies only)
  -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
  -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)
@@ -114,7 +114,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -unit charmed by Convert (Charmed 2), then Mind Control 2: captured right away
  -boss: 1st cast Charmed 1 (vanilla); 2nd cast while still charmed at 5 HP or less: captured; above 5 HP: only charmed again
  -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
- -extra turn: TakeBonusTurnWithAIControl (Stopwatch Fixed) - the target acts right after the cast, charm/AI controlled; vanilla had TakeExtraTurn outside damage_instance
+ -extra turn (vanilla TakeExtraTurn, moved inside damage_instance - vanilla had it outside, so it never fired): the target gets an extra turn
 
 +-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02
  -Soul Claw: kills add +2 uses up to the wielder's con (con 10 -> stops at 10, 9 -> +1 only); Soulless cat: no cap
