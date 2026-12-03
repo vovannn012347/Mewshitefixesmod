@@ -84,7 +84,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-The Path's boss intro jingle restore.
 +-Add a new(old) song selectable through the developer console, caves_old
 
-+-unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Jurassic boss) only, not a familiar; boss layer -> radio Tuff (jurassic_legible music set), once per battle
++-unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; boss layer -> radio edit Mom I Really Hate You (iceage_legible music set), once per battle
 
 
 +-Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
@@ -143,10 +143,10 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -Jester: conjures from any class (ConjureBonusAbility random - may include colorless)
 
 +-unga bunga 2026-12-03
- -Lord Bunga fight with a cat at 0 or less int: at that cat's turn start the boss music switches to the radio Tuff (legible lyrics)
+ -Lord Bunga fight with a cat at 0 or less int: at that cat's turn start the boss music switches to the radio edit Mom I Really Hate You (legible lyrics)
  -cat dropping to 0 int mid-fight (Path of the Fighter): switches at its next turn start
  -no cat at 0 int: vanilla song; captured Lord Bunga as a familiar elsewhere: nothing happens
- -check: the switch plays from the start of Tuff (no sync with the boss track) and doesn't restart every turn (once per battle)
+ -check: the switch plays from the start of the radio edit (no sync with the boss track) and doesn't restart every turn (once per battle)
  -if nothing happens: the 1-int formula or the hidden_tag may not work (try a regular tag)
 
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with

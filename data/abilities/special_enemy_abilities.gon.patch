@@ -399,7 +399,7 @@ HitlerHeadTransform {
 }
 
 //unga bunga: cast by a cat with 0 or less intelligence; only the cat's enemies are checked, so a captured
-//(familiar, allied) Lord Bunga never counts; switches once per battle to jurassic_legible (radio Tuff on the boss layer)
+//(familiar, allied) Lord Bunga never counts; switches once per battle to iceage_legible (radio edit Mom I Really Hate You on the boss layer)
 UngaBungaLegible {
     template targeted_status
 
@@ -426,7 +426,7 @@ UngaBungaLegible {
                     Conditional_OncePerBattle {
                         key ungabungalegible
                         SwitchMusic {
-                            new_music jurassic_legible
+                            new_music iceage_legible
                             new_layer boss
                         }
                     }

@@ -21,11 +21,11 @@ tutorial {
 	intro "tutorial/katfight_intro.ogg"
 }
 
-//Lord Bunga fight heard by a cat with 0 or less intelligence: the boss layer becomes the radio version with legible lyrics (Tuff, the Jurassic radio song)
-jurassic_legible {
-	map    "jurassic/jurassic_map.ogg"
-	battle "jurassic/jurassic_battle.ogg"
-	boss   "radio/songs/tuff.ogg"
-	event  "jurassic/jurassic_event.ogg"
-	midi   "jurassic/jurassic_midi.mid"
+//Lord Bunga fight (Ice Age boss) heard by a cat with 0 or less intelligence: the boss layer becomes the radio edit of his song with legible lyrics (Mom I Really Hate You)
+iceage_legible {
+	map    "iceage/iceage_map.ogg"
+	battle "iceage/iceage_battle.ogg"
+	boss   "radio/songs/mom_i_really_hate_you.ogg"
+	event  "iceage/iceage_event.ogg"
+	midi   "iceage/iceage_midi.mid"
 }
