@@ -292,96 +292,21 @@ Overload {
         }
     }
 }
-//=== Elemental paws == elemental aspect (same element): both carry the sum of both passives,
-//and the element goes on everything: basic attack, weapon, spells, explosions
-BurningPaws {
-    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Fire
-            ElementImmune Fire
-            StatusImmunity [Burn]
-            AddElementsToBasicAttack Fire
-            AddElementsToWeapon Fire
-            AddElementsToSpells Fire
-            AddStatusToExplosions {
-                AddElement Fire
-            }
-            AddStatusToBasicAttack {
-                Burn 2
-            }
-            AddStatusToElementDamage {
-                element Fire
-                Burn 1
-            }
-            AddDamageToElementDamage {
-                element Fire
-                damage 1
-            }
-            MeleeRevengeDamage {
-                damage 0
-                effects {
-                    VisualFXTile BurnTrigger
-                }
-                elements [
-                    Fire
-                ]
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Fire
-            ElementImmune Fire
-            StatusImmunity [Burn]
-            AddElementsToBasicAttack Fire
-            AddElementsToWeapon Fire
-            AddElementsToSpells Fire
-            AddStatusToExplosions {
-                AddElement Fire
-            }
-            AddStatusToBasicAttack {
-                Burn 5
-            }
-            AddStatusToElementDamage {
-                element Fire
-                Burn 3
-            }
-            AddDamageToElementDamage {
-                element Fire
-                damage 2
-            }
-            MeleeRevengeDamage {
-                damage 0
-                effects {
-                    VisualFXTile BurnTrigger
-                }
-                elements [
-                    Fire
-                ]
-            }
-        }
-    }
-}
 
+//=== Elemental aspects: the paws are out of the mage pool, each aspect carries its element (decided 2026-12-05) ===
 FireArmor {
     desc "PASSIVE_FIXED_FIREELEMENT_DESC"
     1 {
         passives.overwrite {
             InnateElement Fire
             ElementImmune Fire
+            ElementImmune Heat //heat wave
             StatusImmunity [Burn]
             AddElementsToBasicAttack Fire
-            AddElementsToWeapon Fire
-            AddElementsToSpells Fire
-            AddStatusToExplosions {
-                AddElement Fire
-            }
             AddStatusToBasicAttack {
                 Burn 2
             }
-            AddStatusToElementDamage {
+            AddStatusToElementDamage { //fire abilities burn too
                 element Fire
                 Burn 1
             }
@@ -398,6 +323,22 @@ FireArmor {
                     Fire
                 ]
             }
+            PassiveWhenAffectedByElement { //every turn start while affected by fire: RandomStatUp 1
+                element fire
+                passives {
+                    StatusEachTurnBegin {
+                        RandomStatUp 1
+                    }
+                }
+            }
+            TempPassiveWhileHasStatus { //downside: all stats down while Wet
+                status Wet
+                AllStatsUp -1
+            }
+            TempPassiveWhileHasStatus { //downside: all stats down while Frozen
+                status Freeze
+                AllStatsUp -1
+            }
         }
     }
     2 {
@@ -405,17 +346,13 @@ FireArmor {
         passives.overwrite {
             InnateElement Fire
             ElementImmune Fire
+            ElementImmune Heat //heat wave
             StatusImmunity [Burn]
             AddElementsToBasicAttack Fire
-            AddElementsToWeapon Fire
-            AddElementsToSpells Fire
-            AddStatusToExplosions {
-                AddElement Fire
-            }
             AddStatusToBasicAttack {
                 Burn 5
             }
-            AddStatusToElementDamage {
+            AddStatusToElementDamage { //fire abilities burn too
                 element Fire
                 Burn 3
             }
@@ -432,69 +369,25 @@ FireArmor {
                     Fire
                 ]
             }
-        }
-    }
-}
-
-IcePaws {
-    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Ice
-            ElementImmune Ice
-            StatusImmunity [Freeze, Slow]
-            FreezePiercing 1
-            AddElementsToBasicAttack Ice
-            AddElementsToWeapon Ice
-            AddElementsToSpells Ice
-            AddStatusToExplosions {
-                AddElement Ice
-            }
-            AddStatusToBasicAttack {
-                Freeze [1 .20]
-                Slow 2
-            }
-            MeleeRevengeDamage {
-                damage 1
-                effects {
-                    Slow 2
-                    Freeze [1, .05]
-                    VisualFXTile IcePoof
+            PassiveWhenAffectedByElement { //every turn start while affected by fire: AllStatsUp 1
+                element fire
+                passives {
+                    StatusEachTurnBegin {
+                        AllStatsUp 1
+                    }
                 }
-                elements [
-                    Ice
-                ]
             }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Ice
-            ElementImmune Ice
-            StatusImmunity [Freeze, Slow]
-            FreezePiercing 1
-            Brace 2
-            AddElementsToBasicAttack Ice
-            AddElementsToWeapon Ice
-            AddElementsToSpells Ice
-            AddStatusToExplosions {
-                AddElement Ice
-            }
-            AddStatusToBasicAttack {
-                Freeze [1 .5]
-                Slow 5
-            }
-            MeleeRevengeDamage {
-                damage 3
-                effects {
-                    Slow 2
-                    Freeze [1, .15]
-                    VisualFXTile IcePoof
+            PassiveWhenAffectedByElement { //downside: all stats down while affected by water
+                element water
+                passives {
+                    AllStatsUp -1
                 }
-                elements [
-                    Ice
-                ]
+            }
+            PassiveWhenAffectedByElement { //downside: all stats down while affected by ice
+                element ice
+                passives {
+                    AllStatsUp -1
+                }
             }
         }
     }
@@ -509,14 +402,17 @@ IceArmor {
             StatusImmunity [Freeze, Slow]
             FreezePiercing 1
             AddElementsToBasicAttack Ice
-            AddElementsToWeapon Ice
-            AddElementsToSpells Ice
-            AddStatusToExplosions {
-                AddElement Ice
-            }
             AddStatusToBasicAttack {
                 Freeze [1 .20]
                 Slow 2
+                Conditional_HasStatus { //unlisted: Wet targets always freeze
+                    status Wet
+                    Freeze 1
+                }
+            }
+            AddStatusToElementDamage { //freeze chance on all your ice damage
+                element Ice
+                Freeze [1 .20]
             }
             MeleeRevengeDamage {
                 damage 1
@@ -529,6 +425,23 @@ IceArmor {
                     Ice
                 ]
             }
+            StatusEachTurnBegin { //melts any fire on you: no more endless burning
+                RemoveStatus Burn
+            }
+            PassiveWhenAffectedByElement { //every turn start while affected by ice: remove 1 debuff stack
+                element ice
+                passives {
+                    StatusEachTurnBegin {
+                        PartialCleanse 1
+                    }
+                }
+            }
+            PassiveWhenAffectedByElement { //downside: all stats down under heat (heat wave)
+                element heat
+                passives {
+                    AllStatsUp -1
+                }
+            }
         }
     }
     2 {
@@ -540,14 +453,17 @@ IceArmor {
             FreezePiercing 1
             Brace 2
             AddElementsToBasicAttack Ice
-            AddElementsToWeapon Ice
-            AddElementsToSpells Ice
-            AddStatusToExplosions {
-                AddElement Ice
-            }
             AddStatusToBasicAttack {
                 Freeze [1 .5]
                 Slow 5
+                Conditional_HasStatus { //unlisted: Wet targets always freeze
+                    status Wet
+                    Freeze 1
+                }
+            }
+            AddStatusToElementDamage { //freeze chance on all your ice damage
+                element Ice
+                Freeze [2 .40]
             }
             MeleeRevengeDamage {
                 damage 3
@@ -560,45 +476,24 @@ IceArmor {
                     Ice
                 ]
             }
-        }
-    }
-}
-
-LightningPaws {
-    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Electric
-            ElementImmune Electric
-            LightningAspectCharge 0
-            AddElementsToBasicAttack Electric
-            AddElementsToWeapon Electric
-            AddElementsToSpells Electric
-            AddStatusToExplosions {
-                AddElement Electric
+            StatusEachTurnBegin { //melts any fire on you: no more endless burning
+                RemoveStatus Burn
             }
-            AddStatusToBasicAttack {
-                Stun [1 .15]
+            PassiveWhenAffectedByElement { //every turn start while affected by ice: remove 1 debuff stack + 2 shield
+                element ice
+                passives {
+                    StatusEachTurnBegin {
+                        PartialCleanse 1
+                        Shield 2
+                    }
+                }
             }
-            AddDamageToBasicAttack 2
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Electric
-            ElementImmune Electric
-            LightningAspectCharge 1
-            AddElementsToBasicAttack Electric
-            AddElementsToWeapon Electric
-            AddElementsToSpells Electric
-            AddStatusToExplosions {
-                AddElement Electric
+            PassiveWhenAffectedByElement { //downside: all stats down under heat (heat wave)
+                element heat
+                passives {
+                    AllStatsUp -1
+                }
             }
-            AddStatusToBasicAttack {
-                Stun [1 .40]
-            }
-            AddDamageToBasicAttack 4
         }
     }
 }
@@ -611,15 +506,18 @@ LightningArmor {
             ElementImmune Electric
             LightningAspectCharge 0
             AddElementsToBasicAttack Electric
-            AddElementsToWeapon Electric
-            AddElementsToSpells Electric
-            AddStatusToExplosions {
-                AddElement Electric
-            }
             AddStatusToBasicAttack {
                 Stun [1 .15]
             }
             AddDamageToBasicAttack 2
+            PassiveWhenAffectedByElement { //every turn start while affected by electricity: +1 charge
+                element electric
+                passives {
+                    StatusEachTurnBegin {
+                        Charge 1
+                    }
+                }
+            }
         }
     }
     2 {
@@ -629,15 +527,21 @@ LightningArmor {
             ElementImmune Electric
             LightningAspectCharge 1
             AddElementsToBasicAttack Electric
-            AddElementsToWeapon Electric
-            AddElementsToSpells Electric
-            AddStatusToExplosions {
-                AddElement Electric
-            }
             AddStatusToBasicAttack {
                 Stun [1 .40]
             }
             AddDamageToBasicAttack 4
+            PassiveWhenAffectedByElement { //every turn start while affected by electricity: +1 charge
+                element electric
+                passives {
+                    StatusEachTurnBegin {
+                        Charge 1
+                    }
+                }
+            }
+            Robot { //energized when hit by electric damage (Lightning Rod 2)
+                allow_energize_self true
+            }
         }
     }
 }
