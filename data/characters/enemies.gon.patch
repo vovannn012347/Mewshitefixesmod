@@ -234,3 +234,10 @@ Gorger {
 		show_infinity_damage_warning true
     }
 }
+
+//Hemlock: attack is the poison spray, which chains into the vanilla shot
+Hemlock {
+    abilities {
+        attack HemPoisonSpray
+    }
+}

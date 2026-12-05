@@ -22,3 +22,12 @@ TallSkeletonCatCorpse {
         health 1
     }
 }
+
+//Poop Cat: poison burst on spawn-in
+PoopCat {
+    passives {
+        StatusOnSpawnIn {
+            ImmediateUseAbility_Instant PoopCatSpawnPoison
+        }
+    }
+}
