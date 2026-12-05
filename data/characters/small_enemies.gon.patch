@@ -1,0 +1,11 @@
+//=== normal mana regen for everyone (base_mana_regen 999 -> 0) ===
+Fly {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Wisp {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}

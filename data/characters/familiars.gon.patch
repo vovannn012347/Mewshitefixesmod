@@ -15,3 +15,35 @@ SteelLeech {
         AllDamageImmune_IncludingSpeculative 1
     }
 }
+
+//=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
+Catbot {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+ZombieCatFamiliar {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SkeletonCatFamiliar {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Bombchu {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+RoboVacuum {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Triachnid {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}

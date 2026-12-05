@@ -1,6 +1,7 @@
 //0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
 SkeletonCat {
     properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
         health 1
     }
 }
@@ -13,6 +14,7 @@ SkeletonCatCorpse {
 
 TallSkeletonCat {
     properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
         health 1
     }
 }
@@ -25,9 +27,295 @@ TallSkeletonCatCorpse {
 
 //Poop Cat: poison burst on spawn-in
 PoopCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives {
         StatusOnSpawnIn {
             ImmediateUseAbility_Instant PoopCatSpawnPoison
         }
+    }
+}
+
+//=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
+TomTom {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Mangy {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Kitten {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+CatCaller {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+GlassSpitter {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Siren {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Jekyll {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Hyde {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SpikedCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+PopeyeCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+GassyCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SharkyCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+BoomerCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+WaterKitten {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+AlbinoTomTom {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SpiderCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+TallSpiderCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Toadie {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+ZombieCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+WolfCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+GolemCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+ScorpionCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Mangy2 {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+GunCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+HornyCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Infested {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+RockHead {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+NoHead {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+AtomicKitten {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+RoboTom {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+CatCultist {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+DemonHooker {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Belcher {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+TumorCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Rover {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Astro {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Mangy3 {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Needlecat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Stacy2p0 {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Raptor {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Ankylosaurus {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Maelestes {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Parasaurolophus {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Yeticat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SabertoothCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SabertoothCub {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+MammothBaby {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Skinned {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+StemCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+FutureBot {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+FatCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+CancerCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+ShadeCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+JackCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+ChaosStacy {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+LoanShark {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
     }
 }

@@ -1,4 +1,8 @@
 DustDevil {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     graphics.append {
 		spawnin_animation portin
     }
@@ -38,6 +42,10 @@ BungaThrone {
 //vanilla SpawnThingOnDamage spawns TinySpider with its own (enemy) faction, even when she's enslaved.
 //Replaced by a per-hit trigger that instantly casts a listed spawn ability with faction self.
 SpiderQueen {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     abilities {
         spells.append [
             SpiderQueen_RevengeSpawn
@@ -82,6 +90,10 @@ SpiderQueen {
 }
 
 Bumblefoot {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     graphics.append {
 		spawnin_animation cry
     }
@@ -151,5 +163,82 @@ HitlerHead {
 LordBunga {
     properties {
         hidden_tag lordbunga
+    }
+}
+
+//=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
+BomberRat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Fatso {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+RatPile {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+RatKing_Old {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Wizard {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+GeminiCats {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Ornstein {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Smough {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+UltraSmough {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+UltraOrnstein {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Simon {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+SimonFlopper {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+RockyBobo {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Chubs {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Nubs {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
     }
 }

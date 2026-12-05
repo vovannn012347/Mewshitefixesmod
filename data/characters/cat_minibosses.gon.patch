@@ -15,6 +15,10 @@ MageCat {
 }
 
 HunterCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives.add {
         BossRewards {
             rare HunterSeal
@@ -23,6 +27,10 @@ HunterCat {
 }
 
 ThiefCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives.add {
         BossRewards {
             rare ThiefSeal
@@ -31,6 +39,10 @@ ThiefCat {
 }
 
 MedicCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives.add {
         BossRewards {
             rare ClericSeal
@@ -39,6 +51,10 @@ MedicCat {
 }
 
 FighterCat {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives.add {
         BossRewards {
             rare FighterSeal
@@ -48,6 +64,10 @@ FighterCat {
 
 //collarless on general basis
 StacyMutant {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives.add {
         BossRewards {
             rare ColorlessSeal
@@ -113,6 +133,10 @@ JesterCat {
 }
 
 WhiteRabbit {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
 	passives {
         BossRewards {
             rare WhiteRabbitPaw
@@ -121,6 +145,10 @@ WhiteRabbit {
 }
 
 Chupacabra {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
 	passives {
         BossRewards {
             rare ChupacabraTongue
@@ -137,7 +165,33 @@ Hellspawn {
 }
 
 InfestedDuo {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
+
+//=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
+CaveCatDad {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+CaveCatMom {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+CaveCatBaby {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Dclaude {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
     }
 }

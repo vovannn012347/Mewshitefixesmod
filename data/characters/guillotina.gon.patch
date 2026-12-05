@@ -1,4 +1,8 @@
 Guillotina2Head {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
      graphics.append {
 		spawnin_animation call
     }
@@ -25,6 +29,10 @@ Guillotina2Head {
 }
 
 Guillotina3Body {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+
 
     abilities {        
         spells.append [
@@ -34,5 +42,22 @@ Guillotina3Body {
 
     passives.append {
 		AbilityOnBattleStart_UseAI 	SetMusicToBattle	//needed to do this so music can get overwritten
+    }
+}
+
+//=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
+Guillotina2Body {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Guillotina1 {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+    }
+}
+Guillotina3Head {
+    properties {
+        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
     }
 }
