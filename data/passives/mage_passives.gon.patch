@@ -380,7 +380,7 @@ IceArmor {
         passives.overwrite {
             InnateElement Ice
             ElementImmune Ice
-            StatusImmunity [Freeze, Slow, HeatWave] //HeatWave = Dehydrated: it can never get Wet to cool down, so no heat wave either
+            StatusImmunity [Freeze, Slow] //heat wave (Dehydrated) immunity only at tier 2
             FreezePiercing 1
             AddElementsToBasicAttack Ice
             AddStatusToBasicAttack {
@@ -416,7 +416,7 @@ IceArmor {
         passives.overwrite {
             InnateElement Ice
             ElementImmune Ice
-            StatusImmunity [Freeze, Slow, HeatWave] //HeatWave = Dehydrated: it can never get Wet to cool down, so no heat wave either
+            StatusImmunity [Freeze, Slow, HeatWave] //tier 2: HeatWave = Dehydrated immunity, it can never get Wet to cool down
             FreezePiercing 1
             Brace 2
             AddElementsToBasicAttack Ice

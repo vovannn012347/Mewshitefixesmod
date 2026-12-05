@@ -49,7 +49,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
  -vanilla oddities fixed: ice aspect puts out fire on itself at turn start, fire aspect is immune to heat wave
  +-fire aspect: fire/heat wave (Dehydrated)/Burn immunity, fire basic attack + Burn 2 (5), fire damage +1 (+2) and Burn 1 (3), contact burn kept; tier 2 leaves a fire trail; downside: all stats down while Wet/Frozen
- +-ice aspect: vanilla immunities + revenge kept, ice basic attack + Freeze 20% (50%) + Slow 2 (5), Wet targets always freeze, freeze chance on all ice damage (20% / 40% Freeze 2), fire removed at turn start, immune to heat wave (Dehydrated) since it can never get Wet to cool down
+ +-ice aspect: vanilla immunities + revenge kept, ice basic attack + Freeze 20% (50%) + Slow 2 (5), Wet targets always freeze, freeze chance on all ice damage (20% / 40% Freeze 2), fire removed at turn start; tier 2 immune to heat wave (Dehydrated) since it can never get Wet to cool down
  +-lightning aspect: paws + aspect combined (electric basic attack, Stun 15% / 40%, +2 / +4 damage, charge from electric damage); tier 2: energized when hit by electric damage (Robot allow_energize_self)
  --"while affected by element" effects dropped (immunity blocks the influence anyway; fire spells already deal more damage and burn more)
  --gibs (leftovers like no_splatter): graphics keys, not passives - rock aspect already adds the rock tag; fire/poison/ice/lightning gib changes can't be done from a passive
@@ -168,7 +168,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -mage level-up passive choices never offer the elemental paws
  -Absorbent elites per chapter: ch1 up to 5 mana + that much damage; ch2/3/4 drain 10/20/all and deal exactly that much damage (if no damage or wrong amount: ManaStealToHealth works differently than guessed)
  -enemies track mana (mana_matters, needed for Absorbent; their spells cost 0, enemy mana costs are another mod) and regenerate from stats: check that drains on enemies show / stick
- -aspects: ice aspect cat on fire is put out at its turn start; fire aspect 2 leaves a fire trail; all stats down while Wet/Frozen (fire); ice aspect immune to heat wave
+ -aspects: ice aspect cat on fire is put out at its turn start; fire aspect 2 leaves a fire trail; all stats down while Wet/Frozen (fire); ice aspect 2 immune to heat wave
  -Flaming / Static elites: chapter 1 tier 1, chapters 2-4 tier 2; boss Absorbent drains only its enemies (converted boss doesn't hurt your cats)
  -Suck Stone: allies lose mana too, nobody takes damage
 
