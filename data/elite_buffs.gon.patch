@@ -67,3 +67,62 @@ Absorbant4 {
 		}
 	}
 }
+
+//Flaming: matches Fire Aspect tier 1 (keeps the vanilla look and fire trail)
+Flaming {
+	passives {
+		ElementImmune Heat
+		StatusImmunity [Burn]
+		AddElementsToBasicAttack Fire
+		AddStatusToBasicAttack {
+			Burn 2
+		}
+		AddStatusToElementDamage {
+			element Fire
+			Burn 1
+		}
+		AddDamageToElementDamage {
+			element Fire
+			damage 1
+		}
+		MeleeRevengeDamage {
+			damage 0
+			effects {
+				VisualFXTile BurnTrigger
+			}
+			elements [
+				Fire
+			]
+		}
+		PassiveWhenAffectedByElement {
+			element fire
+			passives {
+				StatusEachTurnBegin {
+					RandomStatUp 1
+				}
+			}
+		}
+		TempPassiveWhileHasStatus {
+			status Wet
+			AllStatsUp -1
+		}
+		TempPassiveWhileHasStatus {
+			status Freeze
+			AllStatsUp -1
+		}
+	}
+}
+
+//Static: matches Lightning Aspect tier 1 (keeps the vanilla look and the shock after moving)
+Static {
+	passives {
+		InnateElement Electric
+		ElementImmune Electric
+		AddElementsToBasicAttack Electric
+		AddStatusToBasicAttack {
+			Stun [1 .15]
+		}
+		AddDamageToBasicAttack 2
+	}
+}
+
