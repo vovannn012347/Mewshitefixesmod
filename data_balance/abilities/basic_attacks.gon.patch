@@ -157,3 +157,9 @@ BasicMagicEarth {
         }
     }
 }
+
+BasicMagicShortRanged {
+    damage_instance {
+        damage 5+bonus_ranged_damage/2+bonus_basic_spell_damage/2+((int-5)*.5)
+    }
+}

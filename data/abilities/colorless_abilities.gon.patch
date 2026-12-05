@@ -4,10 +4,6 @@ Metronome {
         desc "ABILITY_FIXED_METRONOME_DESC"
     }
 	
-    cost {
-		manacost_cant_be_zero false
-        mana 3
-    }
 
 	self_damage {
 		effects {
@@ -29,10 +25,6 @@ Metronome2 {
     
     meta {
         desc "ABILITY_FIXED_METRONOME2_DESC"
-    }
-    cost {
-		manacost_cant_be_zero false
-        mana 3
     }
 }
 

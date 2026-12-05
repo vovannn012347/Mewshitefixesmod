@@ -1,0 +1,11 @@
+Promote {
+    cost {
+        mana 3
+    }
+}
+
+Promote2 {
+    cost {
+        mana 3
+    }
+}

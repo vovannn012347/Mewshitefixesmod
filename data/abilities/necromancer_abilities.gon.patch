@@ -1,26 +1,3 @@
-Rebirth {
-    cost {
-        can_cast_while_dead true
-    }
-
-    self_damage {
-        effects {
-			Revive 1
-        }
-    }
-}
-Rebirth2 {
-    cost {
-        can_cast_while_dead true
-    }
-
-    self_damage {
-        effects {
-			Revive 1
-        }
-    }
-}
-
 RandomReap {
     damage_instance {
         elements [

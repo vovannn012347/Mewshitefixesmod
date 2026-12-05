@@ -1,19 +1,1 @@
-GlyphOfProtection {
-	desc "ARMOR_FIXED_GLYPHOFPROTECTION_DESC"
-    weightless.overwrite true
-}
 
-WhiteBelt {
-	desc "ARMOR_FIXED_WHITEBELT_DESC"
-    weightless.overwrite true
-}
-
-BrownBelt {
-	desc "ARMOR_FIXED_BROWNBELT_DESC"
-    weightless.overwrite true
-}
-
-BlackBelt {
-	desc "ARMOR_FIXED_BLACKBELT_DESC"
-    weightless.overwrite true
-}

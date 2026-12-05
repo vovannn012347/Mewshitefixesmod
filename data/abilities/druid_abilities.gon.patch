@@ -103,7 +103,6 @@ TreeRootAttack { //new basic for TreeForm, to include non-displaceable enemies
     }
 }
 
-
 ElkForm {
     meta {
         desc "ABILITY_FIXED_ELKFORM_DESC"
@@ -198,7 +197,6 @@ ElkBash2 {
     }
 }
 
-
 AntlerSwipe { //bonus attack for Elk Form    
     meta {
         name "ABILITY_ANTLERTOSS_NAME"
@@ -209,18 +207,6 @@ AntlerSwipe2 { //bonus attack for Elk Form
     meta {
         name "ABILITY_ANTLERTOSS_NAME"
         ability_icon RoughToss
-    }
-}
-
-
-Promote {
-    cost {
-        mana 3
-    }
-}
-Promote2 {
-    cost {
-        mana 3
     }
 }
 
@@ -252,4 +238,3 @@ ControlPlantsPartThree2 {
         ]
     }
 }
-

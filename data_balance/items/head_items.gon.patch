@@ -54,3 +54,24 @@ RisingSunBandana {
         }
     }
 }
+
+BrainInAJar {
+	passives {
+		StatusOnBreak {
+            Conditional_FirstApplicationThisTurn { //no triple-injury
+                key TaintedOffering
+				PermanentIntelligence -5
+				SpecificInjury int
+			}
+		}
+	}
+}
+
+BlessedHalo {
+	desc "ARMOR_FIXED_BLESSEDHALO_DESC"
+}
+
+Halo {
+	desc "ARMOR_FIXED_HALO_DESC"
+    weightless.overwrite true
+}

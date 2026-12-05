@@ -45,3 +45,34 @@ ENEMIES / ELITES
 - Absorbent elite: chapter 1 drains up to 5 mana from its enemies at its turn start + that much damage; Absorbent 2/3/4 (chapters 2/3/4): 10 / 20 / all mana as exact damage; boss Absorbent the same per chapter (enemies of that unit only)
 - Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1; Flaming 2/3/4 and Static 2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail, move shock kept)
 - Normal mana regen + mana_matters true on the 137 characters that had mana regen 999 (enemy spells still cost 0)
+
+=== earlier changes (pre-December list), flavours assigned 2026-12-05 ===
+(cosmetic) hunter is 1% greenier
+(balance) weightless items (count as an empty armor slot for monk abilities) + their descriptions: Fighter Scar, Thief Tattoo, Tank Tattoo, Cat Whiskers, Glyph of Protection, Redacted, The Body/Mind/Soul, The Black Box, Halo + Blessed Halo, Bird Poop Hat, White/Brown/Black Belt, Cooties, Cymothoa Exigua, Euhaplorchis Californiensis, Heartworm, Hookworm, Lice, Parousworm, Pinworm, Ringworm, Roundworm, Tapeworm, Malaria, Naegleria Fowleri, Lost Soul, Mark of the Beast, Monk Fist, Stance Switcher, Tiny Pebble, Pentagram/Hexagram/Lucifer Sigil, Empty Hand -> data_balance
+(missing content) item drops: White Rabbit Paw, Glowing Pelt, Chupacabra Tongue, Dust Devil's Horn, Hell Hook from their minibosses; Gizzard from every bird; Skull of Glorg from the mutant bird; uncursed Stickman from Ominous Sign; seals from character bosses; The Pact; Meat Cube in the Throbbing domain
+(bugfix) Chupacabra Tongue applied to only one attack
+(bugfix) Empty Hand permanent constitution as stated; Cancer Cat / Tumor permanent constitution down as stated
+(bugfix) Cosmic Punch large object damage
+(bugfix) directed blinding (Supernova, Pocket Sand) blinds only units facing the source
+(bugfix) upgraded soul passives give upgraded abilities
+(balance) Metronome / Smart Metronome cheaper -> data_balance (cost only)
+(bugfix) Smart Metronome / Metronome don't damage self or allies (stays in data)
+(missing content) grenade and nuke in bomb tech 2-3 pools
+(balance) Relentless Dead really relentless -> data_balance
+(balance) mage One / Two / Four / Five / Overload reworks -> data_balance
+(balance) Infinite Rebirth immediate, Rebirth castable while downed -> data_balance
+(balance) Superstition 2 stronger -> data_balance
+(balance) Spirit Bomb costs health, caster can donate (Donate Energy) -> data_balance
+(missing content) Shadow element on shadow-type actions (stays in data)
+(balance) mage basic attack scales from int and ranged/2 -> data_balance
+(update) chaos abilities: chaos effects (scrambled bonus turns / tiles) + descriptions (stays in data - tell if it should be balance)
+(bugfix) Joker Card counts as a consumable, turns into the used version
+(balance) Brain in a Jar: -5 int permanently + int injury when broken -> data_balance
+(bugfix) Tank Drop Boulder throws even at non-displaceable targets
+(update) Tree Form / Elk Form attacks that hit non-displaceable enemies, Elk dash (stays in data - tell if it should be balance)
+(bugfix) Melted Body mutation +2 constitution
+(balance) Promote cheaper -> data_balance
+(balance) Remote Detonator damage from the familiar's health/shield, party detonation at tier 2 -> data_balance
+(?) acid mod incorporated (stays in data)
+NOTE: data_balance needs data (helper abilities like SelfDetonate, RaiseTheDead, DropT2CopyCatInternal and the Overload/Two helpers stay in data)
+

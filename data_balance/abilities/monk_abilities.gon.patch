@@ -1,0 +1,75 @@
+ThrowSpiritBomb {
+    cost {
+		manacost_cant_be_zero false
+    }
+	
+    bonus_passives.add {
+		BonusAbility DonateEnergy
+    }
+}
+
+ThrowSpiritBomb2 {
+    cost {
+		manacost_cant_be_zero false
+    }
+	
+    bonus_passives.add {
+		BonusAbility DonateEnergy2
+    }
+}
+
+DonateEnergy {	
+
+    meta {
+        icon_damage_display "1"
+    }
+	
+    cost {
+        mana 0
+		manacost_cant_be_zero false
+    }
+	
+	self_damage {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+	} 
+	
+	damage_instance {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+		
+        effects {
+            OverrideDamage 0
+        }
+	} 
+}
+
+DonateEnergy2 {
+
+    meta {
+        icon_damage_display "1"
+    }
+	
+    cost {
+        mana 1
+		manacost_cant_be_zero true
+    }
+	
+	self_damage {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+	} 
+    
+	damage_instance {
+        damage 1
+        cant_miss true
+        crit_chance -999999
+		
+        effects {
+            OverrideDamage 0
+        }
+	} 
+}

@@ -20,9 +20,6 @@ SmartMetronome {
 			}
 		}
 	} 
-    cost {
-        mana 2
-    }
 }
 SmartMetronome2 {
 	chain_ability DropT2CopyCatInternal

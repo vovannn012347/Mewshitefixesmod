@@ -13,27 +13,6 @@ AutoPilot2 {
     }
 }
 
-RemoteDetonator {
-    meta {
-        desc "ABILITY_FIXED_REMOTEDETONATOR_DESC"
-    }
-
-    damage_instance {
-        effects.overwrite {
-			ForceUseAbility SelfDetonate
-        }
-    }
-}
-RemoteDetonator2 {
-    meta {
-        desc "ABILITY_FIXED_REMOTEDETONATOR2_DESC"
-    }
-    damage_instance {
-        effects.overwrite {
-			ForceUseAbility SelfDetonate2
-        }
-    }
-}
 //=== Electrolyze: if the weapon buff can't stick (Soulless = BuffImmunity, or passives that block it),
 //the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 per discharge this battle ===
 Electrolyze { //Electrolyze2 inherits
