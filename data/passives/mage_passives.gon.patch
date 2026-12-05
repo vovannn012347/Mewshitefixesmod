@@ -380,7 +380,7 @@ IceArmor {
         passives.overwrite {
             InnateElement Ice
             ElementImmune Ice
-            StatusImmunity [Freeze, Slow]
+            StatusImmunity [Freeze, Slow, HeatWave] //HeatWave = Dehydrated: it can never get Wet to cool down, so no heat wave either
             FreezePiercing 1
             AddElementsToBasicAttack Ice
             AddStatusToBasicAttack {
@@ -409,10 +409,6 @@ IceArmor {
             StatusEachTurnBegin { //melts any fire on you: no more endless burning
                 RemoveStatus Burn
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Dehydrated (heat wave)
-                status HeatWave
-                AllStatsUp -1
-            }
         }
     }
     2 {
@@ -420,7 +416,7 @@ IceArmor {
         passives.overwrite {
             InnateElement Ice
             ElementImmune Ice
-            StatusImmunity [Freeze, Slow]
+            StatusImmunity [Freeze, Slow, HeatWave] //HeatWave = Dehydrated: it can never get Wet to cool down, so no heat wave either
             FreezePiercing 1
             Brace 2
             AddElementsToBasicAttack Ice
@@ -449,10 +445,6 @@ IceArmor {
             }
             StatusEachTurnBegin { //melts any fire on you: no more endless burning
                 RemoveStatus Burn
-            }
-            TempPassiveWhileHasStatus { //downside: all stats down while Dehydrated (heat wave)
-                status HeatWave
-                AllStatsUp -1
             }
         }
     }
