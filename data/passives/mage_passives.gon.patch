@@ -301,7 +301,7 @@ FireArmor {
             InnateElement Fire
             ElementImmune Fire
             ElementImmune Heat //heat wave
-            StatusImmunity [Burn]
+            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
             AddElementsToBasicAttack Fire
             AddStatusToBasicAttack {
                 Burn 2
@@ -323,14 +323,6 @@ FireArmor {
                     Fire
                 ]
             }
-            PassiveWhenAffectedByElement { //every turn start while affected by fire: RandomStatUp 1
-                element fire
-                passives {
-                    StatusEachTurnBegin {
-                        RandomStatUp 1
-                    }
-                }
-            }
             TempPassiveWhileHasStatus { //downside: all stats down while Wet
                 status Wet
                 AllStatsUp -1
@@ -347,7 +339,7 @@ FireArmor {
             InnateElement Fire
             ElementImmune Fire
             ElementImmune Heat //heat wave
-            StatusImmunity [Burn]
+            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
             AddElementsToBasicAttack Fire
             AddStatusToBasicAttack {
                 Burn 5
@@ -369,26 +361,15 @@ FireArmor {
                     Fire
                 ]
             }
-            PassiveWhenAffectedByElement { //every turn start while affected by fire: AllStatsUp 1
-                element fire
-                passives {
-                    StatusEachTurnBegin {
-                        AllStatsUp 1
-                    }
-                }
+            TempPassiveWhileHasStatus { //downside: all stats down while Wet
+                status Wet
+                AllStatsUp -1
             }
-            PassiveWhenAffectedByElement { //downside: all stats down while affected by water
-                element water
-                passives {
-                    AllStatsUp -1
-                }
+            TempPassiveWhileHasStatus { //downside: all stats down while Frozen
+                status Freeze
+                AllStatsUp -1
             }
-            PassiveWhenAffectedByElement { //downside: all stats down while affected by ice
-                element ice
-                passives {
-                    AllStatsUp -1
-                }
-            }
+            TileTrail FireTile //tier 2: leaves a trail of fire
         }
     }
 }
@@ -428,19 +409,9 @@ IceArmor {
             StatusEachTurnBegin { //melts any fire on you: no more endless burning
                 RemoveStatus Burn
             }
-            PassiveWhenAffectedByElement { //every turn start while affected by ice: remove 1 debuff stack
-                element ice
-                passives {
-                    StatusEachTurnBegin {
-                        PartialCleanse 1
-                    }
-                }
-            }
-            PassiveWhenAffectedByElement { //downside: all stats down under heat (heat wave)
-                element heat
-                passives {
-                    AllStatsUp -1
-                }
+            TempPassiveWhileHasStatus { //downside: all stats down while Dehydrated (heat wave)
+                status HeatWave
+                AllStatsUp -1
             }
         }
     }
@@ -479,20 +450,9 @@ IceArmor {
             StatusEachTurnBegin { //melts any fire on you: no more endless burning
                 RemoveStatus Burn
             }
-            PassiveWhenAffectedByElement { //every turn start while affected by ice: remove 1 debuff stack + 2 shield
-                element ice
-                passives {
-                    StatusEachTurnBegin {
-                        PartialCleanse 1
-                        Shield 2
-                    }
-                }
-            }
-            PassiveWhenAffectedByElement { //downside: all stats down under heat (heat wave)
-                element heat
-                passives {
-                    AllStatsUp -1
-                }
+            TempPassiveWhileHasStatus { //downside: all stats down while Dehydrated (heat wave)
+                status HeatWave
+                AllStatsUp -1
             }
         }
     }
@@ -510,14 +470,6 @@ LightningArmor {
                 Stun [1 .15]
             }
             AddDamageToBasicAttack 2
-            PassiveWhenAffectedByElement { //every turn start while affected by electricity: +1 charge
-                element electric
-                passives {
-                    StatusEachTurnBegin {
-                        Charge 1
-                    }
-                }
-            }
         }
     }
     2 {
@@ -531,14 +483,6 @@ LightningArmor {
                 Stun [1 .40]
             }
             AddDamageToBasicAttack 4
-            PassiveWhenAffectedByElement { //every turn start while affected by electricity: +1 charge
-                element electric
-                passives {
-                    StatusEachTurnBegin {
-                        Charge 1
-                    }
-                }
-            }
             Robot { //energized when hit by electric damage (Lightning Rod 2)
                 allow_energize_self true
             }
