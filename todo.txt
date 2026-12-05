@@ -46,21 +46,20 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart)
 +-grow head - increase head size cumulatively (Naegleria's head size per cast for the battle)
 +-mage passive pool: passive_pool.overwrite without Burning/Ice/Lightning Paws (paws no longer drop)
--elemental aspects rework (fire / ice / lightning, + rock and druid poison gibs) - DECIDING TOGETHER, proposal sent 2026-12-05
- -vanilla oddities: ice aspect can burn and can't be put out, fire aspect suffers from heat wave
- -fire aspect: burn + fire element on basic attack and fire abilities, fire + heat wave immunity, random stat up when affected by fire; tier 2: more burn, all stats up when affected by fire, no gibs; downside: all stats down when wet/frozen (tier 2: affected by water or ice)
- -ice aspect: +1 freeze on everything that freezes, basic attack freeze chance + ice element, wet targets auto-freeze, can't be frozen, affected by ice removes 1 debuff; tier 2: +2 freeze, +2 armor when affected by ice; downside: all stats down under heat wave
- -lightning aspect: paws + aspect combined, charge when affected by electricity; tier 2: energized when hit by electric damage (Robot allow_energize_self, as Lightning Rod 2); no gibs
- -gibs: rock aspect stone, fire cooked food, druid poison aspect poisoned food, ice armor, lightning none - need to find out how gibs work (only visual particles by tag found so far)
- -elite buffs: fire and lightning elites match aspect tier 1, new tier 2 elites match aspect tier 2
-
-+-make a wish - hidden 5% chance of a random permanent stat point (vanilla cost and text)
-+-path of (someone) ability - make a non-permanent ability at slot 5, like path of the void: every Path of the <class> conjures a random (tier 2: upgraded) spell of its class into the bonus slot, class conditions kept, 3 mana / 2 upgraded, Jester from any class; descs (English in all languages)
++-elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
+ -vanilla oddities fixed: ice aspect puts out fire on itself at turn start, fire aspect is immune to heat wave
+ +-fire aspect: fire/heat wave/Burn immunity, fire basic attack + Burn 2 (5), fire damage +1 (+2) and Burn 1 (3), contact burn kept; each turn start while affected by fire: random stat up (tier 2: all stats up); downside: all stats down while Wet/Frozen (tier 2: affected by water/ice)
+ +-ice aspect: vanilla immunities + revenge kept, ice basic attack + Freeze 20% (50%) + Slow 2 (5), Wet targets always freeze, freeze chance on all ice damage (20% / 40% Freeze 2), fire removed at turn start; each turn start while affected by ice: remove 1 debuff stack (tier 2: + 2 shield); downside: all stats down under heat wave
+ +-lightning aspect: paws + aspect combined (electric basic attack, Stun 15% / 40%, +2 / +4 damage, charge from electric damage); +1 charge each turn start while affected by electricity; tier 2: energized when hit by electric damage (Robot allow_energize_self)
+ --"on affected by element" one-shot triggers: none in the data, only influences (PassiveWhenAffectedByElement) - effects fire every turn start while the element affects the cat
+ --gibs (leftovers like no_splatter): graphics keys, not passives - rock aspect already adds the rock tag; fire/poison/ice/lightning gib changes can't be done from a passive
+ +-Flaming / Static elites: match fire / lightning aspect tier 1 (vanilla look, fire trail and move shock kept)
+ -tier 2 Flaming / Static elites: which chapters? (elite buffs have specific_chapter, no tiers)
 
 +update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage (earlier patch)
- +-absorbent 2 = boss Absorbent elite: drains ALL mana from its enemies at its turn start (+ up to 5 damage like tier 1)
+ +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage (ManaStealToHealth, Tall Tumor's mana burn); boss Absorbent vanilla
  +-suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
- -turn on mana regen on everyone (except spiders, larger spiders, small maggots - another mod) - question open: most enemies have mana_regen 999 / base_mana_regen 999 (always full), what should change
+ +-normal mana regen for everyone: base_mana_regen 999 -> 0 on all 137 characters that had it (spiders, larger spiders, small maggots never had 999 - another mod)
  +enemies from core retain their abilities - core enemy abilities are not changed
 
 +-Animate Dead 2: any body, full HP, joins + captured, extra turn only if it was captured before (status key guessed: CaptureFamiliar); tier 1 vanilla
@@ -168,7 +167,10 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -Gassy fart and Bloated Corpse explosion poison food
  -Nightshade: targets a unit up to 4 tiles away, no contact (no revenge/thorns), caster gets Poison 1; costs 5 (3 upgraded)
  -mage level-up passive choices never offer the elemental paws
- -boss with the Absorbent elite: your cats lose all mana at its turn start, tooltip shows the boss text
+ -Absorbent elites per chapter: ch1 up to 5 mana + that much damage; ch2/3/4 drain 10/20/all and deal exactly that much damage (if no damage or wrong amount: ManaStealToHealth works differently than guessed)
+ -enemies now regenerate mana normally: drains on them stick for a turn, enemies with mana-cost spells may cast less (mana_matters is still off for them)
+ -aspects: fire aspect cat in fire gets stats every turn; ice aspect cat on fire is put out at turn start; immune element may block "affected by" (if nothing triggers - immunity blocks the influence)
+ -Flaming / Static elites behave like aspect tier 1
  -Suck Stone: allies lose mana too, nobody takes damage
 
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with
