@@ -38,16 +38,41 @@ RandomReap2 {
 }
 
 
+//Animate Dead: any body (ally or enemy), full HP, joins, Undead; captured if it was an enemy or an allied familiar
+//(player cats are uncapturable, so they just get raised)
 AnimateDead {
+    meta {
+        desc "ABILITY_FIXED_ETERNALSERVITUDE_DESC"
+    }
+
+    target {
+        aoe_restrictions.overwrite [must_have_corpse]
+    }
+
     damage_instance {
         elements [
             Shadow
         ]
+        effects.overwrite {
+            HealPercentMaxHP 100
+            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
+                CaptureFamiliar 1
+            } Else {
+                Conditional_Familiar {
+                    CaptureFamiliar 1
+                }
+            }
+            FactionConversion 1
+            Temporary { //comes back Undead for the rest of the battle
+                status Undead
+                stacks 1
+                turns 99
+            }
+        }
     }
 }
-//Animate Dead 2: any body (ally or enemy), full HP, joins and is captured; extra turn only for a unit that was already captured
-//PlayerCat and everything with variant_of PlayerCat (shades, mini-mes, clones, flesh golem...) has properties { uncapturable true },
-//so those just get raised; CustomEnemyCat sets uncapturable false + capture_as_cat true - dropping uncapturable lets cats be captured here too
+
+//Animate Dead 2: as tier 1, plus an extra turn only for a body that was already captured before it died
 AnimateDead2 {
     meta {
         desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"
@@ -63,12 +88,23 @@ AnimateDead2 {
         ]
         effects.overwrite {
             HealPercentMaxHP 100
-            FactionConversion 1
             Conditional_HasStatus { //already captured before death -> extra turn; status name guessed from the effect name - if no extra turn in game, try CapturedFamiliar
                 status CaptureFamiliar
                 TakeExtraTurn 1
             }
-            CaptureFamiliar 1
+            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
+                CaptureFamiliar 1
+            } Else {
+                Conditional_Familiar {
+                    CaptureFamiliar 1
+                }
+            }
+            FactionConversion 1
+            Temporary { //comes back Undead for the rest of the battle
+                status Undead
+                stacks 1
+                turns 99
+            }
         }
     }
 }
