@@ -20,7 +20,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint)
  -Fire on poisoned Big/Biggest food (no cooked-poisoned-big version), real art later?
  -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
- --Control Plants: second poison ability launched right after - dropped (no second-ability chaining)
+ +-Control Plants 2: chained third part (whole map, everything on grass incl. food, 0 dmg Poison element) after the damage + Poison part - food on grass turns poisoned
  --enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse): tile poison - skipped
  --Wither: wither food into a rotten version - skipped (no rotten food pickup in vanilla)
  --Nightshade and other single-target melee hits: element doesn't poison food - element removed
@@ -148,6 +148,11 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -no cat at 0 int: vanilla song; captured Lord Bunga as a familiar elsewhere: nothing happens
  -check: the switch plays from the start of the radio edit (no sync with the boss track) and doesn't restart every turn (once per battle)
  -if nothing happens: the 1-int formula or the hidden_tag may not work (try a regular tag)
+
++-Control Plants 2 poison 2026-12-05
+ -food on grass tiles turns poisoned after Control Plants 2; enemies on grass still take 1 damage + Poison 1
+ -allies on grass: no damage from the extra part (0 damage, Poison element only)
+ -no enemy on grass: does the extra part still fire? (chain from part two - if not, move it to a Ram-style ApplyToSource ForceUseAbility on the first part)
 
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with
 -recalculate boss/enemy abilities to scale with stats instead of flat damage
