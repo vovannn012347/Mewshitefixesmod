@@ -1,33 +1,33 @@
-markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot / will not be done | - open
-
 +-(bugfix)fix jonny cultists faction when jonny enslaved (now is ability instead of hardcoded unfixable BS)
+ >Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
 +(bugfix)fix spinnerete spawns not inheriting faction (now is ability instead of hardcoded unfixable BS)
 +(bugfix)disease disorders make heal conditions match description
  +The Common Cold, The Flu, Pox, Ebola, Covid - heal condition every round
- +Infestation - activate at the start of turn instead of at the end
+ +Infestation - activate at the start of turn instead of at the end jsut as stated
+ +vanilla end-of-battle cure roll kept (combat end counts as end of turn)
 
-+(evil)upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
++(evil/balance)upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
 +(bugfix)rework blaster, mega blaster and robotic arm to use aux instead of status
  >fixes soulless, hexagram and several other anims
 
-+(antishit)nisshoki bandana: change the switch to (25% or 5 flat) health (Temporary buffs)
-+(antishit)Acute Stress Reaction: Fight / Flight: change the switch to (25% or 5 flat) health (Temporary buffs)
++(balance)nisshoki bandana: change the switch to (25% or 5 flat) health (Temporary buffs, last untill health goes up)
++(balance)Acute Stress Reaction: Fight / Flight: change the switch to (25% or 5 flat) health (Temporary buffs, last untill health goes up)
 
-+(behavior fix)add food change to poison food when affected by poison (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives)
- +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint, did not add own animations, im lazy)
- +Crohn's poop: Poison element
++(missing content)add food change to poison food when affected by [Poison] attacks (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives, does not include poison status)
+ +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood items (green tint, did not add own animations, im lazy)
+ +most poison attacks should now poison food, incomplete list:
+  +Crohn's poop: Poison element
+  +-Control Plants 2: chained third part (whole map, everything on grass incl. food, 0 dmg Poison element) after the damage + Poison part - food on grass turns poisoned
+  +-Hemlock: poison spray (area, Poison element) on the target right before its shot (attack = spray, shot chained)
+  +-Mangy / Mummified Mangy: poison shot is an area shot (like Hunter's Bomb Shot) with Poison element
+  +-Poop Cat: poison burst around itself on spawn-in only
+  +-Gassy: poison fart (Poison element on Gas Blast)
+  +-Bloated Corpse: Poison element on its explosion
  >things that donot/willnot affect food:
   -Pickpocket 2: not a tile effect; 
   -RNG Cannon 2: status only, no element
   --Rattlesnek, Scorpion Cat, Headless (above-ground projectile like Chubs), Love Bot, Angelic Kitten, Schpidenbot: no
   --Wither the food: nope
- +-Control Plants 2: chained third part (whole map, everything on grass incl. food, 0 dmg Poison element) after the damage + Poison part - food on grass turns poisoned
- +-Hemlock: poison spray (area, Poison element) on the target right before its shot (attack = spray, shot chained)
- +-Mangy / Mummified Mangy: poison shot is an area shot (like Hunter's Bomb Shot) with Poison element
- +-Poop Cat: poison burst around itself on spawn-in only
- +-Gassy: poison fart (Poison element on Gas Blast)
- +-Bloated Corpse: Poison element on its explosion
- +most poison attacks should now poison food
 
 +(update)Burp 2 creates poison cloud in front of cat (if nothing)
 +-(balance)Nightshade: 
@@ -49,264 +49,48 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-(balance)move condition repair to repair2
  >lvl1 repairs 1 use, lvl2 1 use + two separate 50% rolls for +1 each + condition repair
 
-+-(update)add push ability to psychic standart attack pool: Psychic Push (basic pull reversed: same damage/range, pushes away, Push icon, 2 mana cantrip; upgrade pushes 2)
-+-add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart)
-+-grow head - increase head size cumulatively (Naegleria's head size per cast for the battle)
-+-mage passive pool: passive_pool.overwrite without Burning/Ice/Lightning Paws (paws no longer drop)
-+-elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
++-(update/balance)add basic push attack to psychic standart attack pool: Psychic Push (basic pull reversed: same damage/range, larger knockback, pushes away, Fast Forward icon), to match alice`s ability
++-(update/balance)add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart with element)
++-(lulz)grow head - increase head size cumulatively for the duration of the battle
++-(balance)mage passive pool: passive_pool.overwrite - remove Burning/Ice/Lightning Paws - seriously, those give no sense
+ +paws now mimic respective elemental passives for event purpouses
++-(balance)elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
  -vanilla oddities fixed: ice aspect puts out fire on itself at turn start, fire aspect is immune to heat wave
- +-fire aspect: fire/heat wave (Dehydrated)/Burn immunity, fire basic attack + Burn 2 (5), fire damage +1 (+2) and Burn 1 (3), contact burn kept; tier 2 leaves a fire trail; downside: all stats down while Wet/Frozen
- +-ice aspect: vanilla immunities + revenge kept, ice basic attack + Freeze 20% (50%) + Slow 2 (5), Wet targets always freeze, freeze chance on all ice damage (20% / 40% Freeze 2), fire removed at turn start; tier 2 immune to heat wave (Dehydrated) since it can never get Wet to cool down
- +-lightning aspect: paws + aspect combined (electric basic attack, Stun 15% / 40%, +2 / +4 damage, charge from electric damage); tier 2: energized when hit by electric damage (Robot allow_energize_self)
- --"while affected by element" effects dropped (immunity blocks the influence anyway; fire spells already deal more damage and burn more)
- --gibs (leftovers like no_splatter): graphics keys, not passives - rock aspect already adds the rock tag; fire/poison/ice/lightning gib changes can't be done from a passive
- +-Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1, Flaming2/3/4 and Static2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail and move shock kept)
+ +-fire aspect: is now fire paws and fire asspect jammed together, tier 2 leaves a fire trail; downside: all stats down while Wet/Frozen
+ +-ice aspect: is now ice paws and ice asspect jammed together, Wet targets always freeze, fire removed at turn start; tier 2 immune to heat wave (Dehydrated) since it can never get Wet to cool down
+ +-lightning aspect: paws + aspect combined, tier 2: energized when hit by electric damage (Robot allow_energize_self)
++-(balance)Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1, Flaming2/3/4 and Static2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail and move shock kept for those additionally)
 
-+update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage (earlier patch)
- +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage (ManaStealToHealth, Tall Tumor's mana burn); boss Absorbent the same per chapter (vanilla GlobalManaBurnAura hit player cats even from a converted boss)
++(bugfix?)update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage
+ +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage, boss Absorbent the same per chapter (vanilla GlobalManaBurnAura hit player cats even from a converted boss)
  +-suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
- +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999 - another mod)
- +enemies from core retain their abilities - core enemy abilities are not changed
+ +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999)
+ +enemies from core retain their abilities - core enemy abilities are not changed in the slightest
+ >there will be another mod that will make enemy stats MATTER... and will allow enemies do stuff off-script if they can
 
-+-Animate Dead 1+2: any body, full HP, joins as Undead (Temporary Undead for the battle); captured if it was an enemy or an allied familiar; tier 2: extra turn only if it was captured before (status key guessed: CaptureFamiliar); descs say "a body"
-+Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
-+Convert 2: range back to 1
- +-Convert 2: bosses at 5 HP or less join (flat 5)
- --Convert 2: only if the boss is the last enemy standing - no keyword/formula for it in our data
-+-Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); extra turn moved into damage_instance
- --Mind Control descriptions: "Charm an enemy" left as is (user)
-+diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn)
-+Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
++-(balance)Animate Dead 2: any body, full HP regen, joins + captured, 
+ +extra turn only if it was captured before
+ +tier 1 vanilla, still targets any body
++(bugfix)Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
++(balance)Convert 2: range back to 1
+ +Convert 2: bosses at 5 HP or less join (flat 5) if charmed
+ +Convert 2: boss auto-joins if last enemy standing and at 5 hp
++-(balance)Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); 
+
++(bugfix)Mind Control: extra turn now works
++(update)Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
 +Soulless and similar abilities rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose (creepycat behavior)
 
 //built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus, not seen in moddb as claimed by Rainbow, i tried to be nice and im player-centered, so i do not need an explicit permission to apply fuking FIXES, those are not genuine ideas but cut content), 2026-12-02:
-+-Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
-+-Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
-+-Zapphauser and Flushmaster no longer spawn gibs.
-+-Dr. Mangler now play enrage animation when Mangler's Monster dies.
-+-Zapphauser, Flushmaster, Bumblefoot, Dust Devil, Hitler 2 and Guillotina's Head add spawning-in animations.
-+-The following enemies add spawning-in animations: Baby Deathworm, Butt Zombie, Bramble Baby, Diggy Worm, Grave Worm, Herald, Hangenbot, Tatters, Copbot, Schutzbot, Dr. Ditto and Death Worm.
-+-The Gorger update damage as infinity.
-+-When visiting Steven, play intro jingle to his theme
-+-The Path's boss intro jingle restore.
-+-Add a new(old) song selectable through the developer console, caves_old
++-(bugfix)Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
++-(bugfix)Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
++-(bugfix)Zapphauser and Flushmaster no longer spawn gibs.
++-(bugfix)Dr. Mangler now play enrage animation when Mangler's Monster dies.
++-(bugfix)Zapphauser, Flushmaster, Bumblefoot, Dust Devil, Hitler 2 and Guillotina's Head add spawning-in animations.
++-(bugfix)The following enemies add spawning-in animations: Baby Deathworm, Butt Zombie, Bramble Baby, Diggy Worm, Grave Worm, Herald, Hangenbot, Tatters, Copbot, Schutzbot, Dr. Ditto and Death Worm.
++-(bugfix)The Gorger update damage as infinity.
++-(bugfix)When visiting Steven, play intro jingle to his theme
++-(bugfix)The Path's boss intro jingle restore.
++-(bugfix)Add a new(old) song selectable through the developer console: caves_old
 
-+-unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; boss layer -> radio edit Mom I Really Hate You (iceage_legible music set), once per battle
-
-
-+-Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
-=== to test (+- items above, details) ===
-
--LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
-
--LATER: unify elite buffs with respective passives
- -higher level elite buffs mimic the upgraded passives
-
-+-quick batch 2026-12-01
- -cumulative blast -> physical_spell
- -counterspell -> colorless pool; Psychic Push in the psychic pool: pushes 1 tile (2 upgraded), 2+spell damage, any range, Push's icon
- -Tracy: food stocks small 20/10 coins + large 80-100 food / 50-63 coins (random, rolled separately - if the amount shows 0 or breaks, the [80 100] range isn't accepted in shops); special item rare 2 / very rare 1 (special day, 15+ tier)
- -0/0-health shield-only enemies get 1 health
- -Repair: lvl1 1 use no condition, lvl2 1 use + two 50% rolls (+0/+1/+2: 25/50/25%) + condition
-
-
-+-mage darts + Liquid Metal 2026-12-01
- -6 darts in the mage attack pool (all show as "Magic Dart" with the Magic Dart icon, no custom texts): Fire Burn 1, Frost Slow 1, Shock 15% Stun, Toxic Poison 1, Piercing (Shadow) Bleed 1, Stone (Earth) Petrify 1
- -Frost dart damages frozen targets (FreezePiercing)
- -wet target + Frost dart = always Freeze; wet target + Shock dart = always Stun
- -Liquid Metal: dodge plays liquidmetaldodge, death plays liquidmetalDying (SetAnimationAlts at battle start; unsure "dodge" is accepted there)
- -Liquid Metal counts for both Cyborg and Bionic sets
-
-+-Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01
- -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn (vanilla TakeExtraTurn) ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat / anything variant_of PlayerCat (uncapturable true): raised, not captured, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
- -Animate Dead 1+2: any body; raised unit is Undead; allied non-familiar body (e.g. a druid friend) joins but is NOT captured; allied familiar / enemy body is captured
- -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
- -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)
- -element on: basic attack, weapon ability, spells, explosions (bombs); Fire: Burn on all fire damage; Lightning: Charge from all electric damage
- -both paws + aspect of one element on the same cat: effects stack (double burn/stun rolls) - check it isn't absurd
-
-+-Mind Control capture 2026-12-02
- -1st cast on a non-boss: permanent charm + extra turn, NOT captured; 2nd cast on the same (charmed) unit: captured + joins
- -Mind Control 1+2 now target any living unit; allies get only Charmed 1 (not permanent); 2nd cast on a charmed ally: FactionConversion back to your side, no capture
- -unit charmed by Convert (Charmed 2), then Mind Control 2: captured right away
- -boss: 1st cast Charmed 1 (vanilla); 2nd cast while still charmed at 5 HP or less: captured; above 5 HP: only charmed again
- -status keys guessed: PermanentCharm / Charmed (keyword_tooltips aliases PermanentCharm to Charmed)
- -extra turn (vanilla TakeExtraTurn, moved inside damage_instance - vanilla had it outside, so it never fired): the target gets an extra turn
-
-+-Soul Claw / Grow Head / Make a Wish / Suck Stone 2026-12-02
- -Soul Claw: kills add +2 uses up to the wielder's con (con 10 -> stops at 10, 9 -> +1 only); Soulless cat: no cap
- -if kills never repair or always repair: the formula reads the target's con/durability instead of the wielder's - fallback: move the checks into ApplyToSource logic
- -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
- -Make a Wish: vanilla cost/text; rarely (5%) the caster gets +1 to a random stat permanently (check the cat's stats after the battle)
- -Suck Stone: at the start of the wearer's turn every other unit (allies and enemies) loses up to 5 mana, no damage
-
-+-Rainbow's dynamic music + spawn-in animations (built in)
- -music switches layer: Spinnerette (ground boss / ceiling battle), Dybbuk (forms), The Coven, Guillotina 2 (on head death), Guillotina 3 (mama spawn), Hitler 2 (transform), Tormentor rune absorb (core boss)
- -spawn-in animations: Bumblefoot, Dust Devil, Hitler 2 head, Guillotina 2 head, Flushmaster, Lightning Elemental, Baby Death Worm, Bramble Baby, Boy Shade, Butt Zombie, Copbot, Death Worm, Dr. Ditto, Grave Worm, Hangerbot, Tatters, Ten Tickles, Schutzbot, Swappy Maggot, Reaper
- -no gibs: Flushmaster, Lightning Elemental (Zapphauser); Mangler enrage plays the monster death animation
- -no AI tile highlight on Johnny's cries and Coven spells; Gorger shows the infinity damage warning
- -Steven's office: intro jingle, then his theme; caves_old selectable from the console
- -Spinnerette still spawns spiderlings on hit (our patch) next to the music switch
-
-+-Path of the <class> 2026-12-02
- -each Path (Mage, Hunter, Thief, Fighter, Tank, Cleric, Butcher, Psychic, Tinkerer, Monk, Druid, Necromancer, Jester) puts a random spell of its class into the bonus slot (slot 5) instead of turning itself into one; the Path spell stays
- -tier 2: upgraded spell; costs 3 mana (tier 2: 2)
- -class conditions still apply: Hunter only on a kill, Thief only on a crit, Butcher needs food, Necromancer a corpse, Tank 5 HP or less, Psychic full mana, Druid grass
- -Jester: conjures from any class (ConjureBonusAbility random - may include colorless)
-
-+-unga bunga 2026-12-03
- -Lord Bunga fight with a cat at 0 or less int: at that cat's turn start the boss music switches to the radio edit Mom I Really Hate You (legible lyrics)
- -cat dropping to 0 int mid-fight (Path of the Fighter): switches at its next turn start
- -no cat at 0 int: vanilla song; captured Lord Bunga as a familiar elsewhere: nothing happens
- -check: the switch plays from the start of the radio edit (no sync with the boss track) and doesn't restart every turn (once per battle)
- -if nothing happens: the 1-int formula or the hidden_tag may not work (try a regular tag)
-
-+-Control Plants 2 poison 2026-12-05
- -food on grass tiles turns poisoned after Control Plants 2; enemies on grass still take 1 damage + Poison 1
- -allies on grass: no damage from the extra part (0 damage, Poison element only)
- -no enemy on grass: does the extra part still fire? (chain from part two - if not, move it to a Ram-style ApplyToSource ForceUseAbility on the first part)
-
-+-enemy poison / Nightshade / Absorbent 2 / Suck Stone 2026-12-05
- -Hemlock: poison spray on the target area, then its normal shot (does the chained shot keep the target?)
- -Mangy / Mummified Mangy: poison shot hits an area (1 tile around), food in it turns poisoned
- -Poop Cat: poison burst around it when it spawns in mid-fight (StatusOnSpawnIn - may not fire for units placed at battle start)
- -Gassy fart and Bloated Corpse explosion poison food
- -Nightshade: targets a unit up to 4 tiles away, no contact (no revenge/thorns), caster gets Poison 1; costs 5 (3 upgraded)
- -mage level-up passive choices never offer the elemental paws
- -Absorbent elites per chapter: ch1 up to 5 mana + that much damage; ch2/3/4 drain 10/20/all and deal exactly that much damage (if no damage or wrong amount: ManaStealToHealth works differently than guessed)
- -enemies track mana (mana_matters, needed for Absorbent; their spells cost 0, enemy mana costs are another mod) and regenerate from stats: check that drains on enemies show / stick
- -aspects: ice aspect cat on fire is put out at its turn start; fire aspect 2 leaves a fire trail; all stats down while Wet/Frozen (fire); ice aspect 2 immune to heat wave
- -Flaming / Static elites: chapter 1 tier 1, chapters 2-4 tier 2; boss Absorbent drains only its enemies (converted boss doesn't hurt your cats)
- -Suck Stone: allies lose mana too, nobody takes damage
-
--LAST (after all other planned todos): recalculate stats of bosses to go on par with
--recalculate boss/enemy abilities to scale with stats instead of flat damage
- -why: most of these units have all-5 stats and abilities with SET damage, so stat debuffs (weakness, str/dex/int down) do nothing to them
- -scaling rules (same as vanilla attacks):
-  -melee: strength directly (bonus_melee_damage / bonus_melee_ability_damage)
-  -ranged: dex/2 (bonus_ranged_damage)
-  -magic: intelligence (vanilla mage attacks: bonus_basic_spell_damage + (int-5)*.5; this mod's mage basic attack: 5 + bonus_ranged_damage/2 + bonus_basic_spell_damage/2 + (int-5)*.5)
-  -spawn/throw abilities that hit (throw rock etc.): strength
- -skip: instakills (99+), unused units/abilities, minimal 1-dmg self-harm
- -format: unit (internal name) [stats]: ability flat_damage
- -Bosses:
-  -Crater Maker (AlienBeast) [str9 dex9 con9 int9 spe9 cha9]: AlienBeastScream 10
-  -Hitler (Hitler) [all 5]: HitlerNuke 50
-  -Dreadnoughtus (MegaDinoLeg) [all 5]: MD_LegReturn 3
-  -Moon Hand (MoonHand) [all 5]: MoonHandDrop 1, MoonHandDrop_Deathrattle 1, MoonHandThrow 1
-  -Nubs (Nubs) [str5 dex8 con5 int5 spe5 cha5]: NubsNuke 50
-  -Throbbing King (Simon) [all 5]: SimonSays_ComeHere 15, SimonSays_GoAway 15, SimonSays_Scatter 15
-  -Ultra Ornstein (UltraOrnstein) [str4 dex5 con5 int5 spe7 cha5]: XLightning 2
-  -Wall of Cats (WallOfCats_Mouth) [all 5]: WallBlow 2
-  -Wizard (Wizard) [all 5]: WizBlizzard 3, WizFlamethrower 3, WizStorm 3
-  -Guillotina (Guillotina1) [str5 dex5 con5 int5 spe4 cha5]: TinaSpit 1, TinaSpit2 1
-  -Guillotina (Guillotina2Head) [str4 dex5 con5 int5 spe8 cha5]: GuillotinaTossCollide 1, YeetTowardsBuddy 1
-  -The Father (MegaGuppy) [all 5]: MegaGuppy_SlamLeft 0/5, MegaGuppy_SlamRight 0/5
-  -The Child (TheChild) [all 5]: TheChild_ReleaseBeams 10, TheChild_Wrath 12
-  -The Destroyer (TheDestroyer) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16
-  -TheDestroyer2 (TheDestroyer2) [str9 dex5 con5 int5 spe5 cha5 luc5]: Destroyer2HolyAttack 16, DestroyerHolyAttack 16
-  -Pyrophina (Pyrophina) [all 5]: PyrophinaSoloCatThrow 2, PyrophinaSoloEarthquakeStomp 1, PyrophinaSoloFlamethrower 1
-  -Pyrophina (PyrophinaVS) [all 5]: PyrophinaVSEarthquakeStomp 5, PyrophinaVSFlamethrower 5
-  -Soahc (Chaos) [str8 dex8 con8 int8 spe8 cha8]: SpreadX 8
-  -Robo-Draven's Crow (DruidCrow_Terminator) [all 5]: DCAeroblast 1
-  -Robo-Lucy (MageCat_Terminator) [all 5]: MCBlizzard 3, MCFlamethrower 3, MCStorm 3
-  -Robo-Chan Hung (MonkCat_Terminator) [all 5]: MCHadouken 8
-  -Robo-Alice (PsychicCat_Terminator) [all 5]: PsychicChoke_Enemy 2
-  -Robo-Dack (ThiefCat_Terminator) [all 5]: THC_PoisonSwat 1  (check: unused, or a nightshade-like thief ability?)
-  -Throbbing King (ThrobbingKing) [all 5]: TKNG_GoAway 16, TKNG_Kneel 16, TKNG_Roulette 16, TKNG_Spread 16
- -Minibosses:
-  -Gambit (Gambit) [str4 dex5 con5 int5 spe5 cha5 luc10]: D6Fizzle 6, D6Laser 5, D6Quake 5, D6Storm 5, D6Wrath 10
-  -Frostbiter (IceElemental) [all 5]: IceElementalBreath 5, IceElementalSpikes 5
-  -Zapphauser (LightningElemental) [str5 dex5 con3 int5 spe20 cha5]: LEBurst 2, LEReturn 5/5
-  -The Bloat (TheBloat) [all 5]: BloatFrontLaser 5, BloatLeap 4, BloatSideLaser 5
-  -Wolma Rocksnow (CaveCatMom) [all 5]: CaveMom_TossDad 1, CaveMom_TossElsewhere 1
-  -Draven's Crow (DruidCrow) [all 5]: DCAeroblast 1
-  -Paraisaria (InfestedDuo) [str5 dex5 con5 int5 spe1 cha5 luc5]: IDBrambleShot 2
-  -Lucy (MageCat) [all 5]: MCBlizzard 3, MCFlamethrower 3, MCStorm 3
-  -Chan Hung (MonkCat) [all 5]: MCHadouken 8
-  -Alice (PsychicCat) [all 5]: PsychicChoke_Enemy 2
-  -Stacy Mutant (StacyMutant) [all 5]: SM_MagicMissile 3
-  -Dack (ThiefCat) [all 5]: THC_PoisonSwat 1  (check: unused, or a nightshade-like thief ability?)
- -Enemies:
-  -Megasaucer (BigUFO) [all 5]: UFO_BigExplode 7
-  -Bomb Fly (BombFly) [str3 dex5 con5 int5 spe5 cha5]: BombFlyExplode 10
-  -Brain Drain (BrainDrain) [str3 dex3 con3 int3 spe3 cha3]: BrainDrainMagicMissile 3
-  -Cloaked Demon (CloakedDemon) [all 5]: TwistingFlames 4
-  -Cultist (Cultist) [all 5]: BBExplode 7
-  -Fetus Gusher (FetusGusher) [all 5]: FetusGush 1
-  -Gamete (Gamete) [all 5]: GametePop 1
-  -Gasper (Gasper) [all 5]: ToxExplode 5
-  -Gasser (Gasser) [all 5]: GasserExplode 5
-  -G-Alien (GreyAlien) [all 5]: GA_PrimeExplode 7
-  -Mega Mutant (MegaMutant) [all 5]: MM_Quake 2
-  -Großerbot (TallBot) [all 5]: TallBotRocket 8
-  -Schpidenbot (Invader) [str3 dex5 con5 int5 spe5 cha5]: InvaderExplode 5
-  -Angelic Cat (AngelicCat) [str6 dex5 con5 int5 spe5 cha5 luc5]: AngelcatWind 3
-  -Atomic Kitten (AtomicKitten) [str3 dex5 con5 int5 spe5 cha5 luc5]: BoomerCatExplode 5
-  -Boomer (BoomerCat) [str4 dex5 con5 int5 spe5 cha5 luc5]: BoomerCatExplode 5
-  -Cancer Cat (CancerCat) [all 5]: CancerExplode 5
-  -Cat Cultist (CatCultist) [str2 dex5 con5 int5 spe5 cha5 luc5]: CultistCut 1
-  -Zombie Cat (ZombieCat) [str7 dex5 con9 int1 spe3 cha5 luc5]: ZombieFeast 10
- -Spawn abilities to review (only the ones that actually hit, e.g. throw rock -> strength; pure summons stay as is):
-  -Dybbuk (Dybbuk): DybbukWisps
-  -Man In The Moon (MoonHead): MoonHead_CallForHelp, MoonHead_SpawnHand
-  -Radical Rat (BomberRat): SpawnBomb
-  -Rat Pile (RatPile): SpawnRat
-  -Spinnerette (SpiderQueen): SpiderSpawn
-  -The Coven (TheCoven): CovenPestilence
-  -The Mother (TheMother): SpawnMotherSpike
-  -Throbbing King (Simon): Simon_Trash
-  -Throbbing King (SimonFlopper): SimonFlopper_SpawnMinion
-  -Tormentor (Tormentor): TormentorSpawn
-  -Trampy (Trampy): TrampyFleas
-  -Ultra Smough (UltraSmough): SpawnJunk
-  -Guillotina (Guillotina2Body): TinaTantrum
-  -Guillotina (Guillotina3Body): G3RageShake, G3Shake, G3SpawnMama
-  -Guillotina (Guillotina3Head): G3CoughFly
-  -MamaMaggotTina (MamaMaggotTina): SpawnMaggots
-  -The Creator (TheCreator): TheCreator_SpawnCloneTeam
-  -C-800 (Terminator1): T1ThrowGrenadeA, T1ThrowGrenadeB
-  -Hitler (T3Hitler): T3Spawn_Butcher, T3Spawn_Colorless, T3Spawn_Druid, T3Spawn_Fighter, T3Spawn_Hunter, T3Spawn_Jester, T3Spawn_Mage, T3Spawn_Medic, T3Spawn_Monk, T3Spawn_Necromancer, T3Spawn_Psychic, T3Spawn_Tank, T3Spawn_Thief, T3Spawn_Tinkerer
-  -Robo-Draven (DruidCat_Terminator): DCBirthSquirrel, DCT_SummonCrow
-  -Robo-Franklin (TinkererCat_Terminator): TCCatBot, TCMechSuit
-  -Robo-Pebbles (Pebbles_Terminator): T3Pebbles_BoulderDrop
-  -Throbbing King (ThrobbingKing): TKNG_Trash
-  -Throbbing King (ThrobbingKing2): TKNG_Spawn
-  -Abandoned One (AstroZombie): AZ_LoseHead
-  -Gambit (Gambit): D6Poop, RollDice
-  -Mama Maggot (MaggotLord): SpawnMaggots
-  -Pachysaurus [img:female] (GirlDino): GirlDinoPoop
-  -Rat King (RatKing): RatKing2Spawn, RatKingSpawn
-  -Draven (DruidCat): DCBirthSquirrel
-  -Franklin (TinkererCat): TCCatBot, TCMechSuit
-  -Paraisaria (InfestedDuo): IDSprout
-  -Pebbles (ColorlessCat_Tutorial): ColorlessCat_BoulderDrop
-  -Bunga's Champion (BungaWarrior1): CaveWomanBirth
-  -BungaWarrior2 (BungaWarrior2): CaveWomanBirth
-  -Carcass (Carcus): CarcusSpawn
-  -Carnibulb (Carnibulb): Sprout
-  -CaveBaby (CaveBaby): CaveWomanBirth
-  -CaveMan (CaveMan): CaveWomanBirth
-  -CaveManNoSpear (CaveManNoSpear): CaveWomanBirth
-  -CaveWoman (CaveWoman): CaveWomanBirth
-  -Caveman (CavePerson): CaveWomanBirth
-  -Chum Bag (ChumBag): ChumShot_Maggot
-  -Conjoined Husk (ConjoinedHusk): CHuskCatShade
-  -Dino Nest (DinoEggs): DinoEggsSpawn
-  -Doktorbot (DoctorBot): DoctorSpawn
-  -Dr. Beanies (BeaniesRat): SpawnBomb
-  -Floast (Floast): FloastSpawn
-  -Gamete (Gamete): GameteSpawn
-  -Gasper (Gasper): SpawnGas, SpawnGasAOE, ToxGasBlast
-  -Gasser (Gasser): SpawnGas
-  -Gatekeeper (Gatekeeper): GKSpawn
-  -Half-Human λ (CatHuman): CHSpawn
-  -Herald (BoyShade): ShadeDuplicate
-  -Hängenbot (HangerBot): HangerBotSpawn
-  -Megasaucer (BigUFO): UFO_Summon
-  -Pile (Pile): SpawnDip
-  -Robes (TallRobes): SpawnWisp
-  -Slag (Slag): SlagSpawn
-  -Throbbing Servant (Parasiter): ParasiterSpawn
-  -Throbbing Turret (ThrobbingTurret): SpawnClot
-  -WereMan (WereMan): CaveWomanBirth
++-(update)unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; boss layer -> radio edit Mom I Really Hate You (iceage_legible music set), once per battle
