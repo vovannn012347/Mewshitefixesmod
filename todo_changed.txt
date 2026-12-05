@@ -15,17 +15,17 @@ DISORDERS
 CLASS ABILITIES
 - Repair: tier 1 repairs 1 use (no condition); tier 2 repairs 1 use + two separate 50% rolls for +1 use each (1-3 uses: 25/50/25%) + condition
 - Nightshade: range 4, no contact, Poison 4 + Poison element, caster gets Poison 1; 5 mana (3 upgraded)
-- Psychic Push (psychic spell pool, replaces the fighter's Push there): psychic basic pull reversed, any range, 2 + spell damage, Gravity, knockback 1 (2 upgraded), 2 mana cantrip, Telekinesis look, Push icon
-- Mage starting attacks: Magic Dart + Fire (Burn 1), Frost (Slow 1, Freeze on Wet, hits frozen units), Shock (Stun on Wet, else 15%), Toxic (Poison 1), Piercing (Shadow, Bleed 1), Stone (Earth, Petrify 1) darts
-- Mage passive pool: Burning / Ice / Lightning Paws removed (paws themselves are vanilla)
+- Psychic Push (psychic starting attack pool, a basic attack like the pull): psychic basic pull reversed, any range, 2 + spell damage, Gravity, same cost, pushes 2 tiles away, Alice's Telekinesis look, Fast Forward icon
+- Mage starting attacks (all with the exact vanilla Magic Dart name, description, icon and look; element icon from the damage type): Magic Dart + Fire (Burn 1), Frost (Slow 1, Freeze on Wet, hits frozen units), Shock (Stun on Wet, else 15%), Toxic (Poison 1), Piercing (Shadow, Bleed 1), Stone (Earth, Petrify 1) darts
+- Mage passive pool: Burning / Ice / Lightning Paws removed; the paws (if obtained another way) are exact copies of the respective aspect (passives, name, description, icon)
 - Fire Aspect: fire, Burn and heat wave (Dehydrated) immunity; basic attack Fire + Burn 2 (5); your fire damage +1 (+2) and Burn 1 (3); contact burn; tier 2 leaves a fire trail; all stats down while Wet or Frozen
 - Ice Aspect: ice, Freeze, Slow immunity, hits frozen units; basic attack Ice + Freeze 20% (50%) + Slow 2 (5), Wet targets always freeze; all ice damage 20% Freeze (40% Freeze 2); contact 1 (3) ice dmg, Slow 2, 5% (15%) Freeze; fire on the cat removed at its turn start; tier 2: +2 Brace, heat wave (Dehydrated) immunity
 - Lightning Aspect: electric immunity; basic attack Electric, +2 (+4) damage, Stun 15% (40%); charge from electric damage (1 / per damage point); tier 2: Energized when hit by electric damage
 - Grow Head: each cast also grows the head (Naegleria size) for the battle
 - Make a Wish: vanilla cost and text; hidden 5% chance of +1 to a random stat permanently
 - Path of the <class> (all 13): conjures a random (tier 2: upgraded) spell of that class into the bonus slot instead of a permanent transformation; class conditions/prices kept; 3 mana (2 upgraded); Jester conjures from any class
-- Animate Dead 1 + 2: any body (ally or enemy), full HP, joins your team as Undead (for the battle); captured if it was an enemy or an allied familiar; tier 2: extra turn only if it was captured before
-- Convert 2: range 1; bosses at 5 HP or less are captured (no last-enemy check)
+- Animate Dead 1 + 2: any body (ally or enemy), full HP, joins your team as Undead (for the battle); enemies are captured, allied bodies only if they were familiars; tier 2: vanilla extra turn
+- Convert 2: range 1; a boss that is already charmed and at 5 HP or less is captured (no last-enemy check - not possible in the data)
 - Mind Control 1 + 2: can target allies (allies only get Charmed 1); tier 2: casting it on an already charmed unit captures it (bosses only at 5 HP or less), the extra turn now actually works
 - Control Plants 2: extra whole-map part poisons everything on grass (food included, 0 damage)
 - Protect the Weak 2: threshold 10 HP (as described)
