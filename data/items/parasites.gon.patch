@@ -1,5 +1,67 @@
 Tapeworm {
+	desc "PARASITE_FIXED_TAPEWORM_DESC"
+    weightless.overwrite true
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
+}
+
+Cooties {
+	desc "ARMOR_FIXED_COOTIES_DESC"
+    weightless.overwrite true
+}
+
+CymothoaExigua {
+	desc "ARMOR_FIXED_CYMOTHOAEXIGUA_DESC"
+    weightless.overwrite true
+}
+
+EuhaplorchisCaliforniensis {
+	desc "ITEM_FIXED_EUHAPLORCHISCALIFORNIENSIS_DESC"
+    weightless.overwrite true
+}
+
+Heartworm {
+	desc "PARASITE_FIXED_HEARTWORM_DESC"
+    weightless.overwrite true
+}
+
+Hookworm {
+	desc "ARMOR_FIXED_HOOKWORM_DESC"
+    weightless.overwrite true
+}
+
+Lice {
+	desc "ARMOR_FIXED_LICE_DESC"
+    weightless.overwrite true
+}
+
+Parousworm {
+	desc "ITEM_FIXED_PAROUSWORM_DESC"
+    weightless.overwrite true
+}
+
+Pinworm {
+	desc "PARASITE_FIXED_PINWORM_DESC"
+    weightless.overwrite true
+}
+
+Ringworm {
+	desc "PARASITE_FIXED_RINGWORM_DESC"
+    weightless.overwrite true
+}
+
+Roundworm {
+	desc "ITEM_FIXED_ROUNDWORM_DESC"
+    weightless.overwrite true
+}
+
+Malaria {
+	desc "ARMOR_FIXED_MALARIA_DESC"
+    weightless.overwrite true
+}
+
+NaegleriaFowleri {
+	desc "ARMOR_FIXED_NAEGLERIAFOWLERI_DESC"
+    weightless.overwrite true
 }

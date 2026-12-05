@@ -26,23 +26,6 @@ RelentlessDead {
     }
 }
 
-InfiniteRebirth {
-    1 {
-        passives {
-            InfiniteRebirth {
-				immediate true
-            }
-        }
-    }
-    2 {
-        passives {
-            InfiniteRebirth {
-				immediate true
-            }
-        }
-    }
-}
-
 Superstition {
     2 {
         desc "PASSIVE_FIXED_SUPERSTITION2_DESC"

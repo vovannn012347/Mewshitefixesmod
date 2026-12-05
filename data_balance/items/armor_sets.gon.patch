@@ -1,38 +1,3 @@
-CatWhiskers {
-	desc "ARMOR_FIXED_CATWHISKERS_DESC"
-    weightless.overwrite true
-}
-
-FighterScar {
-	desc "ARMOR_FIXED_FIGHTERSCAR_DESC"
-    weightless.overwrite true
-}
-
-TankTattoo {
-	desc "ARMOR_FIXED_TANKTATTOO_DESC"
-    weightless.overwrite true
-}
-
-ThiefTattoo {
-	desc "ARMOR_FIXED_THIEFTATTOO_DESC"
-    weightless.overwrite true
-}
-
-TheMind {
-	desc "ARMOR_FIXED_THEMIND_DESC"
-	weightless.overwrite true
-}
-
-TheBody {
-	desc "ARMOR_FIXED_THEBODY_DESC"
-	weightless.overwrite true
-}
-
-TheSoul {
-	desc "ARMOR_FIXED_THESOUL_DESC"
-	weightless.overwrite true
-}
-
 //Experimental Treatment pieces: Brittle; when one breaks, +2 to a random stat and -1 to a random stat permanently (net positive), like Happy Helmet's break effect
 ExperimentalMask {
     desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"

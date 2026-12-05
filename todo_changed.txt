@@ -48,7 +48,7 @@ ENEMIES / ELITES
 
 === earlier changes (pre-December list), flavours assigned 2026-12-05 ===
 (cosmetic) hunter is 1% greenier
-(balance) weightless items (count as an empty armor slot for monk abilities) + their descriptions: Fighter Scar, Thief Tattoo, Tank Tattoo, Cat Whiskers, Glyph of Protection, Redacted, The Body/Mind/Soul, The Black Box, Halo + Blessed Halo, Bird Poop Hat, White/Brown/Black Belt, Cooties, Cymothoa Exigua, Euhaplorchis Californiensis, Heartworm, Hookworm, Lice, Parousworm, Pinworm, Ringworm, Roundworm, Tapeworm, Malaria, Naegleria Fowleri, Lost Soul, Mark of the Beast, Monk Fist, Stance Switcher, Tiny Pebble, Pentagram/Hexagram/Lucifer Sigil, Empty Hand -> data_balance
+(bugfix) weightless items (they are not real equipment; count as an empty slot for monk abilities) + their descriptions: Fighter Scar, Thief Tattoo, Tank Tattoo, Cat Whiskers, Glyph of Protection, Redacted, The Body/Mind/Soul, The Black Box, Halo + Blessed Halo, Bird Poop Hat, White/Brown/Black Belt, Cooties, Cymothoa Exigua, Euhaplorchis Californiensis, Heartworm, Hookworm, Lice, Parousworm, Pinworm, Ringworm, Roundworm, Tapeworm, Malaria, Naegleria Fowleri, Lost Soul, Mark of the Beast, Monk Fist, Stance Switcher, Tiny Pebble, Pentagram/Hexagram/Lucifer Sigil, Empty Hand -> data
 (missing content) item drops: White Rabbit Paw, Glowing Pelt, Chupacabra Tongue, Dust Devil's Horn, Hell Hook from their minibosses; Gizzard from every bird; Skull of Glorg from the mutant bird; uncursed Stickman from Ominous Sign; seals from character bosses; The Pact; Meat Cube in the Throbbing domain
 (bugfix) Chupacabra Tongue applied to only one attack
 (bugfix) Empty Hand permanent constitution as stated; Cancer Cat / Tumor permanent constitution down as stated
@@ -60,7 +60,7 @@ ENEMIES / ELITES
 (missing content) grenade and nuke in bomb tech 2-3 pools
 (balance) Relentless Dead really relentless -> data_balance
 (balance) mage One / Two / Four / Five / Overload reworks -> data_balance
-(balance) Infinite Rebirth immediate, Rebirth castable while downed -> data_balance
+(bugfix) Infinite Rebirth immediate, Rebirth castable while downed: same behaviour as the enemy versions -> data
 (balance) Superstition 2 stronger -> data_balance
 (balance) Spirit Bomb costs health, caster can donate (Donate Energy) -> data_balance
 (missing content) Shadow element on shadow-type actions (stays in data)

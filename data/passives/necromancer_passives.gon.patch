@@ -1,1 +1,16 @@
-
+InfiniteRebirth {
+    1 {
+        passives {
+            InfiniteRebirth {
+				immediate true
+            }
+        }
+    }
+    2 {
+        passives {
+            InfiniteRebirth {
+				immediate true
+            }
+        }
+    }
+}

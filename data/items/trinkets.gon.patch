@@ -1,4 +1,6 @@
 EmptyHand {
+	desc "ITEM_FIXED_EMPTYHAND_DESC"
+    weightless.overwrite true
     passives {
         StatusOnBreak.overwrite {
 			PermanentConstitution 1
@@ -33,4 +35,29 @@ BeeStinger {
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
+}
+
+TinyPebble {
+	desc "ITEM_FIXED_TINYPEBBLE_DESC"
+    weightless.overwrite true
+}
+
+PentagramSigil {
+	desc "ITEM_FIXED_PENTAGRAMSIGIL_DESC"
+    weightless.overwrite true
+}
+
+HexagramSigil {
+	desc "ITEM_FIXED_HEXAGRAMSIGIL_DESC"
+    weightless.overwrite true
+}
+
+LuciferSigil {
+	desc "ITEM_FIXED_LUCIFERSIGIL_DESC"
+    weightless.overwrite true
+}
+
+TheBlackBox {
+	desc "ITEM_FIXED_THEBLACKBOX_DESC"
+    weightless.overwrite true
 }

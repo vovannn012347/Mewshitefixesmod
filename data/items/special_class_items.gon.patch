@@ -1,1 +1,9 @@
+MonkFist {
+	desc "ITEM_FIXED_MONKFIST_DESC"
+    weightless.overwrite true //this is inbuilt
+}
 
+MonkStyleChanger {
+	desc "ITEM_FIXED_STANCESWITCHER_DESC"
+    weightless.overwrite true //this is just a button, lol
+}

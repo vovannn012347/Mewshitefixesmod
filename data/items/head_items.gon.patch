@@ -1,4 +1,5 @@
 BlessedHalo {
+	desc "ARMOR_FIXED_BLESSEDHALO_DESC"
 	set [Cleric]
 }
 
@@ -6,4 +7,9 @@ ToxicCanister {
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
+}
+
+Halo {
+	desc "ARMOR_FIXED_HALO_DESC"
+    weightless.overwrite true
 }

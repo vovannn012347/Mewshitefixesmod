@@ -1,9 +1,0 @@
-MarkOfTheBeast {
-	desc "ITEM_FIXED_MARKOFTHEBEAST_DESC"
-    weightless.overwrite true
-}
-
-BirdPoopHat {
-	desc "ARMOR_FIXED_BIRDPOOPHAT_DESC"
-    weightless.overwrite true
-}
