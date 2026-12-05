@@ -57,4 +57,4 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +(bugfix)melted body mutation now gives +2 constitution
 +(bugfix)incorporated acid mod into this
 +(bugfix)fixed previous changes missing descriptons
-+(bugfix)frozen units build up Bruise instead of shrugging hits off: any basic attack on a frozen unit and any Ice hit (spell, retaliation, item) on a frozen or slowed unit applies Bruise 1; Freeze and Slow tooltips mention it
++(bugfix)frozen units build up Bruise instead of shrugging hits off: basic attacks and Ice abilities apply Bruise 1 to frozen or slowed units; Freeze and Slow tooltips mention it
