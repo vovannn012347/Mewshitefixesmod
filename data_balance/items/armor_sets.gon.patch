@@ -32,3 +32,38 @@ TheSoul {
 	desc "ARMOR_FIXED_THESOUL_DESC"
 	weightless.overwrite true
 }
+
+//Experimental Treatment pieces: Brittle; when one breaks, +2 to a random stat and -1 to a random stat permanently (net positive), like Happy Helmet's break effect
+ExperimentalMask {
+    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
+
+    passives {
+        Brittle 1
+        StatusOnBreak {
+            RandomPermanentStat 2
+            RandomPermanentStat -1
+        }
+    }
+}
+ExperimentalHat {
+    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
+
+    passives {
+        Brittle 1
+        StatusOnBreak {
+            RandomPermanentStat 2
+            RandomPermanentStat -1
+        }
+    }
+}
+ExperimentalNeck {
+    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
+
+    passives {
+        Brittle 1
+        StatusOnBreak {
+            RandomPermanentStat 2
+            RandomPermanentStat -1
+        }
+    }
+}

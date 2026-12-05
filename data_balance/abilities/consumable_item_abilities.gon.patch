@@ -1,23 +1,17 @@
-//Experiment X: on top of the vanilla temporary buffs/debuffs, 4 rolls for a permanent random stat up and 2 rolls for a permanent random stat down
-//(10% each roll); .append so the two vanilla ApplyMultipleTimes blocks stay
+//Experiment X: on top of the vanilla temporary buffs/debuffs, 4 permanent random stat ups and 2 permanent random stat downs
+//(.append so the two vanilla ApplyMultipleTimes blocks stay)
 cm_ExperimentX {
     damage_instance {
         effects.append {
             ApplyMultipleTimes {
                 stacks 4
 
-                Conditional_RandomChance {
-                    odds 10%
-                    RandomPermanentStat 1
-                }
+                RandomPermanentStat 1
             }
             ApplyMultipleTimes {
                 stacks 2
 
-                Conditional_RandomChance {
-                    odds 10%
-                    RandomPermanentStat -1
-                }
+                RandomPermanentStat -1
             }
         }
     }

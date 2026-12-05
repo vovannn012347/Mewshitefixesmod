@@ -74,6 +74,7 @@ ENEMIES / ELITES
 (balance) Promote cheaper -> data_balance
 (balance) Remote Detonator damage from the familiar's health/shield, party detonation at tier 2 -> data_balance
 (bugfix) acid mod incorporated: Vial of Acid melts armor like the acid enemies' spit does (stays in data)
-(balance) Experiment X: 4 rolls (10% each) for a permanent random stat up, 2 rolls (10% each) for a permanent random stat down, on top of vanilla -> data_balance
+(balance) Experiment X: 4 permanent random stat ups and 2 permanent random stat downs on top of vanilla -> data_balance
+(balance) Experimental Treatment mask/hat/neck: Brittle; on break +2 and -1 to random stats permanently (net positive), new description -> data_balance
 NOTE: data_balance needs data (helper abilities like SelfDetonate, RaiseTheDead, DropT2CopyCatInternal and the Overload/Two helpers stay in data)
 
