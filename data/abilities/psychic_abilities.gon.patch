@@ -240,16 +240,15 @@ GrowHead {
     }
 }
 
-//Psychic Push: the psychic basic pull reversed (same damage and range, Gravity), pushes away; Push's icon
-//spell for the psychic pool: 2 mana cantrip like the fighter's Push; upgrade pushes 2 tiles
+//Psychic Push: basic attack, the psychic basic pull reversed (same damage, range and cost, Gravity), pushes 2 tiles away;
+//Alice's Telekinesis look, Fast Forward icon
 PsychicPush {
     variant_of BasicPsychicPull
 
     meta {
         name "ABILITY_FIXED_PSYCHICPUSH_NAME"
         desc "ABILITY_FIXED_PSYCHICPUSH_DESC"
-        ability_icon Push
-        type_icon "magic"
+        ability_icon FastForward
     }
 
     graphics.overwrite { //same as Alice's reaction (Telekinesis)
@@ -257,20 +256,8 @@ PsychicPush {
         animation psyAttack1
     }
 
-    cost.overwrite {
-        infcantrip true
-        mana 2
-    }
-
     target {
         knockback_mode character_to_target
-    }
-}
-PsychicPush2 {
-    variant_of PsychicPush
-
-    meta {
-        desc "ABILITY_FIXED_PSYCHICPUSH2_DESC"
     }
 
     damage_instance {

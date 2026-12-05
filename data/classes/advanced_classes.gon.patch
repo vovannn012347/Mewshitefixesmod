@@ -1,6 +1,6 @@
-//Psychic Push (ranged push, reverse of the psychic basic pull) in the psychic standard pool
+//Psychic Push: basic push attack (psychic basic pull reversed, like Alice) in the psychic starting attack pool
 Psychic {
-    ability_pool.append [
+    attack_pool.append [
         PsychicPush
     ]
 }
