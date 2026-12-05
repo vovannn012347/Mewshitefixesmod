@@ -8,5 +8,24 @@ PlayerCat {
                 ImmediateUseAbility_Instant UngaBungaLegible
             }
         }
+        //frozen units only take damage from their freezer / freeze piercing: hitting them still builds up Bruise for when they thaw
+        AddStatusToBasicAttack { //any basic attack bruises a frozen target
+            Conditional_HasStatus {
+                status Freeze
+                Bruise 1
+            }
+        }
+        AddStatusToElementAbilities { //any Ice ability (spells, retaliation, items) bruises a frozen or slowed target
+            element Ice
+            Conditional_HasStatus {
+                status Freeze
+                Bruise 1
+            } Else {
+                Conditional_HasStatus {
+                    status Slow
+                    Bruise 1
+                }
+            }
+        }
     }
 }

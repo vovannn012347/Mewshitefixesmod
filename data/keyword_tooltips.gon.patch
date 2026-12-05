@@ -22,3 +22,11 @@ EliteBuff_BossAbsorbant3 {
 EliteBuff_BossAbsorbant4 {
     alias EliteBuff_Absorbant4
 }
+Freeze {
+    tooltip "KEYWORD_FREEZE_FIXED_DESC"
+}
+Slow {
+    tooltip_stacks "KEYWORD_SLOW_FIXED_DESC"
+    tooltip_stackless "KEYWORD_SLOW_FIXED_DESC_STACKLESS"
+    tooltip_stacks_neg "KEYWORD_SLOW_FIXED_DESC_STACKLESS"
+}
