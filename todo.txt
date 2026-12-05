@@ -13,20 +13,24 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +Acute Stress Reaction: Fight / Flight: change the switch to (25% or 5 flat) health (Temporary buffs)
 
 +add food change to poison food when affected by poison (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives)
- --food reacting to the Poison STATUS: TransformOnStatusThreshold does nothing on pickups (dead lines left in the food patch)
+ +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint)
  +Burp 2 poison cloud (chain spawn of Gasper's GasCloud in front)
  +Crohn's poop: Poison element
- --Pickpocket 2: not a tile effect; RNG Cannon 2: status only, no element
- +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood (green tint)
- -Fire on poisoned Big/Biggest food (no cooked-poisoned-big version), real art later?
+ -Pickpocket 2: not a tile effect; 
+ -RNG Cannon 2: status only, no element
+ --Fire on poisoned Big/Biggest food art (aand not gonna do rn)
  -idea: large food blocking non-lobbed projectiles and moving in a direction, or splitting into smaller food pickups when hit - not started
  +-Control Plants 2: chained third part (whole map, everything on grass incl. food, 0 dmg Poison element) after the damage + Poison part - food on grass turns poisoned
- --enemies (Hemlock, Mangy, Rattlesnek, Scorpion Cat, Poop Cat, Headless, Gassy, Love Bot, Angelic Kitten, Schpidenbot, Bloated Corpse): tile poison - skipped
- --Wither: wither food into a rotten version - skipped (no rotten food pickup in vanilla)
- --Nightshade and other single-target melee hits: element doesn't poison food - element removed
+ +-Hemlock: poison spray (area, Poison element) on the target right before its shot (attack = spray, shot chained)
+ +-Mangy / Mummified Mangy: poison shot is an area shot (like Hunter's Bomb Shot) with Poison element
+ +-Poop Cat: poison burst around itself on spawn-in only
+ +-Gassy: poison fart (Poison element on Gas Blast)
+ +-Bloated Corpse: Poison element on its explosion
+ --Rattlesnek, Scorpion Cat, Headless (above-ground projectile like Chubs), Love Bot, Angelic Kitten, Schpidenbot: no
+ --Wither the food: nope
+ +-Nightshade: ranged (range 4, no contact), Poison 4 + Poison element, Poison 1 on the caster, 5 mana / 3 upgraded
 
 +-add counterspell to the colorless pool (misc, rare) - no cat animations, check it looks ok
--LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
 +-cumulative blast -> physical_spell
 +-change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, 15+ tier)
 +increase food stock amount in tracy shop (small 20/10 coins + large random 80-100 / random 50-63 coins)
@@ -41,18 +45,23 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +-add push ability to psychic standart pool: Psychic Push (basic pull reversed: same damage/range, pushes away, Push icon, 2 mana cantrip; upgrade pushes 2)
 +-add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart)
 +-grow head - increase head size cumulatively (Naegleria's head size per cast for the battle)
-+-jam together mage`s elemental paws and elementalist passives (paws == aspect, sums of both, element on basic/weapon/spells/explosions, new descs)
- --scrub elemental paws out of mage`s pool - no .remove, so both are equal instead
++-mage passive pool: passive_pool.overwrite without Burning/Ice/Lightning Paws (paws no longer drop)
+-elemental aspects rework (fire / ice / lightning, + rock and druid poison gibs) - DECIDING TOGETHER, proposal sent 2026-12-05
+ -vanilla oddities: ice aspect can burn and can't be put out, fire aspect suffers from heat wave
+ -fire aspect: burn + fire element on basic attack and fire abilities, fire + heat wave immunity, random stat up when affected by fire; tier 2: more burn, all stats up when affected by fire, no gibs; downside: all stats down when wet/frozen (tier 2: affected by water or ice)
+ -ice aspect: +1 freeze on everything that freezes, basic attack freeze chance + ice element, wet targets auto-freeze, can't be frozen, affected by ice removes 1 debuff; tier 2: +2 freeze, +2 armor when affected by ice; downside: all stats down under heat wave
+ -lightning aspect: paws + aspect combined, charge when affected by electricity; tier 2: energized when hit by electric damage (Robot allow_energize_self, as Lightning Rod 2); no gibs
+ -gibs: rock aspect stone, fire cooked food, druid poison aspect poisoned food, ice armor, lightning none - need to find out how gibs work (only visual particles by tag found so far)
+ -elite buffs: fire and lightning elites match aspect tier 1, new tier 2 elites match aspect tier 2
 
 +-make a wish - hidden 5% chance of a random permanent stat point (vanilla cost and text)
 +-path of (someone) ability - make a non-permanent ability at slot 5, like path of the void: every Path of the <class> conjures a random (tier 2: upgraded) spell of its class into the bonus slot, class conditions kept, 3 mana / 2 upgraded, Jester from any class; descs (English in all languages)
 
-+update the absorbent to be less annoying: elite turn start, enemies only, drain up to 5 mana + that much damage (earlier patch)
- +-suck stone: same effect, start of the wearer's turn, enemies only
- -enemies from core should retain their abilities
-
--LATER: unify elite buffs with respective passives
- -higher level elite buffs mimic the upgraded passives
++update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage (earlier patch)
+ +-absorbent 2 = boss Absorbent elite: drains ALL mana from its enemies at its turn start (+ up to 5 damage like tier 1)
+ +-suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
+ -turn on mana regen on everyone (except spiders, larger spiders, small maggots - another mod) - question open: most enemies have mana_regen 999 / base_mana_regen 999 (always full), what should change
+ +enemies from core retain their abilities - core enemy abilities are not changed
 
 +-Animate Dead 2: any body, full HP, joins + captured, extra turn only if it was captured before (status key guessed: CaptureFamiliar); tier 1 vanilla
 +Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
@@ -63,16 +72,9 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  --Mind Control descriptions: "Charm an enemy" left as is (user)
 +diseases: vanilla end-of-battle cure roll kept (combat end counts as end of turn)
 +Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
-+Soulless rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose
---split physical hits from their element part - dropped (no second-ability chaining)
---Jonny charmed: cultists don't change faction - not a bug
++Soulless and similar abilities rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose (creepycat behavior)
 
-//built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus), 2026-12-02:
-//so, someone found out those issues and said he is posting the fixes on moddb... and i did not find them there...
-//so since the author does not make the fixes widely available i will do it in their place
-//and he does not own the fixes anyway
-//also - those fixes provide with important update: cats with zero int can swap the music to correct version mid-fight
-//and since we are hearing through cat`s ears - we literally hear the legible version all along, get it?
+//built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus, not seen in moddb as claimed by Rainbow, i tried to be nice and im player-centered, so i do not need an explicit permission to apply fuking FIXES, those are not genuine ideas but cut content), 2026-12-02:
 +-Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
 +-Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
 +-Zapphauser and Flushmaster no longer spawn gibs.
@@ -89,6 +91,11 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 
 +-Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
 === to test (+- items above, details) ===
+
+-LATER: create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
+
+-LATER: unify elite buffs with respective passives
+ -higher level elite buffs mimic the upgraded passives
 
 +-quick batch 2026-12-01
  -cumulative blast -> physical_spell
@@ -126,7 +133,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -if kills never repair or always repair: the formula reads the target's con/durability instead of the wielder's - fallback: move the checks into ApplyToSource logic
  -Grow Head: head grows bigger with every cast (does a second copy of CatPartsSizeScale stack? if not - only one size step)
  -Make a Wish: vanilla cost/text; rarely (5%) the caster gets +1 to a random stat permanently (check the cat's stats after the battle)
- -Suck Stone: at the start of the wearer's turn every enemy loses up to 5 mana and takes that much damage; allies keep their mana
+ -Suck Stone: at the start of the wearer's turn every other unit (allies and enemies) loses up to 5 mana, no damage
 
 +-Rainbow's dynamic music + spawn-in animations (built in)
  -music switches layer: Spinnerette (ground boss / ceiling battle), Dybbuk (forms), The Coven, Guillotina 2 (on head death), Guillotina 3 (mama spawn), Hitler 2 (transform), Tormentor rune absorb (core boss)
@@ -153,6 +160,16 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -food on grass tiles turns poisoned after Control Plants 2; enemies on grass still take 1 damage + Poison 1
  -allies on grass: no damage from the extra part (0 damage, Poison element only)
  -no enemy on grass: does the extra part still fire? (chain from part two - if not, move it to a Ram-style ApplyToSource ForceUseAbility on the first part)
+
++-enemy poison / Nightshade / Absorbent 2 / Suck Stone 2026-12-05
+ -Hemlock: poison spray on the target area, then its normal shot (does the chained shot keep the target?)
+ -Mangy / Mummified Mangy: poison shot hits an area (1 tile around), food in it turns poisoned
+ -Poop Cat: poison burst around it when it spawns in mid-fight (StatusOnSpawnIn - may not fire for units placed at battle start)
+ -Gassy fart and Bloated Corpse explosion poison food
+ -Nightshade: targets a unit up to 4 tiles away, no contact (no revenge/thorns), caster gets Poison 1; costs 5 (3 upgraded)
+ -mage level-up passive choices never offer the elemental paws
+ -boss with the Absorbent elite: your cats lose all mana at its turn start, tooltip shows the boss text
+ -Suck Stone: allies lose mana too, nobody takes damage
 
 -LAST (after all other planned todos): recalculate stats of bosses to go on par with
 -recalculate boss/enemy abilities to scale with stats instead of flat damage
