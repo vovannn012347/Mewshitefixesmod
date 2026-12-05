@@ -21,7 +21,6 @@ Rebirth2 {
     }
 }
 
-
 RandomReap {
     damage_instance {
         elements [
@@ -37,76 +36,6 @@ RandomReap2 {
     }
 }
 
-
-//Animate Dead: any body (ally or enemy), full HP, joins, Undead; captured if it was an enemy or an allied familiar
-//(player cats are uncapturable, so they just get raised)
-AnimateDead {
-    meta {
-        desc "ABILITY_FIXED_ETERNALSERVITUDE_DESC"
-    }
-
-    target {
-        aoe_restrictions.overwrite [must_have_corpse]
-    }
-
-    damage_instance {
-        elements [
-            Shadow
-        ]
-        effects.overwrite {
-            HealPercentMaxHP 100
-            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
-                CaptureFamiliar 1
-            } Else {
-                Conditional_Familiar {
-                    CaptureFamiliar 1
-                }
-            }
-            FactionConversion 1
-            Temporary { //comes back Undead for the rest of the battle
-                status Undead
-                stacks 1
-                turns 99
-            }
-        }
-    }
-}
-
-//Animate Dead 2: as tier 1, plus the vanilla extra turn
-AnimateDead2 {
-    meta {
-        desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"
-    }
-
-    target {
-        aoe_restrictions.overwrite [must_have_corpse]
-    }
-
-    damage_instance {
-        elements [
-            Shadow
-        ]
-        effects.overwrite {
-            HealPercentMaxHP 100
-            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
-                CaptureFamiliar 1
-            } Else {
-                Conditional_Familiar {
-                    CaptureFamiliar 1
-                }
-            }
-            FactionConversion 1
-            Temporary { //comes back Undead for the rest of the battle
-                status Undead
-                stacks 1
-                turns 99
-            }
-            TakeExtraTurn 1 //vanilla tier 2 extra turn
-        }
-    }
-}
-
-
 DeathBloom {
     damage_instance {
         elements [
@@ -121,7 +50,6 @@ DeathBloom2 {
         ]
     }
 }
-
 
 SummonShade {
     damage_instance {
@@ -153,7 +81,6 @@ DarkStep2 {
     }
 }
 
-
 LastGasp {
     damage_instance {
         elements [
@@ -168,7 +95,6 @@ LastGasp2 {
         ]
     }
 }
-
 
 SummonBones {
     damage_instance {
@@ -200,7 +126,6 @@ MassPsychosis2 {
     }
 }
 
-
 Reap {
     damage_instance {
         elements [
@@ -215,7 +140,6 @@ Reap2 {
         ]
     }
 }
-
 
 Haunt {
     damage_instance {
@@ -232,7 +156,6 @@ Spook {
     }
 }
 
-
 Seance_Afterlife {
     damage_instance {
         elements [
@@ -247,7 +170,6 @@ Seance_Afterlife2 {
         ]
     }
 }
-
 
 Curse {
     damage_instance {
@@ -312,5 +234,20 @@ Feed2 {
                 }
             }
         }
+    }
+}
+
+AnimateDead {
+    damage_instance {
+        elements [
+            Shadow
+        ]
+    }
+}
+AnimateDead2 {
+    damage_instance {
+        elements [
+            Shadow
+        ]
     }
 }

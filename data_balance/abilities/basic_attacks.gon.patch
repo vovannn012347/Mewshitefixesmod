@@ -1,0 +1,159 @@
+//=== Mage elemental basic attacks: Magic Dart (this mod's damage formula is inherited via variant_of) + element + 1 of its status
+//Fire Burn 1 | Frost Slow 1, Freeze if wet, hits frozen | Shock Stun if wet, else 15% | Poison 1 | Piercing (Shadow) Bleed 1 | Earth Petrify 1
+BasicMagicFire {
+    variant_of BasicMagicShortRanged
+
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
+        ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
+    }
+
+    damage_instance {
+        elements [
+            Fire
+        ]
+        effects {
+            Burn 1
+        }
+    }
+}
+
+BasicMagicIce {
+    variant_of BasicMagicShortRanged
+
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
+        ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
+    }
+
+    //cryomage: can damage frozen units (like Ice Paws)
+    bonus_passives {
+        FreezePiercing 1
+    }
+
+    damage_instance {
+        elements [
+            Ice
+        ]
+        effects {
+            Slow 1
+            Conditional_HasStatus { //guaranteed Freeze on a wet target
+                status Wet
+                Freeze 1
+            }
+        }
+    }
+}
+
+BasicMagicElectric {
+    variant_of BasicMagicShortRanged
+
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
+        ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
+    }
+
+    damage_instance {
+        elements [
+            Electric
+        ]
+        effects {
+            Conditional_HasStatus { //guaranteed Stun on a wet target, 15% otherwise
+                status Wet
+                Stun 1
+            } Else {
+                Stun [1 .15]
+            }
+        }
+    }
+}
+
+BasicMagicPoison {
+    variant_of BasicMagicShortRanged
+
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
+        ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
+    }
+
+    damage_instance {
+        elements [
+            Poison
+        ]
+        effects {
+            Poison 1
+        }
+    }
+}
+
+BasicMagicPiercing {
+    variant_of BasicMagicShortRanged
+
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
+        ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
+    }
+
+    damage_instance {
+        elements [
+            Shadow
+        ]
+        effects {
+            Bleed 1
+        }
+    }
+}
+
+BasicMagicEarth {
+    variant_of BasicMagicShortRanged
+
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
+        ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
+    }
+
+    damage_instance {
+        elements [
+            Earth
+        ]
+        effects {
+            Petrify 1
+        }
+    }
+}

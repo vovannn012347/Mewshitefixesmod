@@ -1,0 +1,37 @@
+EliteBuff_Flaming {
+    tooltip "KEYWORD_ELITE_FLAMING_FIXED_DESC"
+}
+
+EliteBuff_Static {
+    tooltip "KEYWORD_ELITE_STATIC_FIXED_DESC"
+}
+
+EliteBuff_Flaming2 {
+    name "KEYWORD_ELITE_FLAMING_NAME"
+    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+}
+
+EliteBuff_Static2 {
+    name "KEYWORD_ELITE_STATIC_NAME"
+    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+}
+
+EliteBuff_Flaming3 {
+    name "KEYWORD_ELITE_FLAMING_NAME"
+    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+}
+
+EliteBuff_Static3 {
+    name "KEYWORD_ELITE_STATIC_NAME"
+    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+}
+
+EliteBuff_Flaming4 {
+    name "KEYWORD_ELITE_FLAMING_NAME"
+    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+}
+
+EliteBuff_Static4 {
+    name "KEYWORD_ELITE_STATIC_NAME"
+    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+}

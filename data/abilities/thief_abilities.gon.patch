@@ -56,7 +56,6 @@ BlindedOutPocketSand2 {
     }
 }
 
-
 Assassinate {
     damage_instance {
         elements [
@@ -193,54 +192,10 @@ Outskirts2 {
 }
 
 //=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-//Nightshade: ranged (no contact), Poison 1 on the caster; 5 mana (3 upgraded)
 Nightshade { //Nightshade2 inherits
-    meta {
-        desc "ABILITY_FIXED_NIGHTSHADE_DESC"
-    }
-
-    graphics {
-        animation meow
-    }
-
-    cost {
-        mana 5
-    }
-
-    target.overwrite {
-        target_mode tile
-        min_range 1
-        max_range 4
-        min_aoe 0
-        max_aoe 0
-        knockback_mode target_to_tile
-        restrictions [must_have_living_character]
-    }
-
     damage_instance {
-        type spell
-        makes_contact false
-
         elements [
             Poison
         ]
     }
-
-    self_damage {
-        damage 0
-
-        effects {
-            Poison 1
-        }
-    }
 }
-Nightshade2 {
-    meta {
-        desc "ABILITY_FIXED_NIGHTSHADE2_DESC"
-    }
-
-    cost {
-        mana 3
-    }
-}
-

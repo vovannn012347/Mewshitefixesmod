@@ -74,7 +74,6 @@ ChaosSwap2 {
 	}
 }
 
-
 Puppet {
     damage_instance {
         elements [
@@ -89,7 +88,6 @@ Puppet2 {
         ]
     }
 }
-
 
 Mimic {
     damage_instance {
@@ -106,7 +104,6 @@ Mimic2 {
     }
 }
 
-
 Hallucinate {
     damage_instance {
         elements [
@@ -121,7 +118,6 @@ Hallucinate2 {
         ]
     }
 }
-
 
 AncestralRecall {
     damage_instance {
@@ -145,86 +141,6 @@ CumulativeBlast {
     }
 }
 
-
-//Mind Control: also targets allies (any living unit in line of sight); allies only ever get the non-permanent Charmed 1
-MindControl {
-    target {
-        aoe_restrictions.overwrite [must_have_living_character]
-    }
-
-    damage_instance {
-        effects.overwrite {
-            Conditional_Ally {
-                Charmed 1
-            } Else {
-                Conditional_Boss {
-                    Charmed 1
-                }
-                Conditional_NotBoss {
-                    PermanentCharm 1
-                }
-            }
-        }
-    }
-}
-
-//Mind Control 2 (the psychic "brainwash"): casting it on a unit that is already charmed captures it (Convert's Charmed 2 counts too).
-//Else chains: a charmed unit is only captured (never charmed again, so a fresh familiar doesn't get re-charmed),
-//an uncharmed one is only charmed - the first cast can never capture.
-//Non-bosses: captured on the second cast. Bosses: captured on the second cast only at 5 HP or less, else charmed again.
-//Allies only ever get Charmed 1; a charmed ally hit again gets FactionConversion back to your side (cats are uncapturable).
-//The vanilla extra turn sat in a root-level effects block (outside damage_instance, so it never fired); it is moved in here.
-MindControl2 {
-    meta {
-        desc "ABILITY_FIXED_MINDCONTROL2_DESC"
-    }
-
-    target {
-        aoe_restrictions.overwrite [must_have_living_character]
-    }
-
-    damage_instance {
-        effects.overwrite {
-            Conditional_Boss {
-                Conditional_HasStatus {
-                    status Charmed
-                    Conditional_HealthThreshold {
-                        threshold_flat 5
-                        threshold_percent 0%
-
-                        CaptureFamiliar 1
-                        FactionConversion 1
-                    } Else {
-                        Charmed 1
-                    }
-                } Else {
-                    Charmed 1
-                }
-            }
-            Conditional_NotBoss {
-                Conditional_HasStatus {
-                    status PermanentCharm
-                    CaptureFamiliar 1
-                    FactionConversion 1
-                } Else {
-                    Conditional_HasStatus {
-                        status Charmed
-                        CaptureFamiliar 1
-                        FactionConversion 1
-                    } Else {
-                        Conditional_Ally {
-                            Charmed 1
-                        } Else {
-                            PermanentCharm 1
-                        }
-                    }
-                }
-            }
-            TakeExtraTurn 1
-        }
-    }
-}
-
 //Grow Head: every cast also grows the head like Naegleria fowleri (CatPartsSizeScale head 1.3) for the rest of the battle.
 //Each cast adds another copy of the passive, tied to the IntelligenceUp the cast gives (lose the buff - lose that copy).
 GrowHead {
@@ -240,28 +156,11 @@ GrowHead {
     }
 }
 
-//Psychic Push: basic attack, the psychic basic pull reversed (same damage, range and cost, Gravity), pushes 2 tiles away;
-//Alice's Telekinesis look, Fast Forward icon
-PsychicPush {
-    variant_of BasicPsychicPull
-
-    meta {
-        name "ABILITY_FIXED_PSYCHICPUSH_NAME"
-        desc "ABILITY_FIXED_PSYCHICPUSH_DESC"
-        ability_icon FastForward
-    }
-
-    graphics.overwrite { //same as Alice's reaction (Telekinesis)
-        particle MagicMissleBlast
-        animation psyAttack1
-    }
-
-    target {
-        knockback_mode character_to_target
-    }
-
+//Mind Control 2: the vanilla extra turn sat in a root-level effects block (outside damage_instance, so it never fired)
+MindControl2 {
     damage_instance {
-        knockback 2
+        effects {
+            TakeExtraTurn 1
+        }
     }
 }
-

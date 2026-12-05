@@ -1,0 +1,10 @@
+//Soul Claw: item cap raised to 999; the real cap is in wp_SoulClaw / wp_BloodySoulClaw (wielder's constitution, none for Soulless)
+SoulClaw {
+    desc "ITEM_FIXED_SOULCLAW_DESC"
+    max_durability 999
+}
+
+BloodySoulClaw {
+    desc "ITEM_FIXED_SOULCLAW_DESC"
+    max_durability 999
+}

@@ -1,0 +1,6 @@
+//Psychic Push: basic push attack (psychic basic pull reversed, like Alice) in the psychic starting attack pool
+Psychic {
+    attack_pool.append [
+        PsychicPush
+    ]
+}
