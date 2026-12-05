@@ -1,3 +1,7 @@
 EliteBuff_Absorbant {
     tooltip "KEYWORD_ELITE_ABSORBANT_FIXED_DESC"
 }
+EliteBuff_BossAbsorbant.overwrite { //own text instead of the alias to Absorbent
+    name "KEYWORD_ELITE_ABSORBANT_NAME"
+    tooltip "KEYWORD_ELITE_BOSSABSORBANT_FIXED_DESC"
+}

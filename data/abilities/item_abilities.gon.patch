@@ -115,17 +115,10 @@ face_FartFace { //Robo/Steven's Fart Face inherit
     }
 }
 
-//Suck Stone ability: enemies instead of allies, damage like elite_AbsorbantAbility (damage first, it reads current mana)
+//Suck Stone ability: mana only (no damage), everyone in range (allies and enemies, not the wearer)
 tk_SuckStone {
     target {
-        aoe_restrictions.overwrite enemies_only
-    }
-
-    damage_instance {
-        effects.overwrite {
-            ImmediateUseAbility ManaBasedDamage5
-            ManaSteal 5
-        }
+        aoe_restrictions.overwrite none
     }
 }
 

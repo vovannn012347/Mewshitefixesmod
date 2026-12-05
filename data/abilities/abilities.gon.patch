@@ -331,3 +331,15 @@ Feed_SteelLeech {
         faction self
     }
 }
+
+//Absorbent 2 (boss elite): all mana instead of 5
+elite_AbsorbantAbility2 {
+    variant_of elite_AbsorbantAbility
+
+    damage_instance {
+        effects.overwrite {
+			ImmediateUseAbility ManaBasedDamage5
+            ManaSteal 999
+        }
+    }
+}

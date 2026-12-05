@@ -1,0 +1,10 @@
+//Absorbent 2 (boss version): at the boss's turn start its enemies lose ALL their mana (and take up to 5 damage, like Absorbent)
+Absorbant {
+	passives.overwrite {
+		EliteParticle AbsorbBuff
+		EliteFlatTint [.6 1 1]
+		StatusEachTurnBegin {
+			ForceUseAbility elite_AbsorbantAbility2
+		}
+	}
+}
