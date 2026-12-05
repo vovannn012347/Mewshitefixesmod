@@ -20,30 +20,36 @@ SteelLeech {
 Catbot {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 ZombieCatFamiliar {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 SkeletonCatFamiliar {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Bombchu {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 RoboVacuum {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Triachnid {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }

@@ -208,6 +208,7 @@ Tatters {
 TenTickles {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     graphics.append {
@@ -250,80 +251,96 @@ Hemlock {
 Rat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Gasser {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Lumpy {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Leaper {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Floater {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 WaterLeech {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Fetus {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 FetusGusher {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 FlySwarm {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 KillDozer {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 CraterCreeper {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 CraterCreeperOut {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 RatCat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Gamete {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 ButchTinkBoris {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 BeaniesRat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
