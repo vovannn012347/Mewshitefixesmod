@@ -1,0 +1,6 @@
+//Bloated Corpse tooltip: its explosion poisons
+BloatyCorpse {
+    graphics {
+        tooltip "OBJECT_BLOATEDCORPSE_FIXED_DESC"
+    }
+}

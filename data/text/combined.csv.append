@@ -334,3 +334,30 @@ Ao causar dano elétrico, ganha +1 de carga para cada ponto de dano causado.","�
 "KEYWORD_ELITE_ABSORBANT2_FIXED_DESC","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 10 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained."
 "KEYWORD_ELITE_ABSORBANT3_FIXED_DESC","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains up to 20 mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained."
 "KEYWORD_ELITE_ABSORBANT4_FIXED_DESC","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained.","Drains all mana from its enemies at the start of its turn, and deals damage to them equal to the amount of mana drained."
+"ENEMY_HEMLOCK_FIXED_DESC","Attacks units that move in range.
+Knocks back adjacent units when damaged.
+Heals allies.
+Also is poisonous.","","Ataca a las unidades que se mueven dentro de su alcance.
+ Hace retroceder a las unidades adyacentes cuando sufre daño.
+ Cura a los aliados.
+Also is poisonous.","Attaque les unités qui se déplacent à sa portée.
+Repousse les unités adjacentes quand il est touché.
+Soigne ses alliés.
+Also is poisonous.","Greift Einheiten an, die sich in seine Reichweite bewegen.
+Stößt benachbarte Einheiten zurück, wenn er Schaden erleidet.
+Heilt Verbündete.
+Also is poisonous.","Attacca le unità che si spostano nel suo raggio d'azione.
+Quando subisce danno, respinge le unità adiacenti.
+Cura gli alleati.
+Also is poisonous.","Ataca unidades que se movem para dentro de seu alcance.
+Empurra para trás unidades adjacentes ao sofrer dano.
+Cura aliados.
+Also is poisonous.","","","",""
+"OBJECT_BLOATEDCORPSE_FIXED_DESC","Explodes into Maggots when destroyed.
+Full of putrid.","","Estalla en gusanos cuando lo destrozan.
+Full of putrid.","Éclate en un tas d'asticots quand il est détruit.
+Full of putrid.","Explodiert, wenn sie zerstört wird und lässt Maden erscheinen.
+Full of putrid.","Esplode in Larve quando viene distrutto.
+Full of putrid.","Explode em vermes ao ser destruído.
+Full of putrid.","","","",""
+"DISORDER_FIXED_SOULLESS_DESC","You are immune to buffs and debuffs. When you die, you don't leave a corpse. Some things will never reside in your soul.","","Es inmune a las ventajas y las desventajas. Al morir, no deja cadáver. Some things will never reside in your soul.","Ni les bonus ni les malus ne vous affectent. Vous ne laissez pas de cadavre à votre mort. Some things will never reside in your soul.","Du bist immun gegen Stärkungen und Schwächungen. Wenn du stirbst, hinterlässt du keine Leiche. Some things will never reside in your soul.","Sei immune a bonus e malus. Quando muori, non lasci un cadavere. Some things will never reside in your soul.","Você é imune contra fortalecimentos e enfraquecimentos. Ao morrer, você não deixa um corpo para trás. Some things will never reside in your soul.","","","",""
