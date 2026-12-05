@@ -1,0 +1,21 @@
++(balance)smart metronome decreased price
++(balance)metronome decreased price
++(balance)update relentless dead to be really relentless (steven`s mod)
++(balance)update mage`s one is doublcast first spell unconditional, upgraded 0 cost on first spell
++(balance)update two: activates every 2 spells cast, at 2 mana/health: duplicate the corresponding effects
++(balance)update four: every 4 spells cast gain effects
++(balance)update five: every 5 spells cast gain effects
++(balance)superstition is way stronger on plus version
++(balance)monk spirit bomb now costs health and also allows original caster to donate (like the original spirit bomb lore-wise but more logical)
+
++(balance)update mage`s basic attack - scale from magic and ranged/2 damage directly
+
+16 may 2026
++(balance)brain jar permanently removes 5 inteligence on broken and adds an inteligence injury
++-(balance)update overload to apply more damage with each time it is cast
+>+-could not implement as its hardcoded and... does not cooperate
+>+(balance)overload now overloads all spells for more mana cost, effect and critical damage, summons for more stats and enemies with magic force
++(balance)decrease cost on promote (seriously, i used it exactly 0 times any time i took it, too much cost)
++(balance)remote detonator damage is based on health and shield of exploded familiar (as it was useless), its detonation is party detonator on level 2... just cause
+>+explosion is based on exploded familiar perks instead of tinkerer perk
+>+tinkerer perks that were passed to exploded familiar also apply
