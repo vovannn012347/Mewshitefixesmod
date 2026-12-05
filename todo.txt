@@ -61,7 +61,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999 - another mod)
  +enemies from core retain their abilities - core enemy abilities are not changed
 
-+-Animate Dead 2: any body, full HP, joins + captured, extra turn only if it was captured before (status key guessed: CaptureFamiliar); tier 1 vanilla
++-Animate Dead 1+2: any body, full HP, joins as Undead (Temporary Undead for the battle); captured if it was an enemy or an allied familiar; tier 2: extra turn only if it was captured before (status key guessed: CaptureFamiliar); descs say "a body"
 +Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
 +Convert 2: range back to 1
  +-Convert 2: bosses at 5 HP or less join (flat 5)
@@ -112,7 +112,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 
 +-Animate Dead 2 + Convert 2 + elemental paws/aspects 2026-12-01
  -Animate Dead 2: any body (ally/enemy) raised to full HP, joins, captured; extra turn (vanilla TakeExtraTurn) ONLY for a body that was already captured (your dead familiar); fresh enemy body: no extra turn; dead cat / anything variant_of PlayerCat (uncapturable true): raised, not captured, no extra turn - if a dead familiar gets no extra turn, the status key is wrong (try CapturedFamiliar)
- -Animate Dead 1: unchanged (enemy bodies only)
+ -Animate Dead 1+2: any body; raised unit is Undead; allied non-familiar body (e.g. a druid friend) joins but is NOT captured; allied familiar / enemy body is captured
  -Convert 2: boss at 5 HP or less joins; boss at 6+ HP only charmed; what happens after the fight (does the boss stay as a familiar, does the boss reward/progression still trigger?)
  -Burning Paws == Fire Aspect, Ice Paws == Ice Aspect, Lightning Paws == Lightning Aspect (same numbers, same descs)
  -element on: basic attack, weapon ability, spells, explosions (bombs); Fire: Burn on all fire damage; Lightning: Charge from all electric damage
