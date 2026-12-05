@@ -17,7 +17,6 @@ MageCat {
 HunterCat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     passives.add {
@@ -30,7 +29,6 @@ HunterCat {
 ThiefCat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     passives.add {
@@ -43,7 +41,6 @@ ThiefCat {
 MedicCat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     passives.add {
@@ -56,7 +53,6 @@ MedicCat {
 FighterCat {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     passives.add {
@@ -70,7 +66,6 @@ FighterCat {
 StacyMutant {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     passives.add {
@@ -140,7 +135,6 @@ JesterCat {
 WhiteRabbit {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
 	passives {
@@ -153,7 +147,6 @@ WhiteRabbit {
 Chupacabra {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
 	passives {
@@ -174,7 +167,6 @@ Hellspawn {
 InfestedDuo {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 
     passives {
@@ -186,24 +178,20 @@ InfestedDuo {
 CaveCatDad {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 CaveCatMom {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 CaveCatBaby {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
 Dclaude {
     properties {
         base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
     }
 }
