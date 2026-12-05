@@ -19,3 +19,36 @@ EliteBuff_Flaming {
 EliteBuff_Static {
     tooltip "KEYWORD_ELITE_STATIC_FIXED_DESC"
 }
+EliteBuff_BossAbsorbant2 {
+    alias EliteBuff_Absorbant2
+}
+EliteBuff_BossAbsorbant3 {
+    alias EliteBuff_Absorbant3
+}
+EliteBuff_BossAbsorbant4 {
+    alias EliteBuff_Absorbant4
+}
+EliteBuff_Flaming2 {
+    name "KEYWORD_ELITE_FLAMING_NAME"
+    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+}
+EliteBuff_Static2 {
+    name "KEYWORD_ELITE_STATIC_NAME"
+    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+}
+EliteBuff_Flaming3 {
+    name "KEYWORD_ELITE_FLAMING_NAME"
+    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+}
+EliteBuff_Static3 {
+    name "KEYWORD_ELITE_STATIC_NAME"
+    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+}
+EliteBuff_Flaming4 {
+    name "KEYWORD_ELITE_FLAMING_NAME"
+    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+}
+EliteBuff_Static4 {
+    name "KEYWORD_ELITE_STATIC_NAME"
+    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+}
