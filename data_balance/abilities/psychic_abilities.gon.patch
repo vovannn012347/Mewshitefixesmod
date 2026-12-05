@@ -1,5 +1,9 @@
 //Mind Control: also targets allies (any living unit in line of sight); allies only ever get the non-permanent Charmed 1
 MindControl {
+    meta {
+        desc "ABILITY_FIXED_MINDCONTROL_DESC"
+    }
+
     target {
         aoe_restrictions.overwrite [must_have_living_character]
     }
