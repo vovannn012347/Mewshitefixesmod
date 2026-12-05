@@ -48,7 +48,6 @@ Static {
 		AddStatusToBasicAttack {
 			Stun [1 .15]
 		}
-		AddDamageToBasicAttack 2
 	}
 }
 
@@ -127,7 +126,6 @@ Static2 {
 		AddStatusToBasicAttack {
 			Stun [1 .40]
 		}
-		AddDamageToBasicAttack 4
 		Robot {
 			allow_energize_self true
 		}
@@ -209,7 +207,6 @@ Static3 {
 		AddStatusToBasicAttack {
 			Stun [1 .40]
 		}
-		AddDamageToBasicAttack 4
 		Robot {
 			allow_energize_self true
 		}
@@ -291,7 +288,6 @@ Static4 {
 		AddStatusToBasicAttack {
 			Stun [1 .40]
 		}
-		AddDamageToBasicAttack 4
 		Robot {
 			allow_energize_self true
 		}

@@ -166,7 +166,6 @@ LightningArmor {
             AddStatusToBasicAttack {
                 Stun [1 .15]
             }
-            AddDamageToBasicAttack 2
         }
     }
     2 {
@@ -179,7 +178,6 @@ LightningArmor {
             AddStatusToBasicAttack {
                 Stun [1 .40]
             }
-            AddDamageToBasicAttack 4
             Robot { //energized when hit by electric damage (Lightning Rod 2)
                 allow_energize_self true
             }
@@ -361,7 +359,6 @@ LightningPaws {
             AddStatusToBasicAttack {
                 Stun [1 .15]
             }
-            AddDamageToBasicAttack 2
         }
     }
     2 {
@@ -374,7 +371,6 @@ LightningPaws {
             AddStatusToBasicAttack {
                 Stun [1 .40]
             }
-            AddDamageToBasicAttack 4
             Robot { //energized when hit by electric damage (Lightning Rod 2)
                 allow_energize_self true
             }
