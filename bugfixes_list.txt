@@ -1,0 +1,59 @@
++(cosmetic)hunter is 1% greenier (this will cumulate with each version)
+
++(bugfix)those items become weightless
+(i dont care about internal mechanics, i just made them weightless including trinkets for completionist reasons) - "takes no space" for monk abilities:
+fighter scar, thief tatoo, tank tatoo, ordinary Whiskers, glyph of protection, redacted quest item, the body, the mind, the soul, the box (pantomimed one), both halos (normal and blessed) - those float above head, weightess, bird poop, White Belt - for martial arts reason, Brown Belt - for martial arts reason, Black Belt - for martial arts reason, Cooties, CymothoaExigua, EuhaplorchisCaliforniensis, Heartworm, Hookworm, Lice, Parousworm, Pinworm, Ringworm, Roundworm, Tapeworm, Malaria, NaegleriaFowleri
+also: Lost Soul, Mark of the Beast, Monk Fist, Stance Switcher, Tiny Pebble, Pentagram Sigil, Hexagram Sigil, Lucifer Sigil, Empty Hand
++(bugfix)descriptions... fixed
+
+item drop fixes:
++(missing content)Drop from respective mini-bosses:
++(missing content)White Rabbit Paw
++(missing content)Glowing Pelt
++(missing content)Chupacabra Tongue
++(bugfix)fixed tongue behavior, applied only to one attack before
++(missing content)Dust Devil's Horn
++(missing content)Hell Hook
++(missing content)Gizzard - every bird should have a chance to drop gizzard
++(missing content)Skull Of Glorg drops now from mutatant bird
++(missing content)Stickman (uncursed) - Ominous Sign event good drop
++(missing content)All seals - add as drop to all character specific bosses
++(missing content)The Pact - somwhere in the core or devil deal event
++(missing content)Meat Cube drop as chapter item in throbbing domain
+
+fixes:
++(bugfix)Empty Hand - now give permanent constitution as stated
++(bugfix)Cancer cat and Tumor now gives permanent constitution down as stated
+
++(bugfix)cosmic punch large object damage is now proper
++(bugfix)fix directed blinding flash spells to trigger blind only on units facing towards blinding source
+>+Supernova
+>+Pocket sand
+>+blinding flash, blinding lights, glow are unfixable do to not having a "Condition_Facing" keyword (this requires dll modding but i tend to keep fixes to lowest requirements possible)
++(bugfix)upgraded soul passives should give upgraded abilities
++(bugfix)smart metronome should not apply damage to self or allies
++(bugfix)smart metronome should does not damage self
++(bugfix)smart metronome should not apply damage to allies
++(missing content)add grenade and nuke to bomb tech 2-3 pools
++(bugfix)infinite rebirth is immediate. Just like certain nectromancer catboss.
++(bugfix)rebirth is now castable when downed
+
++(missing content)added shadow element to most shadow-type actions (precision, vulunerability targeting, mimicking actions, shadow effects)
+Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 PathOfTheVoid PathOfTheVoid2 CosmicPunch FocusShot FocusShot2 ChaosShot ChaosShot2 TerrainWalk2 Snipe Snipe2 PersistentHunt PersistentHunt2 Marked Marked2 ChaosTeleport ChaosTeleport2 Replicate Replicate2 RapidFlowSpin ThrowSpiritBomb ThrowSpiritBomb2 DonateEnergy DonateEnergy2 HundredHandSlap HundredHandSlap2 DoubleDragon DoubleDragon2 Rebirth Rebirth2 RandomReap RandomReap2 AnimateDead AnimateDead2 DeathBloom DeathBloom2 SummonShade SummonShade2 DarkStep DarkStep2 LastGasp LastGasp2 SummonBones SummonBones2 MassPsychosis MassPsychosis2 Reap Reap2 Haunt Spook Seance_Afterlife Seance_Afterlife2 Curse Curse2 ReaperStep ReaperStep2 Supernova BlindedOutSupernova Supernova2 ChaosSwap ChaosSwap2 Puppet Puppet2 Mimic Mimic2 Hallucinate Hallucinate2 AncestralRecall AncestralRecall2 PocketSand BlindedOutPocketSand PocketSand2 BlindedOutPocketSand2 Assassinate Assassinate2 Shadow Shadow2 Stalk Stalk2 Shadowshift Shadowshift2 SlingShade SlingShade2 Fade Fade2 SneakUp SneakUp2 ThiefSwap ThiefSwap2 Outskirts Outskirts2 AutoPilot AutoPilot2
+
++(update)chaos abilities now have chaos-related effects
+>+chaos rampage applies scrambled to bonus turns
+>+chaos shot replaces tile with scrambled tile on hit
+>+chaos swap may replace the source tile on bad roll
+>+chaos teleport may replace the source tile on bad roll
++(update)chaos abilities have updated descriptions
++(bugfix)joker card is now considered a consumable (works with dealer and survivalist) but transforms on use into used version (does not work with careful+)
+
+16 may 2026
++(bugfix)update tanks`s drop boulder to throw boulder at target even if target is not displaceable (seriously wtf, rock the throbbing dude!)
++(update)add attack against non-displaceable enemies to tree form
++(update)elk form now has tank-like dash attack that costs movement, allows to attack non-displaceable enemies
++(missing content)add shadow element to other precision, vulunerability targeting, mimicking actions
++(bugfix)melted body mutation now gives +2 constitution
++(bugfix)incorporated acid mod into this
++(bugfix)fixed previous changes missing descriptons
