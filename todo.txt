@@ -58,7 +58,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
 +update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage (earlier patch)
  +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage (ManaStealToHealth, Tall Tumor's mana burn); boss Absorbent the same per chapter (vanilla GlobalManaBurnAura hit player cats even from a converted boss)
  +-suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
- +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999 - another mod)
+ +-normal mana regen for everyone: base_mana_regen 999 -> 0 on all 137 characters that had it (spiders, larger spiders, small maggots never had 999 - another mod)
  +enemies from core retain their abilities - core enemy abilities are not changed
 
 +-Animate Dead 2: any body, full HP, joins + captured, extra turn only if it was captured before (status key guessed: CaptureFamiliar); tier 1 vanilla
@@ -167,7 +167,7 @@ markers: + done (tested or confirmed) | +- done, needs check in game | -- cannot
  -Nightshade: targets a unit up to 4 tiles away, no contact (no revenge/thorns), caster gets Poison 1; costs 5 (3 upgraded)
  -mage level-up passive choices never offer the elemental paws
  -Absorbent elites per chapter: ch1 up to 5 mana + that much damage; ch2/3/4 drain 10/20/all and deal exactly that much damage (if no damage or wrong amount: ManaStealToHealth works differently than guessed)
- -enemies now track mana (mana_matters) and regenerate it from stats: drains stick, enemies with mana-cost spells cast them less often - check nothing gets stuck doing nothing
+ -enemies regenerate mana from stats (mana_matters stays off - enemies using mana is another mod): check that drains on enemies show / stick
  -aspects: ice aspect cat on fire is put out at its turn start; fire aspect 2 leaves a fire trail; all stats down while Wet/Frozen (fire) or Dehydrated (ice)
  -Flaming / Static elites: chapter 1 tier 1, chapters 2-4 tier 2; boss Absorbent drains only its enemies (converted boss doesn't hurt your cats)
  -Suck Stone: allies lose mana too, nobody takes damage
