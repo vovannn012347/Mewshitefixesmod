@@ -332,14 +332,35 @@ Feed_SteelLeech {
     }
 }
 
-//Absorbent 2 (boss elite): all mana instead of 5
+//Absorbent chapter 2: ManaStealToHealth (Tall Tumor's TT_ManaBurn) - steals 10 mana, damage = mana stolen
 elite_AbsorbantAbility2 {
     variant_of elite_AbsorbantAbility
 
     damage_instance {
         effects.overwrite {
-			ImmediateUseAbility ManaBasedDamage5
-            ManaSteal 999
+            ManaStealToHealth 10
+        }
+    }
+}
+
+//Absorbent chapter 3: ManaStealToHealth (Tall Tumor's TT_ManaBurn) - steals 20 mana, damage = mana stolen
+elite_AbsorbantAbility3 {
+    variant_of elite_AbsorbantAbility
+
+    damage_instance {
+        effects.overwrite {
+            ManaStealToHealth 20
+        }
+    }
+}
+
+//Absorbent chapter 4: ManaStealToHealth (Tall Tumor's TT_ManaBurn) - steals all mana, damage = mana stolen
+elite_AbsorbantAbility4 {
+    variant_of elite_AbsorbantAbility
+
+    damage_instance {
+        effects.overwrite {
+            ManaStealToHealth -1
         }
     }
 }
