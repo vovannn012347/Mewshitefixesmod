@@ -36,8 +36,15 @@ BasicMetronome {
 BasicMagicFire {
     variant_of BasicMagicShortRanged
 
-    meta {
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
         ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
     }
 
     damage_instance {
@@ -53,8 +60,15 @@ BasicMagicFire {
 BasicMagicIce {
     variant_of BasicMagicShortRanged
 
-    meta {
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
         ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
     }
 
     //cryomage: can damage frozen units (like Ice Paws)
@@ -79,8 +93,15 @@ BasicMagicIce {
 BasicMagicElectric {
     variant_of BasicMagicShortRanged
 
-    meta {
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
         ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
     }
 
     damage_instance {
@@ -101,8 +122,15 @@ BasicMagicElectric {
 BasicMagicPoison {
     variant_of BasicMagicShortRanged
 
-    meta {
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
         ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
     }
 
     damage_instance {
@@ -118,8 +146,15 @@ BasicMagicPoison {
 BasicMagicPiercing {
     variant_of BasicMagicShortRanged
 
-    meta {
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
         ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
     }
 
     damage_instance {
@@ -135,8 +170,15 @@ BasicMagicPiercing {
 BasicMagicEarth {
     variant_of BasicMagicShortRanged
 
-    meta {
+    meta { //exact vanilla Magic Dart name/description/icon; the element icon comes from the damage type
+        name "ABILITY_BASICMAGICSHORTRANGED_NAME"
+        desc "ABILITY_BASICMAGICSHORTRANGED_DESC"
         ability_icon BasicMagicShortRanged
+    }
+
+    graphics { //exact vanilla Magic Dart look
+        projectile MagicSpikeProjectile
+        animation createmagic
     }
 
     damage_instance {
