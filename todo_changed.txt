@@ -3,8 +3,9 @@ Mewshitefixes - balance changes (what the mod actually does, 2026-12-05)
 SPLIT (2026-12-05): everything marked (balance) in todo.txt now lives in data_balance/ (same layout as data/, own text/combined.csv.append):
  Borrowed Time, Rising Sun Bandana, Acute Stress Reaction, Nightshade (range/self-poison/cost; its Poison element stays in data), Tracy food stocks (special-day rarity stays in data),
  Soul Claw, Repair 1/2, Psychic Push (+ psychic attack pool), mage darts (+ mage attack pool), mage passive pool + paws + fire/ice/lightning aspects,
- Flaming/Static elites (+ tooltips), Animate Dead 1/2 (Shadow element stays in data), Convert 2, Mind Control 1/2 (the extra-turn fix stays in data)
- Still in data/ (not marked (balance) in todo.txt): Make a Wish, Path of the <class>, Grow Head, Control Plants 2, enemy poison changes, Absorbent elites, mana regen, Suck Stone, Liquid Metal sets, Protect the Weak 2
+ Flaming/Static elites (+ tooltips), Animate Dead 1/2 (Shadow element stays in data), Convert 2, Mind Control 1/2 (the extra-turn fix stays in data),
+ Path of the <class>, Make a Wish, Liquid Metal sets (its dodge/death animations stay in data), Suck Stone
+ Still in data/: Grow Head (cosmetic), Protect the Weak 2 (typo fix), Absorbent elites + mana regen (bugfix), Control Plants 2 and enemy poison changes (missing content)
 
 ITEMS / SHOPS
 - Borrowed Time: also gives exactly 2 extra turns (ticks Doom down faster)

@@ -1,0 +1,4 @@
+//Liquid Metal: counts for both the Cyborg and the Bionic set
+LiquidMetal {
+	set [Cyborg, Bionic]
+}

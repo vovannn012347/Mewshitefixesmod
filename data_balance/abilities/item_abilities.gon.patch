@@ -43,3 +43,10 @@ wp_BloodySoulClaw {
         }
     }
 }
+
+//Suck Stone ability: mana only (no damage), everyone in range (allies and enemies, not the wearer)
+tk_SuckStone {
+    target {
+        aoe_restrictions.overwrite none
+    }
+}
