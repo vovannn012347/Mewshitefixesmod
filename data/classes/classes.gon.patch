@@ -24,4 +24,33 @@ Mage {
         BasicMagicPiercing
         BasicMagicEarth
     ]
+
+    //passive pool without the elemental paws (aspects carry the elements now)
+    passive_pool.overwrite [
+        Micronaps
+        HolyMantel
+        Shrapnel
+        PawMissile
+        Overload
+        ChargeUp
+        Recharged
+
+        EnergyStorm
+        FireArmor
+        IceArmor
+        Resonance
+        LearnFromMe
+
+        LightningArmor
+        LongCast
+        LightUpTheStage
+        ElementalAttunement
+        LatentEnergy
+
+        Five
+        MagicGuru
+        One
+        Two
+        Four
+    ]
 }
