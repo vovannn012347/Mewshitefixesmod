@@ -8,3 +8,10 @@ chip set rework:
  -chips keep their vanilla rarity and effects, Brain Chip stays as is
  -new Chip set bonus: never lose control of the cat - at each turn start the cat's brain is replaced with the player brain
   StatusEachTurnBegin { ApplyPassives { ReplaceBrain { brain PlayerBrain } } }
+
+-weakness scales with its amount (vanilla: flat -2 str/dex/spd, stacks are only the duration) - flat -2 is MEH once enemies get real stats
+ -data-only version (default): each turn a unit starts Weakened it gets an extra -1 str/dex/spd (StatusEachTurnBegin + Conditional_HasStatus Weakness + short Temporary stat-down), so longer weakness compounds; needs the passive on every unit (PlayerCat base, enemies, familiars); tooltip updated
+ -mewjector version (optional add-on): penalty scales with weakness stacks (formula to decide, e.g. -2 plus -1 per stack, capped); decide whether stacks stay the duration too
+ >data has no stack-count formula variable and Conditional_HasStatus has no minimum-stacks option, hence mewjector for the full effect
+
+-separate mod "Unhinged Enemies" (enemy stats, random passives, enemy mana costs, C-1000 style "do whatever" step at the end of patterns): see mewgenics/unhinged-enemies-mod-design.md in the project docs
