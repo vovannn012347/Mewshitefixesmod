@@ -9,5 +9,7 @@ chip set rework (decided 2026-12-06):
  -replace the Chip set bonus (end turn having cast exactly 5 spells -> double cast next spell, crappy) with: never lose control of the cat - charm, AI control or god control
   >low impact: few things charm or take control of a cat, so this is a niche, safe change (balance part)
   >Tinfoil Hat only blocks statuses (Charm, Madness, Fear, Confusion); the set bonus should force player control outright
-  >check: which keyword/status the "god control" is, and whether a passive (Brain Chip's Uncontrollable) can be overridden at all
+  >how (One Punch Man mod, Saitama): CharmImmunity 1 + ReplaceBrain { brain PlayerBrain } - the AI change: the cat's brain is replaced by the player brain, so the player controls it (OPM also uses FactionConversion 1 to pull it back to the player side and CCImmunity 1)
+  >also StatusImmunity [Uncontrollable]: the temporary Uncontrollable status rolled by disorders / parasites (vanilla uses it as Temporary status)
+  >check: whether ReplaceBrain PlayerBrain beats Brain Chip's Uncontrollable passive (item passive, not a status), and which keyword the "god control" is
  >vanilla chip set: Ocular Chip (head), Cerebral Chip (face), Spinal Chip (neck), Brain Chip (head) - 3 pieces required; drop from a chapter pool and an event pool
