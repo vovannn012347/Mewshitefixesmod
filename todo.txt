@@ -4,13 +4,7 @@
 -unify elite buffs with respective passives
  -higher level elite buffs mimic the upgraded passives
 
-chip set rework (decided 2026-12-06):
- -chips keep their vanilla rarity (uncommon) and effects, Brain Chip stays as is (AI control with no downside is the point; for some players AI control IS the downside)
- -replace the Chip set bonus (end turn having cast exactly 5 spells -> double cast next spell, crappy) with: never lose control of the cat - charm, AI control or god control
-  >low impact: few things charm or take control of a cat, so this is a niche, safe change (balance part)
-  >Tinfoil Hat only blocks statuses (Charm, Madness, Fear, Confusion); the set bonus should force player control outright
-  >how: ReplaceBrain { brain PlayerBrain } (as in the One Punch Man mod) - the AI change: the cat's brain is replaced by the player brain, so the player controls it; NO CharmImmunity, NO FactionConversion
-  >re-apply at every turn start as a good measure (StatusEachTurnBegin { ApplyPassives { ReplaceBrain { brain PlayerBrain } } }), so a brain swapped mid-battle gets swapped back before the cat acts; check that repeated ApplyPassives doesn't pile up / misbehave
-  >also StatusImmunity [Uncontrollable]: the temporary Uncontrollable status rolled by disorders / parasites (vanilla uses it as Temporary status)
-  >check: whether ReplaceBrain PlayerBrain beats Brain Chip's Uncontrollable passive (item passive, not a status), and which keyword the "god control" is
- >vanilla chip set: Ocular Chip (head), Cerebral Chip (face), Spinal Chip (neck), Brain Chip (head) - 3 pieces required; drop from a chapter pool and an event pool
+chip set rework:
+ -chips keep their vanilla rarity and effects, Brain Chip stays as is
+ -new Chip set bonus: never lose control of the cat - at each turn start the cat's brain is replaced with the player brain
+  StatusEachTurnBegin { ApplyPassives { ReplaceBrain { brain PlayerBrain } } }
