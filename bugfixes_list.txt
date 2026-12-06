@@ -58,3 +58,66 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +(bugfix)incorporated acid mod into this
 +(bugfix)fixed previous changes missing descriptons
 +(bugfix)frozen units build up Bruise instead of shrugging hits off: basic attacks and Ice abilities apply Bruise 1 to frozen or slowed units; Freeze and Slow tooltips mention it
+
+=== current changes (December 2026) ===
++(bugfix)fix jonny cultists faction when jonny enslaved (now is ability instead of hardcoded unfixable BS)
+ >Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
++(bugfix)fix spinnerete spawns not inheriting faction (now is ability instead of hardcoded unfixable BS)
++(bugfix)disease disorders make heal conditions match description
+ +The Common Cold, The Flu, Pox, Ebola, Covid - heal condition every round
+ +Infestation - activate at the start of turn instead of at the end jsut as stated
+ +vanilla end-of-battle cure roll kept (combat end counts as end of turn)
+
++(bugfix)rework blaster, mega blaster and robotic arm to use aux instead of status
+ >fixes soulless, hexagram and several other anims
+
++(missing content)add food change to poison food when affected by [Poison] attacks (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives, does not include poison status)
+ +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood items (green tint, did not add own animations, im lazy)
+ +most poison attacks should now poison food, incomplete list:
+  +Crohn's poop: Poison element
+  +-Control Plants 2: chained third part (whole map, everything on grass incl. food, 0 dmg Poison element) after the damage + Poison part - food on grass turns poisoned
+  +-Hemlock: poison spray (area, Poison element) on the target right before its shot (attack = spray, shot chained)
+  +-Mangy / Mummified Mangy: poison shot is an area shot (like Hunter's Bomb Shot) with Poison element
+  +-Poop Cat: poison burst around itself on spawn-in only
+  +-Gassy: poison fart (Poison element on Gas Blast)
+  +-Bloated Corpse: Poison element on its explosion
+ >things that donot/willnot affect food:
+  -Pickpocket 2: not a tile effect; 
+  -RNG Cannon 2: status only, no element
+  --Rattlesnek, Scorpion Cat, Headless (above-ground projectile like Chubs), Love Bot, Angelic Kitten, Schpidenbot: no
+  --Wither the food: nope
+
++(update)Burp 2 creates poison cloud in front of cat (if nothing)
++(bugfix)Nightshade: Poison element (poisons food too)
++-(mics)added counterspell to the colorless pool (misc, rare) - no cat animations
++-(bugfix)cumulative blast -> physical_spell
++-(bugfix)change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, maximum shop tier)
++-(update)give liquid metal-equipped cat a liquid metal dodge (+ death animation)
++-(bugfix)add 1 health to 0/0 health enemies so they can be resurrected
+>fix ocarina music not triggering music passives - not feasible, music passives trigger off cat`s abilities ONLY (needs mewjector engine-level fix, will not touch this)
++-(lulz)grow head - increase head size cumulatively for the duration of the battle
+
++(bugfix?)update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage
+ +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage, boss Absorbent the same per chapter (vanilla GlobalManaBurnAura hit player cats even from a converted boss)
+ +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999)
+ +enemies from core retain their abilities - core enemy abilities are not changed in the slightest
+ >there will be another mod that will make enemy stats MATTER... and will allow enemies do stuff off-script if they can
+
++(bugfix)Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
++(bugfix)Mind Control: extra turn now works
++(update)Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
++Soulless and similar abilities rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose (creepycat behavior)
+
+//built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus, not seen in moddb as claimed by Rainbow, i tried to be nice and im player-centered, so i do not need an explicit permission to apply fuking FIXES, those are not genuine ideas but cut content), 2026-12-02:
++-(bugfix)Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
++-(bugfix)Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
++-(bugfix)Zapphauser and Flushmaster no longer spawn gibs.
++-(bugfix)Dr. Mangler now play enrage animation when Mangler's Monster dies.
++-(bugfix)Zapphauser, Flushmaster, Bumblefoot, Dust Devil, Hitler 2 and Guillotina's Head add spawning-in animations.
++-(bugfix)The following enemies add spawning-in animations: Baby Deathworm, Butt Zombie, Bramble Baby, Diggy Worm, Grave Worm, Herald, Hangenbot, Tatters, Copbot, Schutzbot, Dr. Ditto and Death Worm.
++-(bugfix)The Gorger update damage as infinity.
++-(bugfix)When visiting Steven, play intro jingle to his theme
++-(bugfix)The Path's boss intro jingle restore.
++-(bugfix)Add a new(old) song selectable through the developer console: caves_old
+
++-(update)unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; boss layer -> radio edit Mom I Really Hate You (iceage_legible music set), once per battle

@@ -19,3 +19,44 @@
 +(balance)remote detonator damage is based on health and shield of exploded familiar (as it was useless), its detonation is party detonator on level 2... just cause
 >+explosion is based on exploded familiar perks instead of tinkerer perk
 >+tinkerer perks that were passed to exploded familiar also apply
+
+=== current changes (December 2026) ===
++(evil/balance)upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
++(balance)nisshoki bandana: change the switch to (25% or 5 flat) health (Temporary buffs, last untill health goes up)
++(balance)Acute Stress Reaction: Fight / Flight: change the switch to (25% or 5 flat) health (Temporary buffs, last untill health goes up)
++-(balance)Nightshade: 
+ +ranged (range 4, no contact), Poison 4 + Poison element, Poison 1 on the caster, 5 mana / 3 upgraded
+ >seriously, nightshaede is BULLSHIT even if you calculate it - it can work on bosses but is too.. costy
+ >on higher difficulties there is elite buff that is immune to it (really, tyler?) so it was made cheaper and applies poison on self to compensate (according to nightshade item, also works with that item)
++(balance)increase food stock amount in tracy shop (small 20/10 coins + large random 80-100 / random 50-63 coins)
++(balance)increase prices for a rare candy to a level of rare items (already 20 = rare price)
++(update)liquid metal now coutns as cyborg and bionic set
++-(balance)fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
+ >at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas
++-(balance)change "repair 2" to repair 2-3 uses on equipment instead of full repair, 
++-(balance)move condition repair to repair2
+ >lvl1 repairs 1 use, lvl2 1 use + two separate 50% rolls for +1 each + condition repair
+
++-(update/balance)add basic push attack to psychic standart attack pool: Psychic Push (basic pull reversed: same damage/range, larger knockback, pushes away, Fast Forward icon), to match alice`s ability
++-(update/balance)add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart with element)
++-(balance)mage passive pool: passive_pool.overwrite - remove Burning/Ice/Lightning Paws - seriously, those give no sense
+ +paws now mimic respective elemental passives for event purpouses
++-(balance)elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
+ -vanilla oddities fixed: ice aspect puts out fire on itself at turn start, fire aspect is immune to heat wave
+ +-fire aspect: is now fire paws and fire asspect jammed together, tier 2 leaves a fire trail; downside: all stats down while Wet/Frozen
+ +-ice aspect: is now ice paws and ice asspect jammed together, Wet targets always freeze, fire removed at turn start; tier 2 immune to heat wave (Dehydrated) since it can never get Wet to cool down
+ +-lightning aspect: paws + aspect combined, tier 2: energized when hit by electric damage (Robot allow_energize_self)
++-(balance)Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1, Flaming2/3/4 and Static2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail and move shock kept for those additionally)
+
++-(balance)suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
++-(balance)Animate Dead 2: any body, full HP regen, joins + captured, 
+ +extra turn only if it was captured before
+ +tier 1 vanilla, still targets any body
++(balance)Convert 2: range back to 1
+ +Convert 2: bosses at 5 HP or less join (flat 5) if charmed
+ +Convert 2: boss auto-joins if last enemy standing and at 5 hp
++-(balance)Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); 
+
+XXXperimental changes:
++(balance)experiment x: now also randomly applies stas up or stats down... permanently
++(balance)exeperimental treatments: now brittle and apply stat ups and stat downs when broken as stated in their description effects... albeit randomly
