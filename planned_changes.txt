@@ -1,0 +1,40 @@
+=== Planned changes for the vanilla beta update (checked 2026-12-06) ===
+Nothing below is done yet: apply once the beta goes live and the new vanilla data can be checked.
+
+--- Redundant: remove from the mod (bugfix part, data/) ---
+- Mind Control 2 extra turn (data/abilities/psychic_abilities.gon.patch, MindControl2 TakeExtraTurn)
+  beta: "Fixed Mind Control+ not granting an extra turn as intended"
+  remove: otherwise the bugfix part may grant 2 extra turns. The balance part (effects.overwrite) has its own single TakeExtraTurn, keep that.
+- Empty Hand permanent constitution (data/items/trinkets.gon.patch, EmptyHand StatusOnBreak.overwrite)
+  beta: "Fixed Empty Hand not granting permanent constitution"
+  remove only the passives block; keep weightless + description.
+- Protect the Weak 2 threshold 10 (data/passives/medic_passives.gon.patch)
+  beta: "Fixed Protect The Weak+'s upgrade not working"
+  remove after checking the beta uses 10 HP like the description.
+- Chupacabra Tongue Leech on basic attack (data/items/trinkets.gon.patch, passives.overwrite)
+  beta: "Fixed Chupacabra tongue not using the correct type of lifesteal"
+  remove: our passives.overwrite would replace the beta's own fix. Keep the Chupacabra drop (BossRewards).
+
+--- Conflicts: our patch would undo or contradict the beta ---
+- Boss Absorbent (data/boss_elite_buffs.gon.patch: Absorbant, Absorbant2/3/4)
+  beta: Absorbent can no longer roll on bosses and a few high health enemies, only on one enemy at a time.
+  our boss entries would put it back on bosses; drop them (and the EliteBuff_BossAbsorbant2-4 tooltips).
+  check that Absorbant2/3/4 (normal elites, data/elite_buffs.gon.patch) get the same ban list and one-at-a-time limit.
+- Flaming elites (data_balance/elite_buffs.gon.patch)
+  beta: Flaming only has burn status immunity, not full fire immunity.
+  Flaming (ch1) merges with vanilla, so it follows the beta automatically.
+  Flaming2/3/4 (ch2-4) have their own ElementImmune Fire + InnateElement Fire (copy of fire aspect tier 2): decide whether to drop it to match the beta.
+- Malaria description (ARMOR_FIXED_MALARIA_DESC)
+  beta: Malaria now prevents leveling up (neverstone effect).
+  our description replaces vanilla's, so it would not mention it: add the neverstone line (all 5 languages).
+- Infestation (data/passives/disorders.gon.patch)
+  beta: "Fixed Infestation disorder tooltip"
+  we moved the spawn to the start of the turn to match the old tooltip. If the beta tooltip now says end of turn, either add our own tooltip (start of turn) or drop our timing change.
+
+--- Check in game after the beta (probably fine) ---
+- Lightning Aspect tier 2 / Static2-4 (Robot allow_energize_self): beta robots absorb electric only while not energized, so once energized they take electric damage.
+- Experiment X (data_balance, effects.append): beta fixes the Infested version in the vanilla effects; the append keeps it, check it still applies.
+- Experimental Mask/Hat/Neck (Brittle + permanent stats on break): beta fixes Mysterious Dice with experimental treatment, check our version with the dice.
+- Hundred Hand Slap, Play Dead (Shadow element only): beta fixes knockback / auto revive stacks, no overlap expected.
+- Cursed Hairball, Feline Aids, Tainted Mother (Poison element only): beta changes their numbers, no overlap expected.
+- Rabies: beta adds neverstone; we don't touch it.
