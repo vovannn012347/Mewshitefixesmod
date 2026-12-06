@@ -7,6 +7,7 @@
 chip set rework (decided 2026-12-06):
  -chips keep their vanilla rarity (uncommon) and effects, Brain Chip stays as is (AI control with no downside is the point; for some players AI control IS the downside)
  -replace the Chip set bonus (end turn having cast exactly 5 spells -> double cast next spell, crappy) with: never lose control of the cat - charm, AI control or god control
+  >low impact: few things charm or take control of a cat, so this is a niche, safe change (balance part)
   >Tinfoil Hat only blocks statuses (Charm, Madness, Fear, Confusion); the set bonus should force player control outright
   >check: which keyword/status the "god control" is, and whether a passive (Brain Chip's Uncontrollable) can be overridden at all
  >vanilla chip set: Ocular Chip (head), Cerebral Chip (face), Spinal Chip (neck), Brain Chip (head) - 3 pieces required; drop from a chapter pool and an event pool
