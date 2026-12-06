@@ -49,12 +49,10 @@
 +-(balance)Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1, Flaming2/3/4 and Static2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail and move shock kept for those additionally)
 
 +-(balance)suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
-+-(balance)Animate Dead 2: any body, full HP regen, joins + captured, 
- +extra turn only if it was captured before
- +tier 1 vanilla, still targets any body
++-(balance)Animate Dead 1/2: any body (ally or enemy), full HP, joins your team as Undead for the rest of the battle; captured only if it was an enemy or an allied familiar (player cats are uncapturable)
+ +tier 2: also the vanilla extra turn
 +(balance)Convert 2: range back to 1
- +Convert 2: bosses at 5 HP or less join (flat 5) if charmed
- +Convert 2: boss auto-joins if last enemy standing and at 5 hp
+ +Convert 2: bosses join only if already charmed and at 5 HP or less (flat 5), description updated
 +-(balance)Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); 
 
 XXXperimental changes:
