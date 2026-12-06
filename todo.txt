@@ -1,100 +1,15 @@
-+-(bugfix)fix jonny cultists faction when jonny enslaved (now is ability instead of hardcoded unfixable BS)
- >Johnny: cry two (4th unwashed turn, then every unwashed turn - clamp_pattern) spawns 2 washers with 0-1 alive, 1 with 2 alive, boosts at 3; count decided before spawning
-+(bugfix)fix spinnerete spawns not inheriting faction (now is ability instead of hardcoded unfixable BS)
-+(bugfix)disease disorders make heal conditions match description
- +The Common Cold, The Flu, Pox, Ebola, Covid - heal condition every round
- +Infestation - activate at the start of turn instead of at the end jsut as stated
- +vanilla end-of-battle cure roll kept (combat end counts as end of turn)
+-create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
+-decrease price on autopilot for tinkerer (ai often does bogus stuff instead)
 
-+(evil/balance)upgrade borrowed time to also add exactly 2 extra turns (which tiks down doom faster, AHAHAHAHA)
-+(bugfix)rework blaster, mega blaster and robotic arm to use aux instead of status
- >fixes soulless, hexagram and several other anims
+-unify elite buffs with respective passives
+ -higher level elite buffs mimic the upgraded passives
 
-+(balance)nisshoki bandana: change the switch to (25% or 5 flat) health (Temporary buffs, last untill health goes up)
-+(balance)Acute Stress Reaction: Fight / Flight: change the switch to (25% or 5 flat) health (Temporary buffs, last untill health goes up)
-
-+(missing content)add food change to poison food when affected by [Poison] attacks (Poison element on the chosen abilities + AddElementsToBasicAttack Poison passives, does not include poison status)
- +Big/Biggest food -> own PoisonedBigFood / PoisonedBiggestFood items (green tint, did not add own animations, im lazy)
- +most poison attacks should now poison food, incomplete list:
-  +Crohn's poop: Poison element
-  +-Control Plants 2: chained third part (whole map, everything on grass incl. food, 0 dmg Poison element) after the damage + Poison part - food on grass turns poisoned
-  +-Hemlock: poison spray (area, Poison element) on the target right before its shot (attack = spray, shot chained)
-  +-Mangy / Mummified Mangy: poison shot is an area shot (like Hunter's Bomb Shot) with Poison element
-  +-Poop Cat: poison burst around itself on spawn-in only
-  +-Gassy: poison fart (Poison element on Gas Blast)
-  +-Bloated Corpse: Poison element on its explosion
- >things that donot/willnot affect food:
-  -Pickpocket 2: not a tile effect; 
-  -RNG Cannon 2: status only, no element
-  --Rattlesnek, Scorpion Cat, Headless (above-ground projectile like Chubs), Love Bot, Angelic Kitten, Schpidenbot: no
-  --Wither the food: nope
-
-+(update)Burp 2 creates poison cloud in front of cat (if nothing)
-+-(balance)Nightshade: 
- +ranged (range 4, no contact), Poison 4 + Poison element, Poison 1 on the caster, 5 mana / 3 upgraded
- >seriously, nightshaede is BULLSHIT even if you calculate it - it can work on bosses but is too.. costy
- >on higher difficulties there is elite buff that is immune to it (really, tyler?) so it was made cheaper and applies poison on self to compensate (according to nightshade item, also works with that item)
-+-(mics)added counterspell to the colorless pool (misc, rare) - no cat animations
-+-(bugfix)cumulative blast -> physical_spell
-+-(bugfix)change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, maximum shop tier)
-+(balance)increase food stock amount in tracy shop (small 20/10 coins + large random 80-100 / random 50-63 coins)
-+(balance)increase prices for a rare candy to a level of rare items (already 20 = rare price)
-+-(update)give liquid metal-equipped cat a liquid metal dodge (+ death animation)
-+(update)liquid metal now coutns as cyborg and bionic set
-+-(balance)fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
- >at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas
-+-(bugfix)add 1 health to 0/0 health enemies so they can be resurrected
->fix ocarina music not triggering music passives - not feasible, music passives trigger off cat`s abilities ONLY (needs mewjector engine-level fix, will not touch this)
-+-(balance)change "repair 2" to repair 2-3 uses on equipment instead of full repair, 
-+-(balance)move condition repair to repair2
- >lvl1 repairs 1 use, lvl2 1 use + two separate 50% rolls for +1 each + condition repair
-
-+-(update/balance)add basic push attack to psychic standart attack pool: Psychic Push (basic pull reversed: same damage/range, larger knockback, pushes away, Fast Forward icon), to match alice`s ability
-+-(update/balance)add elemental attacks to mage starting attack pool: Fire/Frost/Shock/Toxic/Piercing/Stone darts (no custom texts - all show as Magic Dart with element)
-+-(lulz)grow head - increase head size cumulatively for the duration of the battle
-+-(balance)mage passive pool: passive_pool.overwrite - remove Burning/Ice/Lightning Paws - seriously, those give no sense
- +paws now mimic respective elemental passives for event purpouses
-+-(balance)elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
- -vanilla oddities fixed: ice aspect puts out fire on itself at turn start, fire aspect is immune to heat wave
- +-fire aspect: is now fire paws and fire asspect jammed together, tier 2 leaves a fire trail; downside: all stats down while Wet/Frozen
- +-ice aspect: is now ice paws and ice asspect jammed together, Wet targets always freeze, fire removed at turn start; tier 2 immune to heat wave (Dehydrated) since it can never get Wet to cool down
- +-lightning aspect: paws + aspect combined, tier 2: energized when hit by electric damage (Robot allow_energize_self)
-+-(balance)Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1, Flaming2/3/4 and Static2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail and move shock kept for those additionally)
-
-+(bugfix?)update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage
- +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage, boss Absorbent the same per chapter (vanilla GlobalManaBurnAura hit player cats even from a converted boss)
- +-suck stone: only mana suck (no damage), start of the wearer's turn, everyone in range (allies and enemies)
- +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999)
- +enemies from core retain their abilities - core enemy abilities are not changed in the slightest
- >there will be another mod that will make enemy stats MATTER... and will allow enemies do stuff off-script if they can
-
-+-(balance)Animate Dead 2: any body, full HP regen, joins + captured, 
- +extra turn only if it was captured before
- +tier 1 vanilla, still targets any body
-+(bugfix)Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
-+(balance)Convert 2: range back to 1
- +Convert 2: bosses at 5 HP or less join (flat 5) if charmed
- +Convert 2: boss auto-joins if last enemy standing and at 5 hp
-+-(balance)Mind Control: targets allies too (allies only Charmed 1); tier 2: a repeated cast captures (bosses at 5 HP or less); 
-
-+(bugfix)Mind Control: extra turn now works
-+(update)Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
-+Soulless and similar abilities rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose (creepycat behavior)
-
-//built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus, not seen in moddb as claimed by Rainbow, i tried to be nice and im player-centered, so i do not need an explicit permission to apply fuking FIXES, those are not genuine ideas but cut content), 2026-12-02:
-+-(bugfix)Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.
-+-(bugfix)Spinnerette, Dybbuk, The Coven, Guillotina 2, Guillotina 3 and Hitler 2 add dynamic music that switches during their fights.
-+-(bugfix)Zapphauser and Flushmaster no longer spawn gibs.
-+-(bugfix)Dr. Mangler now play enrage animation when Mangler's Monster dies.
-+-(bugfix)Zapphauser, Flushmaster, Bumblefoot, Dust Devil, Hitler 2 and Guillotina's Head add spawning-in animations.
-+-(bugfix)The following enemies add spawning-in animations: Baby Deathworm, Butt Zombie, Bramble Baby, Diggy Worm, Grave Worm, Herald, Hangenbot, Tatters, Copbot, Schutzbot, Dr. Ditto and Death Worm.
-+-(bugfix)The Gorger update damage as infinity.
-+-(bugfix)When visiting Steven, play intro jingle to his theme
-+-(bugfix)The Path's boss intro jingle restore.
-+-(bugfix)Add a new(old) song selectable through the developer console: caves_old
-
-+-(update)unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; boss layer -> radio edit Mom I Really Hate You (iceage_legible music set), once per battle
-
-XXXperimental changes:
-+(balance)experiment x: now also randomly applies stas up or stats down... permanently
-+(balance)exeperimental treatments: now brittle and apply stat ups and stat downs when broken as stated in their description effects... albeit randomly
+change some rare drops to very rare, like:
+spinal implant: Nothing can override the recipient brain - charm, ai control or god control - for the cerebral implant, cursed
+similar change goes to the Chip set bonus, also chips should be cursed(?)
+what else here?
+ >chip set (vanilla): Ocular Chip (head), Cerebral Chip (face), Spinal Chip (neck) - all uncommon, each -1 int -1 cha, spells cost -1 mana; set (3 pieces): end turn having cast exactly 5 spells -> double cast next spell
+ >Brain Chip (head, uncommon, also set Chip): +1 all stats, Metal, Uncontrollable (AI controlled) - clashes with "nothing can override the brain", decide which wins
+ >chips drop from a chapter pool and an event pool (chapter_specific_pools / event_specific_pools)
+ >existing control immunity: Tinfoil Hat (rare) - CharmImmunity (Charm, Madness and charm-like) + Fear / Confusion immunity
+ >other -1 mana items: Dunce Cap (rare), Holy Tears (very rare) - a full chip set is -3 mana at uncommon
