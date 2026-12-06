@@ -4,12 +4,9 @@
 -unify elite buffs with respective passives
  -higher level elite buffs mimic the upgraded passives
 
-change some rare drops to very rare, like:
-spinal implant: Nothing can override the recipient brain - charm, ai control or god control - for the cerebral implant, cursed
-similar change goes to the Chip set bonus, also chips should be cursed(?)
-what else here?
- >chip set (vanilla): Ocular Chip (head), Cerebral Chip (face), Spinal Chip (neck) - all uncommon, each -1 int -1 cha, spells cost -1 mana; set (3 pieces): end turn having cast exactly 5 spells -> double cast next spell
- >Brain Chip (head, uncommon, also set Chip): +1 all stats, Metal, Uncontrollable (AI controlled) - clashes with "nothing can override the brain", decide which wins
- >chips drop from a chapter pool and an event pool (chapter_specific_pools / event_specific_pools)
- >existing control immunity: Tinfoil Hat (rare) - CharmImmunity (Charm, Madness and charm-like) + Fear / Confusion immunity
- >other -1 mana items: Dunce Cap (rare), Holy Tears (very rare) - a full chip set is -3 mana at uncommon
+chip set rework (decided 2026-12-06):
+ -chips keep their vanilla rarity (uncommon) and effects, Brain Chip stays as is (AI control with no downside is the point; for some players AI control IS the downside)
+ -replace the Chip set bonus (end turn having cast exactly 5 spells -> double cast next spell, crappy) with: never lose control of the cat - charm, AI control or god control
+  >Tinfoil Hat only blocks statuses (Charm, Madness, Fear, Confusion); the set bonus should force player control outright
+  >check: which keyword/status the "god control" is, and whether a passive (Brain Chip's Uncontrollable) can be overridden at all
+ >vanilla chip set: Ocular Chip (head), Cerebral Chip (face), Spinal Chip (neck), Brain Chip (head) - 3 pieces required; drop from a chapter pool and an event pool
