@@ -15,21 +15,22 @@ Nothing below is done yet: apply once the beta goes live and the new vanilla dat
   beta: "Fixed Chupacabra tongue not using the correct type of lifesteal"
   remove: our passives.overwrite would replace the beta's own fix. Keep the Chupacabra drop (BossRewards).
 
---- Conflicts: our patch would undo or contradict the beta ---
-- Boss Absorbent (data/boss_elite_buffs.gon.patch: Absorbant, Absorbant2/3/4)
-  beta: Absorbent can no longer roll on bosses and a few high health enemies, only on one enemy at a time.
-  our boss entries would put it back on bosses; drop them (and the EliteBuff_BossAbsorbant2-4 tooltips).
-  check that Absorbant2/3/4 (normal elites, data/elite_buffs.gon.patch) get the same ban list and one-at-a-time limit.
-- Flaming elites (data_balance/elite_buffs.gon.patch)
+--- Decided (2026-12-06) ---
+- Boss Absorbent (data/boss_elite_buffs.gon.patch: Absorbant, Absorbant2/3/4): KEEP ours.
+  ours is a different fix: vanilla boss Absorbent just voids all mana and deals damage (and hits cats even from a converted boss),
+  ours drains properly with the enemy-only abilities per chapter.
+  beta: Absorbent no longer rolls on bosses / a few high health enemies, one enemy at a time -> check whether that ban removes our boss entries,
+  and that Absorbant2/3/4 (normal elites) get the same ban list and one-at-a-time limit.
+  check: does StatusEachTurnBegin (ForceUseAbility elite_AbsorbantAbility*) still fire while the unit is stunned? if it does, add a stun check.
+- Flaming elites (data_balance/elite_buffs.gon.patch): FOLLOW the beta.
   beta: Flaming only has burn status immunity, not full fire immunity.
-  Flaming (ch1) merges with vanilla, so it follows the beta automatically.
-  Flaming2/3/4 (ch2-4) have their own ElementImmune Fire + InnateElement Fire (copy of fire aspect tier 2): decide whether to drop it to match the beta.
-- Malaria description (ARMOR_FIXED_MALARIA_DESC)
-  beta: Malaria now prevents leveling up (neverstone effect).
-  our description replaces vanilla's, so it would not mention it: add the neverstone line (all 5 languages).
-- Infestation (data/passives/disorders.gon.patch)
-  beta: "Fixed Infestation disorder tooltip"
-  we moved the spawn to the start of the turn to match the old tooltip. If the beta tooltip now says end of turn, either add our own tooltip (start of turn) or drop our timing change.
+  Flaming (ch1) merges with vanilla, so it follows automatically.
+  Flaming2/3/4 (ch2-4): remove ElementImmune Fire (keep Burn/HeatWave immunity and Heat); check whether InnateElement Fire also makes them immune, drop it too if so.
+  update KEYWORD_ELITE_FLAMING*_FIXED_DESC tooltips (all 5 languages).
+- Malaria: REMOVE our description change (desc "ARMOR_FIXED_MALARIA_DESC" + its text row), so the beta description (neverstone) shows.
+  weightless stays.
+- Infestation (data/passives/disorders.gon.patch): REMOVE our change (start-of-turn spawn), the beta fixes the tooltip instead.
+  also remove its line from bugfixes_list.txt if listed.
 
 --- Check in game after the beta (probably fine) ---
 - Lightning Aspect tier 2 / Static2-4 (Robot allow_energize_self): beta robots absorb electric only while not energized, so once energized they take electric damage.
