@@ -26,13 +26,15 @@ Flaming {
 				Fire
 			]
 		}
-		TempPassiveWhileHasStatus {
-			status Wet
-			AllStatsUp -1
-		}
-		TempPassiveWhileHasStatus {
-			status Freeze
-			AllStatsUp -1
+		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+			Conditional_HasStatus {
+				status Wet
+				AllStatsUp -1
+			}
+			Conditional_HasStatus {
+				status Freeze
+				AllStatsUp -1
+			}
 		}
 	}
 }
@@ -87,13 +89,22 @@ Flaming2 {
 				Fire
 			]
 		}
-		TempPassiveWhileHasStatus {
-			status Wet
-			AllStatsUp -1
+		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+			Conditional_HasStatus {
+				status Wet
+				AllStatsUp -1
+			}
+			Conditional_HasStatus {
+				status Freeze
+				AllStatsUp -1
+			}
 		}
-		TempPassiveWhileHasStatus {
-			status Freeze
-			AllStatsUp -1
+		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+			element Fire
+			AllStatsUp 1
+		}
+		StatusOnUseBasicAttack { //and per basic attack
+			AllStatsUp 1
 		}
 	}
 }
@@ -168,13 +179,22 @@ Flaming3 {
 				Fire
 			]
 		}
-		TempPassiveWhileHasStatus {
-			status Wet
-			AllStatsUp -1
+		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+			Conditional_HasStatus {
+				status Wet
+				AllStatsUp -1
+			}
+			Conditional_HasStatus {
+				status Freeze
+				AllStatsUp -1
+			}
 		}
-		TempPassiveWhileHasStatus {
-			status Freeze
-			AllStatsUp -1
+		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+			element Fire
+			AllStatsUp 1
+		}
+		StatusOnUseBasicAttack { //and per basic attack
+			AllStatsUp 1
 		}
 	}
 }
@@ -249,13 +269,22 @@ Flaming4 {
 				Fire
 			]
 		}
-		TempPassiveWhileHasStatus {
-			status Wet
-			AllStatsUp -1
+		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+			Conditional_HasStatus {
+				status Wet
+				AllStatsUp -1
+			}
+			Conditional_HasStatus {
+				status Freeze
+				AllStatsUp -1
+			}
 		}
-		TempPassiveWhileHasStatus {
-			status Freeze
-			AllStatsUp -1
+		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+			element Fire
+			AllStatsUp 1
+		}
+		StatusOnUseBasicAttack { //and per basic attack
+			AllStatsUp 1
 		}
 	}
 }

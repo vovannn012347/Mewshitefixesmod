@@ -44,8 +44,8 @@
  +paws now mimic respective elemental passives for event purpouses
 +-(balance)elemental aspects rework (fire / ice / lightning) - decided 2026-12-05
  -vanilla oddities fixed: ice aspect puts out fire on itself at turn start, fire aspect is immune to heat wave
- +-fire aspect: is now fire paws and fire asspect jammed together, tier 2 leaves a fire trail; downside: all stats down while Wet/Frozen
- +-ice aspect: is now ice paws and ice asspect jammed together, Wet targets always freeze, fire removed at turn start; tier 2 immune to heat wave (Dehydrated) since it can never get Wet to cool down
+ +-fire aspect: is now fire paws and fire asspect jammed together, tier 2 leaves a fire trail; downside: each turn started Wet and/or Frozen gives All Stats Down 1 for the battle (each); tier 2 upside: All Stats Up 1 per basic attack / Fire ability
+ +-ice aspect: is now ice paws and ice asspect jammed together, Wet targets always freeze; downside: starting a turn Burning gives All Stats Down 1 for the battle, then the fire is put out; upside: each basic attack / Ice ability cleanses 1 (tier 2: 2) stacks of a random debuff (this also handles heat wave / Dehydrated, so no heat wave immunity)
  +-lightning aspect: paws + aspect combined, tier 2: energized when hit by electric damage (Robot allow_energize_self)
 +-(balance)Flaming / Static elites: chapter 1 = fire / lightning aspect tier 1, Flaming2/3/4 and Static2/3/4 (chapters 2/3/4) = tier 2 (vanilla look, fire trail and move shock kept for those additionally)
 

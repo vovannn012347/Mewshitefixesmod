@@ -28,13 +28,15 @@ FireArmor {
                     Fire
                 ]
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Wet
-                status Wet
-                AllStatsUp -1
-            }
-            TempPassiveWhileHasStatus { //downside: all stats down while Frozen
-                status Freeze
-                AllStatsUp -1
+            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+                Conditional_HasStatus {
+                    status Wet
+                    AllStatsUp -1
+                }
+                Conditional_HasStatus {
+                    status Freeze
+                    AllStatsUp -1
+                }
             }
         }
     }
@@ -66,13 +68,22 @@ FireArmor {
                     Fire
                 ]
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Wet
-                status Wet
-                AllStatsUp -1
+            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+                Conditional_HasStatus {
+                    status Wet
+                    AllStatsUp -1
+                }
+                Conditional_HasStatus {
+                    status Freeze
+                    AllStatsUp -1
+                }
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Frozen
-                status Freeze
-                AllStatsUp -1
+            StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+                element Fire
+                AllStatsUp 1
+            }
+            StatusOnUseBasicAttack { //and per basic attack
+                AllStatsUp 1
             }
             TileTrail FireTile //tier 2: leaves a trail of fire
         }
@@ -111,8 +122,19 @@ IceArmor {
                     Ice
                 ]
             }
-            StatusEachTurnBegin { //melts any fire on you: no more endless burning
+            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+                Conditional_HasStatus {
+                    status Burn
+                    AllStatsUp -1
+                }
                 RemoveStatus Burn
+            }
+            StatusOnUseElementAbility { //upside: cleanse 1 stack of a random debuff per Ice ability used
+                element Ice
+                PartialCleanse 1
+            }
+            StatusOnUseBasicAttack { //and per basic attack
+                PartialCleanse 1
             }
         }
     }
@@ -121,7 +143,7 @@ IceArmor {
         passives.overwrite {
             InnateElement Ice
             ElementImmune Ice
-            StatusImmunity [Freeze, Slow, HeatWave] //tier 2: HeatWave = Dehydrated immunity, it can never get Wet to cool down
+            StatusImmunity [Freeze, Slow] //Dehydrated (HeatWave) is a debuff: the cleanse handles it
             FreezePiercing 1
             Brace 2
             AddElementsToBasicAttack Ice
@@ -148,8 +170,19 @@ IceArmor {
                     Ice
                 ]
             }
-            StatusEachTurnBegin { //melts any fire on you: no more endless burning
+            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+                Conditional_HasStatus {
+                    status Burn
+                    AllStatsUp -1
+                }
                 RemoveStatus Burn
+            }
+            StatusOnUseElementAbility { //upside: cleanse 2 stacks of a random debuff per Ice ability used
+                element Ice
+                PartialCleanse 2
+            }
+            StatusOnUseBasicAttack { //and per basic attack
+                PartialCleanse 2
             }
         }
     }
@@ -217,13 +250,15 @@ BurningPaws {
                     Fire
                 ]
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Wet
-                status Wet
-                AllStatsUp -1
-            }
-            TempPassiveWhileHasStatus { //downside: all stats down while Frozen
-                status Freeze
-                AllStatsUp -1
+            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+                Conditional_HasStatus {
+                    status Wet
+                    AllStatsUp -1
+                }
+                Conditional_HasStatus {
+                    status Freeze
+                    AllStatsUp -1
+                }
             }
         }
     }
@@ -255,13 +290,22 @@ BurningPaws {
                     Fire
                 ]
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Wet
-                status Wet
-                AllStatsUp -1
+            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+                Conditional_HasStatus {
+                    status Wet
+                    AllStatsUp -1
+                }
+                Conditional_HasStatus {
+                    status Freeze
+                    AllStatsUp -1
+                }
             }
-            TempPassiveWhileHasStatus { //downside: all stats down while Frozen
-                status Freeze
-                AllStatsUp -1
+            StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+                element Fire
+                AllStatsUp 1
+            }
+            StatusOnUseBasicAttack { //and per basic attack
+                AllStatsUp 1
             }
             TileTrail FireTile //tier 2: leaves a trail of fire
         }
@@ -302,8 +346,19 @@ IcePaws {
                     Ice
                 ]
             }
-            StatusEachTurnBegin { //melts any fire on you: no more endless burning
+            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+                Conditional_HasStatus {
+                    status Burn
+                    AllStatsUp -1
+                }
                 RemoveStatus Burn
+            }
+            StatusOnUseElementAbility { //upside: cleanse 1 stack of a random debuff per Ice ability used
+                element Ice
+                PartialCleanse 1
+            }
+            StatusOnUseBasicAttack { //and per basic attack
+                PartialCleanse 1
             }
         }
     }
@@ -312,7 +367,7 @@ IcePaws {
         passives.overwrite {
             InnateElement Ice
             ElementImmune Ice
-            StatusImmunity [Freeze, Slow, HeatWave] //tier 2: HeatWave = Dehydrated immunity, it can never get Wet to cool down
+            StatusImmunity [Freeze, Slow] //Dehydrated (HeatWave) is a debuff: the cleanse handles it
             FreezePiercing 1
             Brace 2
             AddElementsToBasicAttack Ice
@@ -339,8 +394,19 @@ IcePaws {
                     Ice
                 ]
             }
-            StatusEachTurnBegin { //melts any fire on you: no more endless burning
+            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+                Conditional_HasStatus {
+                    status Burn
+                    AllStatsUp -1
+                }
                 RemoveStatus Burn
+            }
+            StatusOnUseElementAbility { //upside: cleanse 2 stacks of a random debuff per Ice ability used
+                element Ice
+                PartialCleanse 2
+            }
+            StatusOnUseBasicAttack { //and per basic attack
+                PartialCleanse 2
             }
         }
     }
