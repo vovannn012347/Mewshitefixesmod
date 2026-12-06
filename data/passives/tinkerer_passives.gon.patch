@@ -12,7 +12,7 @@ DemoMan  {
         }
     }
     2 {
-        desc "PASSIVE_DEMOMAN2_DESC"
+        desc "PASSIVE_FIXED_DEMOMAN2_DESC"
         passives {
             AlternateCraftingPools {
                 tinkerer_0 tinkerer_0_bombs

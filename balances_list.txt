@@ -30,6 +30,7 @@
  >on higher difficulties there is elite buff that is immune to it (really, tyler?) so it was made cheaper and applies poison on self to compensate (according to nightshade item, also works with that item)
 +(balance)increase food stock amount in tracy shop (small 20/10 coins + large random 80-100 / random 50-63 coins)
 +(balance)increase prices for a rare candy to a level of rare items (already 20 = rare price)
++(balance)late bloomer 2: All Stats Up 3 on your 3rd turn and every turn after that
 +(update)liquid metal now coutns as cyborg and bionic set
 +-(balance)fix soul claw: self-repair (+2 per kill) capped at the wielder's constitution, Soulless (BuffImmunity) ignores the cap; item max 999 (also Bloody Soul Claw)
  >at the end of combat reset to 9 + log (durability-9) / at the end of the turn substract 1 from durability if above 9 - no keyword for item durability formulas

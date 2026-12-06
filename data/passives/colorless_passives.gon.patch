@@ -1,17 +1,3 @@
-LateBloomer {
-    2 {
-        desc "PASSIVE_FIXED_LATEBLOOMER2_DESC"
-        passives {
-            LateBloomer.append {
-				StatusEachTurnEnd {
-					AllStatsUp 3
-				}
-            }
-        }
-    }
-}
-
-
 FightersSoul {
     2 {
         desc "PASSIVE_FIXED_FIGHTERSOUL2_DESC"
@@ -143,7 +129,6 @@ PsychicsSoul {
         }
     }
 }
-
 
 JestersSoul {
     2 {

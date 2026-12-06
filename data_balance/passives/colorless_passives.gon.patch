@@ -1,0 +1,12 @@
+LateBloomer {
+    2 {
+        desc "PASSIVE_FIXED_LATEBLOOMER2_DESC"
+        passives {
+            LateBloomer.append {
+				StatusEachTurnEnd {
+					AllStatsUp 3
+				}
+            }
+        }
+    }
+}

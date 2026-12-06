@@ -5,6 +5,6 @@ SoulClaw {
 }
 
 BloodySoulClaw {
-    desc "ITEM_FIXED_SOULCLAW_DESC"
+    desc "ITEM_FIXED_BLOODYSOULCLAW_DESC"
     max_durability 999
 }
