@@ -33,3 +33,28 @@ TaintedMother {
         }
     }
 }
+
+//Quiver: the hardcoded Quiver 1/2 replaced with a turn-end check (as the armor sets use it):
+//if you did not basic attack this turn, save one attack (Quivered = Bonus Attack, kept across turns);
+//tier 2: save it first, then double all saved attacks -> 2 * (saved + 1)
+Quiver {
+    1 {
+        passives.overwrite {
+            StatusOnTurnEndIfDidntCastAbilityTypes {
+                type attack
+                Quivered 1
+            }
+        }
+    }
+    2 {
+        desc "PASSIVE_FIXED_QUIVER2_DESC"
+        passives.overwrite {
+            StatusOnTurnEndIfDidntCastAbilityTypes {
+                type attack
+                Quivered 1
+                DoubleStatus Quivered
+            }
+        }
+    }
+}
+

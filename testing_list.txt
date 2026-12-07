@@ -301,3 +301,5 @@ S2. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s) (was i
    data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShopSpecialDay
 
 Steel Leech interactions to test: Remote Detonator (invulnerable familiar may survive its own explosion), Replace, Upgrade, Druid Swap
+
+NEW 2026-12-07 (active, untested): Quiver rework - data/passives/hunter_passives.gon.patch::Quiver (+ PASSIVE_FIXED_QUIVER2_DESC)

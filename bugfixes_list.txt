@@ -121,3 +121,4 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +-(bugfix)Add a new(old) song selectable through the developer console: caves_old
 
 +-(update)unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; boss layer -> radio edit Mom I Really Hate You (iceage_legible music set), once per battle
++(bugfix)quiver: saves one basic attack at turn end only if you did not basic attack this turn; tier 2 saves it first, then doubles all saved attacks (2 * (saved + 1)); tier 2 description says "this turn"
