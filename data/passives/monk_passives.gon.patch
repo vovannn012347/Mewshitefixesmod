@@ -1,23 +1,24 @@
-//Soulless (BuffImmunity) can't take this buff: a stance switch refreshes the basic attack instead
-Mixup {
-    1 {
-        passives {
-            StatusOnStanceSwitch {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    RefreshActPoints 1
-                }
-            }
-        }
-    }
-    2 {
-        passives {
-            StatusOnStanceSwitch {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    RefreshActPoints 1
-                }
-            }
-        }
-    }
-}
+//#TEST Mixup (new) - mine, commented out for testing
+////Soulless (BuffImmunity) can't take this buff: a stance switch refreshes the basic attack instead
+//Mixup {
+//    1 {
+//        passives {
+//            StatusOnStanceSwitch {
+//                Conditional_HasStatus {
+//                    status BuffImmunity
+//                    RefreshActPoints 1
+//                }
+//            }
+//        }
+//    }
+//    2 {
+//        passives {
+//            StatusOnStanceSwitch {
+//                Conditional_HasStatus {
+//                    status BuffImmunity
+//                    RefreshActPoints 1
+//                }
+//            }
+//        }
+//    }
+//}

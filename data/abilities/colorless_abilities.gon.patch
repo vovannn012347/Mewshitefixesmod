@@ -4,6 +4,10 @@ Metronome {
         desc "ABILITY_FIXED_METRONOME_DESC"
     }
 	
+    cost {
+		manacost_cant_be_zero false
+        mana 3
+    }
 
 	self_damage {
 		effects {
@@ -20,13 +24,48 @@ Metronome {
 		}
 	} 
 }
+//#TEST Metronome (changed) - mine, commented out for testing
+//Metronome {
+//	chain_ability DropT2CopyCatInternal
+//    meta {
+//        desc "ABILITY_FIXED_METRONOME_DESC"
+//    }
+//
+//
+//	self_damage {
+//		effects {
+//            Temporary {
+//                status T2CopyCatInternal
+//                stacks 1
+//                turns 1
+//                expires_on_end_turn true
+//            }
+//			TempPassiveWhileHasStatus {
+//				status T2CopyCatInternal
+//				AllyDamageReduction 0
+//			}
+//		}
+//	} 
+//}
 Metronome2 {
 	chain_ability DropT2CopyCatInternal
     
     meta {
         desc "ABILITY_FIXED_METRONOME2_DESC"
     }
+    cost {
+		manacost_cant_be_zero false
+        mana 3
+    }
 }
+//#TEST Metronome2 (changed) - mine, commented out for testing
+//Metronome2 {
+//	chain_ability DropT2CopyCatInternal
+//
+//    meta {
+//        desc "ABILITY_FIXED_METRONOME2_DESC"
+//    }
+//}
 
 CounterspellPlayer {
     template self_buff
@@ -93,19 +132,21 @@ PathOfTheVoid2 {
     }
 }
 
-//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-Dump { //base and upgrade; Dump2 inherits
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST Dump (new) - mine, commented out for testing
+////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+//Dump { //base and upgrade; Dump2 inherits
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-Gassy_AssBlast2 { //only the upgrade poisons
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST Gassy_AssBlast2 (new) - mine, commented out for testing
+//Gassy_AssBlast2 { //only the upgrade poisons
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}

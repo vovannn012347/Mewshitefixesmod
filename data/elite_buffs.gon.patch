@@ -3,7 +3,6 @@ Absorbant {//mana suck partcile
 	value 1
 	icon_frame 518
 	unique false
-	specific_chapter 1 //chapters 2-4: Absorbant2/3/4
 
 	passives.overwrite {
 		EliteParticle AbsorbBuff
@@ -13,57 +12,77 @@ Absorbant {//mana suck partcile
 		}
 	}
 }
+//#TEST Absorbant (changed) - mine, commented out for testing
+////mana suck effect with damage
+//Absorbant {//mana suck partcile
+//	value 1
+//	icon_frame 518
+//	unique false
+//	specific_chapter 1 //chapters 2-4: Absorbant2/3/4
+//
+//	passives.overwrite {
+//		EliteParticle AbsorbBuff
+//		EliteFlatTint [.6 1 1]
+//		StatusEachTurnBegin {
+//			ForceUseAbility elite_AbsorbantAbility
+//		}
+//	}
+//}
 
-Creepy {
-    passives {
-        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-    }
-}
+//#TEST Creepy (new) - mine, commented out for testing
+//Creepy {
+//    passives {
+//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+//    }
+//}
 
-//Absorbent, chapter 2: at its turn start its enemies lose 10 mana and take exactly that much damage (Tall Tumor's mana-to-damage)
-Absorbant2 {
-	value 1
-	icon_frame 518
-	unique false
-	specific_chapter 2
+//#TEST Absorbant2 (new) - mine, commented out for testing
+////Absorbent, chapter 2: at its turn start its enemies lose 10 mana and take exactly that much damage (Tall Tumor's mana-to-damage)
+//Absorbant2 {
+//	value 1
+//	icon_frame 518
+//	unique false
+//	specific_chapter 2
+//
+//	passives {
+//		EliteParticle AbsorbBuff
+//		EliteFlatTint [.6 1 1]
+//		StatusEachTurnBegin {
+//			ForceUseAbility elite_AbsorbantAbility2
+//		}
+//	}
+//}
 
-	passives {
-		EliteParticle AbsorbBuff
-		EliteFlatTint [.6 1 1]
-		StatusEachTurnBegin {
-			ForceUseAbility elite_AbsorbantAbility2
-		}
-	}
-}
+//#TEST Absorbant3 (new) - mine, commented out for testing
+////Absorbent, chapter 3: at its turn start its enemies lose 20 mana and take exactly that much damage (Tall Tumor's mana-to-damage)
+//Absorbant3 {
+//	value 1
+//	icon_frame 518
+//	unique false
+//	specific_chapter 3
+//
+//	passives {
+//		EliteParticle AbsorbBuff
+//		EliteFlatTint [.6 1 1]
+//		StatusEachTurnBegin {
+//			ForceUseAbility elite_AbsorbantAbility3
+//		}
+//	}
+//}
 
-//Absorbent, chapter 3: at its turn start its enemies lose 20 mana and take exactly that much damage (Tall Tumor's mana-to-damage)
-Absorbant3 {
-	value 1
-	icon_frame 518
-	unique false
-	specific_chapter 3
-
-	passives {
-		EliteParticle AbsorbBuff
-		EliteFlatTint [.6 1 1]
-		StatusEachTurnBegin {
-			ForceUseAbility elite_AbsorbantAbility3
-		}
-	}
-}
-
-//Absorbent, chapter 4: at its turn start its enemies lose all their mana and take exactly that much damage (Tall Tumor's mana-to-damage)
-Absorbant4 {
-	value 1
-	icon_frame 518
-	unique false
-	specific_chapter 4
-
-	passives {
-		EliteParticle AbsorbBuff
-		EliteFlatTint [.6 1 1]
-		StatusEachTurnBegin {
-			ForceUseAbility elite_AbsorbantAbility4
-		}
-	}
-}
+//#TEST Absorbant4 (new) - mine, commented out for testing
+////Absorbent, chapter 4: at its turn start its enemies lose all their mana and take exactly that much damage (Tall Tumor's mana-to-damage)
+//Absorbant4 {
+//	value 1
+//	icon_frame 518
+//	unique false
+//	specific_chapter 4
+//
+//	passives {
+//		EliteParticle AbsorbBuff
+//		EliteFlatTint [.6 1 1]
+//		StatusEachTurnBegin {
+//			ForceUseAbility elite_AbsorbantAbility4
+//		}
+//	}
+//}

@@ -12,7 +12,7 @@ DemoMan  {
         }
     }
     2 {
-        desc "PASSIVE_FIXED_DEMOMAN2_DESC"
+        desc "PASSIVE_DEMOMAN2_DESC"
         passives {
             AlternateCraftingPools {
                 tinkerer_0 tinkerer_0_bombs
@@ -23,27 +23,54 @@ DemoMan  {
         }
     }
 }
+//#TEST DemoMan (changed) - mine, commented out for testing
+//DemoMan  {
+//    desc "PASSIVE_FIXED_DEMOMAN_DESC"
+//
+//    1 {
+//        passives {
+//            AlternateCraftingPools {
+//                tinkerer_0 tinkerer_0_bombs
+//                tinkerer_1 tinkerer_1_bombs
+//                tinkerer_2 tinkerer_2_bombs
+//                tinkerer_3 tinkerer_3_bombs
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_DEMOMAN2_DESC"
+//        passives {
+//            AlternateCraftingPools {
+//                tinkerer_0 tinkerer_0_bombs
+//                tinkerer_1 tinkerer_1_bombs
+//                tinkerer_2 tinkerer_2_bombs
+//                tinkerer_3 tinkerer_3_bombs
+//            }
+//        }
+//    }
+//}
 
-//Soulless (BuffImmunity) can't take this buff: each spell cast refreshes the weapon instead
-Energizer {
-    1 {
-        passives {
-            StatusOnCastSpell {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    RefreshWeaponAbility 1
-                }
-            }
-        }
-    }
-    2 {
-        passives {
-            StatusOnCastSpell {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    RefreshWeaponAbility 1
-                }
-            }
-        }
-    }
-}
+//#TEST Energizer (new) - mine, commented out for testing
+////Soulless (BuffImmunity) can't take this buff: each spell cast refreshes the weapon instead
+//Energizer {
+//    1 {
+//        passives {
+//            StatusOnCastSpell {
+//                Conditional_HasStatus {
+//                    status BuffImmunity
+//                    RefreshWeaponAbility 1
+//                }
+//            }
+//        }
+//    }
+//    2 {
+//        passives {
+//            StatusOnCastSpell {
+//                Conditional_HasStatus {
+//                    status BuffImmunity
+//                    RefreshWeaponAbility 1
+//                }
+//            }
+//        }
+//    }
+//}

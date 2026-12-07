@@ -1,6 +1,7 @@
-//Bloated Corpse tooltip: its explosion poisons
-BloatyCorpse {
-    graphics {
-        tooltip "OBJECT_BLOATEDCORPSE_FIXED_DESC"
-    }
-}
+//#TEST BloatyCorpse (new) - mine, commented out for testing
+////Bloated Corpse tooltip: its explosion poisons
+//BloatyCorpse {
+//    graphics {
+//        tooltip "OBJECT_BLOATEDCORPSE_FIXED_DESC"
+//    }
+//}

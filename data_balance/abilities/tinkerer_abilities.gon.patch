@@ -1,32 +1,34 @@
-//Repair: level 1 repairs 1 use (no condition repair anymore), level 2 repairs 1 use + two separate 50% rolls for +1 each + condition (was: all uses)
-Repair {
-    damage_instance {
-        effects.overwrite {
-            RepairAll 1
-        }
-    }
-}
+//#TEST Repair (new) - mine, commented out for testing
+////Repair: level 1 repairs 1 use (no condition repair anymore), level 2 repairs 1 use + two separate 50% rolls for +1 each + condition (was: all uses)
+//Repair {
+//    damage_instance {
+//        effects.overwrite {
+//            RepairAll 1
+//        }
+//    }
+//}
 
-Repair2 {
-    meta {
-        desc "ABILITY_FIXED_REPAIR2_DESC"
-    }
-
-    damage_instance {
-        effects.overwrite {
-            RepairAll 1
-            Conditional_FormulaIsPositive { //wrapper (always true) so more RepairAll lines can sit in one block
-                formula 1
-                RepairAll [1 .5] //roll 1: 50%, luck-affected
-                Conditional_FormulaIsPositive {
-                    formula 1
-                    RepairAll [1 .5] //roll 2: 50%, independent - 25% none, 50% one, 25% two extra uses
-                }
-            }
-            RepairAllCondition 1
-        }
-    }
-}
+//#TEST Repair2 (new) - mine, commented out for testing
+//Repair2 {
+//    meta {
+//        desc "ABILITY_FIXED_REPAIR2_DESC"
+//    }
+//
+//    damage_instance {
+//        effects.overwrite {
+//            RepairAll 1
+//            Conditional_FormulaIsPositive { //wrapper (always true) so more RepairAll lines can sit in one block
+//                formula 1
+//                RepairAll [1 .5] //roll 1: 50%, luck-affected
+//                Conditional_FormulaIsPositive {
+//                    formula 1
+//                    RepairAll [1 .5] //roll 2: 50%, independent - 25% none, 50% one, 25% two extra uses
+//                }
+//            }
+//            RepairAllCondition 1
+//        }
+//    }
+//}
 
 RemoteDetonator {
     meta {

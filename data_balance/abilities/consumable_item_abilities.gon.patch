@@ -1,18 +1,19 @@
-//Experiment X: on top of the vanilla temporary buffs/debuffs, 4 permanent random stat ups and 2 permanent random stat downs
-//(.append so the two vanilla ApplyMultipleTimes blocks stay)
-cm_ExperimentX {
-    damage_instance {
-        effects.append {
-            ApplyMultipleTimes {
-                stacks 4
-
-                RandomPermanentStat 1
-            }
-            ApplyMultipleTimes {
-                stacks 2
-
-                RandomPermanentStat -1
-            }
-        }
-    }
-}
+//#TEST cm_ExperimentX (new) - mine, commented out for testing
+////Experiment X: on top of the vanilla temporary buffs/debuffs, 4 permanent random stat ups and 2 permanent random stat downs
+////(.append so the two vanilla ApplyMultipleTimes blocks stay)
+//cm_ExperimentX {
+//    damage_instance {
+//        effects.append {
+//            ApplyMultipleTimes {
+//                stacks 4
+//
+//                RandomPermanentStat 1
+//            }
+//            ApplyMultipleTimes {
+//                stacks 2
+//
+//                RandomPermanentStat -1
+//            }
+//        }
+//    }
+//}

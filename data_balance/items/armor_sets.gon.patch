@@ -1,34 +1,37 @@
-//Experimental Treatment pieces: Brittle; when one breaks, +2 to a random stat and -1 to a random stat permanently (net positive), like Happy Helmet's break effect
-ExperimentalMask {
-    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
-
-    passives {
-        Brittle 1
-        StatusOnBreak {
-            RandomPermanentStat 2
-            RandomPermanentStat -1
-        }
-    }
-}
-ExperimentalHat {
-    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
-
-    passives {
-        Brittle 1
-        StatusOnBreak {
-            RandomPermanentStat 2
-            RandomPermanentStat -1
-        }
-    }
-}
-ExperimentalNeck {
-    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
-
-    passives {
-        Brittle 1
-        StatusOnBreak {
-            RandomPermanentStat 2
-            RandomPermanentStat -1
-        }
-    }
-}
+//#TEST ExperimentalMask (new) - mine, commented out for testing
+////Experimental Treatment pieces: Brittle; when one breaks, +2 to a random stat and -1 to a random stat permanently (net positive), like Happy Helmet's break effect
+//ExperimentalMask {
+//    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
+//
+//    passives {
+//        Brittle 1
+//        StatusOnBreak {
+//            RandomPermanentStat 2
+//            RandomPermanentStat -1
+//        }
+//    }
+//}
+//#TEST ExperimentalHat (new) - mine, commented out for testing
+//ExperimentalHat {
+//    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
+//
+//    passives {
+//        Brittle 1
+//        StatusOnBreak {
+//            RandomPermanentStat 2
+//            RandomPermanentStat -1
+//        }
+//    }
+//}
+//#TEST ExperimentalNeck (new) - mine, commented out for testing
+//ExperimentalNeck {
+//    desc "ARMOR_FIXED_EXPERIMENTALPIECE_DESC"
+//
+//    passives {
+//        Brittle 1
+//        StatusOnBreak {
+//            RandomPermanentStat 2
+//            RandomPermanentStat -1
+//        }
+//    }
+//}

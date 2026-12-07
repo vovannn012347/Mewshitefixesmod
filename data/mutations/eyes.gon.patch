@@ -1,7 +1,8 @@
-eyes {
-    342 {
-        passives {
-            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-        }
-    }
-}
+//#TEST eyes (new) - mine, commented out for testing
+//eyes {
+//    342 {
+//        passives {
+//            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+//        }
+//    }
+//}

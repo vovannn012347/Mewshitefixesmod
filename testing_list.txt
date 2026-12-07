@@ -1,0 +1,292 @@
+Commented out for testing - 2026-12-07
+Active now: your initial version + Rainbow's Dynamic Music and Spawning Animations + your own later commits (Hunter tint, Spinnerette 0%).
+Every commented block starts with a line "//#TEST <name> (new|changed)". "changed" = your original is active right above it.
+To test a block: remove the active original above it (if any), then remove the leading // from the block lines.
+Text rows in combined.csv.append are left as they are (unused text does nothing).
+
+=== BUGFIX PART (data) ===
+1. Unga Bunga (Lord Bunga legible song) - 4 block(s)
+   data/abilities/special_enemy_abilities.gon.patch::UngaBungaAttach
+   data/abilities/special_enemy_abilities.gon.patch::UngaBungaLegible
+   data/characters/bosses.gon.patch::LordBunga
+   audio/music/music_info.gon.patch::iceage_legible
+
+2. Bruise on frozen / slowed units (+ Freeze/Slow tooltips) - 3 block(s)
+   data/characters/player_cat.gon.patch::PlayerCat
+   data/keyword_tooltips.gon.patch::Freeze
+   data/keyword_tooltips.gon.patch::Slow
+
+3. Mana regen for enemies (base_mana_regen 0 + mana_matters) - 132 block(s)
+   data/characters/bosses.gon.patch: 17 blocks
+   data/characters/cat_enemies.gon.patch: 56 blocks
+   data/characters/cat_minibosses.gon.patch: 11 blocks
+   data/characters/enemies.gon.patch: 17 blocks
+   data/characters/familiars.gon.patch: 6 blocks
+   data/characters/guillotina.gon.patch: 5 blocks
+   data/characters/kaijus.gon.patch: 6 blocks
+   data/characters/minibosses.gon.patch: 6 blocks
+   data/characters/rifthead.gon.patch: 1 blocks
+   data/characters/small_enemies.gon.patch: 2 blocks
+   data/characters/terminator.gon.patch: 1 blocks
+   data/characters/test_enemies.gon.patch: 1 blocks
+   data/characters/throbbing_king.gon.patch: 2 blocks
+   data/characters/world_event_specials.gon.patch: 1 blocks
+   data/characters/bosses.gon.patch::DustDevil (your original restored above it)
+   data/characters/bosses.gon.patch::Bumblefoot (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::HunterCat (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::ThiefCat (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::MedicCat (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::FighterCat (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::StacyMutant (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::WhiteRabbit (your original restored above it)
+   data/characters/cat_minibosses.gon.patch::Chupacabra (your original restored above it)
+   data/characters/enemies.gon.patch::TenTickles (your original restored above it)
+   data/characters/guillotina.gon.patch::Guillotina2Head (your original restored above it)
+   data/characters/guillotina.gon.patch::Guillotina3Body (your original restored above it)
+
+4. Absorbent elites per chapter + boss Absorbent - 17 block(s)
+   data/abilities/abilities.gon.patch::elite_AbsorbantAbility2
+   data/abilities/abilities.gon.patch::elite_AbsorbantAbility3
+   data/abilities/abilities.gon.patch::elite_AbsorbantAbility4
+   data/boss_elite_buffs.gon.patch::Absorbant
+   data/boss_elite_buffs.gon.patch::Absorbant2
+   data/boss_elite_buffs.gon.patch::Absorbant3
+   data/boss_elite_buffs.gon.patch::Absorbant4
+   data/elite_buffs.gon.patch::Absorbant (your original restored above it)
+   data/elite_buffs.gon.patch::Absorbant2
+   data/elite_buffs.gon.patch::Absorbant3
+   data/elite_buffs.gon.patch::Absorbant4
+   data/keyword_tooltips.gon.patch::EliteBuff_Absorbant2
+   data/keyword_tooltips.gon.patch::EliteBuff_Absorbant3
+   data/keyword_tooltips.gon.patch::EliteBuff_Absorbant4
+   data/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant2
+   data/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant3
+   data/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant4
+
+5. 0/0-health enemies get 1 health - 9 block(s)
+   data/characters/cat_enemies.gon.patch::SkeletonCat [also mana regen]
+   data/characters/cat_enemies.gon.patch::SkeletonCatCorpse
+   data/characters/cat_enemies.gon.patch::TallSkeletonCat [also mana regen]
+   data/characters/cat_enemies.gon.patch::TallSkeletonCatCorpse
+   data/characters/enemies.gon.patch::SkeletonShambler
+   data/characters/enemies.gon.patch::SkeletonShamblerCorpse
+   data/characters/enemies.gon.patch::SnakeyBones
+   data/characters/enemies.gon.patch::LoveBot
+   data/characters/enemies.gon.patch::SecurityBot
+
+6. Poison food (pickups) + Poison element on poisonous abilities/items/passives - 73 block(s)
+   data/abilities/butcher_abilities.gon.patch: 4 blocks
+   data/abilities/colorless_abilities.gon.patch: 2 blocks
+   data/abilities/disorder_abilities.gon.patch: 3 blocks
+   data/abilities/druid_abilities.gon.patch: 2 blocks
+   data/abilities/item_abilities.gon.patch: 6 blocks
+   data/abilities/necromancer_abilities.gon.patch: 1 blocks
+   data/abilities/special_enemy_abilities.gon.patch: 14 blocks
+   data/abilities/thief_abilities.gon.patch: 1 blocks
+   data/characters/cat_enemies.gon.patch: 1 blocks
+   data/characters/cat_minibosses.gon.patch: 1 blocks
+   data/characters/druid_friends.gon.patch: 1 blocks
+   data/characters/enemies.gon.patch: 2 blocks
+   data/characters/inanimate_objects.gon.patch: 1 blocks
+   data/characters/pickups.gon.patch: 16 blocks
+   data/elite_buffs.gon.patch: 1 blocks
+   data/item_setbonuses.gon.patch: 1 blocks
+   data/items/armor_sets.gon.patch: 1 blocks
+   data/items/cursed_items.gon.patch: 2 blocks
+   data/items/head_items.gon.patch: 1 blocks
+   data/items/parasites.gon.patch: 1 blocks
+   data/items/trinkets.gon.patch: 1 blocks
+   data/mutations/eyes.gon.patch: 1 blocks
+   data/mutations/mouth.gon.patch: 1 blocks
+   data/mutations/tail.gon.patch: 1 blocks
+   data/passives/colorless_passives.gon.patch: 1 blocks
+   data/passives/disorders.gon.patch: 3 blocks
+   data/passives/hunter_passives.gon.patch: 2 blocks
+   data/passives/thief_passives.gon.patch: 1 blocks
+   data/characters/cat_enemies.gon.patch::PoopCat [also mana regen]
+   data/characters/cat_minibosses.gon.patch::InfestedDuo [also mana regen]
+   data/items/armor_sets.gon.patch::ThiefTattoo (your original restored above it)
+   data/items/parasites.gon.patch::Tapeworm (your original restored above it)
+
+7. Burp 2 poison cloud - 2 block(s)
+   data/abilities/butcher_abilities.gon.patch::Burp2
+   data/abilities/butcher_abilities.gon.patch::Burp2_GasCloud
+
+8. Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze - 16 block(s)
+   data/abilities/abilities.gon.patch::Soulless_MarkAllEnemies
+   data/abilities/abilities.gon.patch::Feed_SteelLeech
+   data/abilities/butcher_abilities.gon.patch::Sharpen
+   data/abilities/necromancer_abilities.gon.patch::Feed
+   data/abilities/necromancer_abilities.gon.patch::Feed2
+   data/abilities/tinkerer_abilities.gon.patch::Electrolyze
+   data/abilities/tinkerer_abilities.gon.patch::Electrolyze_BuffCheck
+   data/abilities/tinkerer_abilities.gon.patch::Electrolyze_Discharge
+   data/abilities/tinkerer_abilities.gon.patch::Hone
+   data/characters/familiars.gon.patch::SteelLeech
+   data/passives/butcher_passives.gon.patch::Gurgitator
+   data/passives/disorders.gon.patch::Soulless
+   data/passives/hunter_passives.gon.patch::HawkEye
+   data/passives/monk_passives.gon.patch::Mixup
+   data/passives/thief_passives.gon.patch::AlphaStrike
+   data/passives/tinkerer_passives.gon.patch::Energizer
+
+9. Demoman 2 fixed description - 1 block(s)
+   data/passives/tinkerer_passives.gon.patch::DemoMan (your original restored above it)
+
+10. Spinnerette spiderlings follow her faction - 3 block(s)
+   data/abilities/special_enemy_abilities.gon.patch::QueenMinis.overwrite
+   data/abilities/special_enemy_abilities.gon.patch::SpiderQueen_RevengeSpawn
+   data/characters/bosses.gon.patch::SpiderQueen (your original restored above it) [also mana regen]
+
+11. Johnny washers follow his faction / washer count - 4 block(s)
+   data/abilities/special_enemy_abilities.gon.patch::JohnnyCryOne (your original restored above it)
+   data/abilities/special_enemy_abilities.gon.patch::JohnnyCryTwo (your original restored above it)
+   data/abilities/special_enemy_abilities.gon.patch::JohnnyCriesForWashers (your original restored above it)
+   data/abilities/special_enemy_abilities.gon.patch::JohnnyBoostsWashers (your original restored above it)
+
+12. Disease cure every round / Infestation at turn start - 6 block(s)
+   data/abilities/disorder_abilities.gon.patch::Infestation_SpawnMaggot
+   data/abilities/disorder_abilities.gon.patch::Infestation_SpawnFlea
+   data/passives/disorders.gon.patch::CommonCold
+   data/passives/disorders.gon.patch::Flu
+   data/passives/disorders.gon.patch::Ebola
+   data/passives/disorders.gon.patch::Infestation
+
+13. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s)
+   data/abilities/item_abilities.gon.patch::wp_AlienBlaster
+   data/abilities/item_abilities.gon.patch::wp_MegaAlienBlaster
+   data/abilities/item_abilities.gon.patch::wp_FuryArm
+   data/items/weapons.gon.patch::AlienBlaster
+   data/items/weapons.gon.patch::MegaAlienBlaster
+   data/items/weapons.gon.patch::RoboticArm
+
+14. Liquid Metal dodge/death animations - 1 block(s)
+   data/items/trinkets.gon.patch::LiquidMetal (your original restored above it)
+
+15. Tracy's special item rarity - 1 block(s)
+   data/item_pools/scaffolding.gon.patch::tracy_houseshop_bonusrare (your original restored above it)
+
+16. Joker Card single JokerCardUsed definition - 2 block(s)
+   data/items/consumables.gon.patch::JokerCardUsed (your original restored above it)
+   data/items/consumables.gon.patch::JokerCardUsed (your original restored above it)
+
+17. Cumulative Blast physical_spell - 1 block(s)
+   data/abilities/psychic_abilities.gon.patch::CumulativeBlast
+
+18. Grow Head grows the head - 1 block(s)
+   data/abilities/psychic_abilities.gon.patch::GrowHead
+
+19. Mind Control 2 extra turn fix - 1 block(s)
+   data/abilities/psychic_abilities.gon.patch::MindControl2
+
+20. Counterspell in the colorless pool - 1 block(s)
+   data/classes/classes.gon.patch::Colorless
+
+21. Protect the Weak 2 threshold 10 - 1 block(s)
+   data/passives/medic_passives.gon.patch::ProtectTheWeak
+
+22. Metronome / Smart Metronome (your originals restored; split halves commented) - 6 block(s)
+   data/abilities/colorless_abilities.gon.patch::Metronome (your original restored above it)
+   data/abilities/colorless_abilities.gon.patch::Metronome2 (your original restored above it)
+   data/abilities/jester_abilities.gon.patch::SmartMetronome (your original restored above it)
+   data_balance/abilities/colorless_abilities.gon.patch::Metronome
+   data_balance/abilities/colorless_abilities.gon.patch::Metronome2
+   data_balance/abilities/jester_abilities.gon.patch::SmartMetronome
+
+
+=== BALANCE PART (data_balance) ===
+23. Path of the <class> conjures a class spell - 26 block(s)
+   data_balance/abilities/colorless_abilities.gon.patch: 26 blocks
+
+24. Make a Wish hidden 5% permanent stat - 1 block(s)
+   data_balance/abilities/colorless_abilities.gon.patch::Donate
+
+25. Suck Stone mana only - 2 block(s)
+   data_balance/abilities/item_abilities.gon.patch::tk_SuckStone
+   data_balance/items/beanies_quest_items.gon.patch::MeStone_Fixed
+
+26. Soul Claw / Bloody Soul Claw constitution cap - 4 block(s)
+   data_balance/abilities/item_abilities.gon.patch::wp_SoulClaw
+   data_balance/abilities/item_abilities.gon.patch::wp_BloodySoulClaw
+   data_balance/items/weapons.gon.patch::SoulClaw
+   data_balance/items/weapons.gon.patch::BloodySoulClaw
+
+27. Experiment X + Experimental Treatment pieces - 4 block(s)
+   data_balance/abilities/consumable_item_abilities.gon.patch::cm_ExperimentX
+   data_balance/items/armor_sets.gon.patch::ExperimentalMask
+   data_balance/items/armor_sets.gon.patch::ExperimentalHat
+   data_balance/items/armor_sets.gon.patch::ExperimentalNeck
+
+28. Convert 2 boss capture - 1 block(s)
+   data_balance/abilities/medic_abilities.gon.patch::Convert2
+
+29. Animate Dead 1/2 rework - 2 block(s)
+   data_balance/abilities/necromancer_abilities.gon.patch::AnimateDead
+   data_balance/abilities/necromancer_abilities.gon.patch::AnimateDead2
+
+30. Mind Control 1/2 rework - 2 block(s)
+   data_balance/abilities/psychic_abilities.gon.patch::MindControl
+   data_balance/abilities/psychic_abilities.gon.patch::MindControl2
+
+31. Psychic Push (attack pool) - 2 block(s)
+   data_balance/abilities/psychic_abilities.gon.patch::PsychicPush
+   data_balance/classes/advanced_classes.gon.patch::Psychic
+
+32. Mage darts + mage passive pool - 7 block(s)
+   data_balance/abilities/basic_attacks.gon.patch::BasicMagicFire
+   data_balance/abilities/basic_attacks.gon.patch::BasicMagicIce
+   data_balance/abilities/basic_attacks.gon.patch::BasicMagicElectric
+   data_balance/abilities/basic_attacks.gon.patch::BasicMagicPoison
+   data_balance/abilities/basic_attacks.gon.patch::BasicMagicPiercing
+   data_balance/abilities/basic_attacks.gon.patch::BasicMagicEarth
+   data_balance/classes/classes.gon.patch::Mage
+
+33. Nightshade range/cost - 2 block(s)
+   data_balance/abilities/thief_abilities.gon.patch::Nightshade
+   data_balance/abilities/thief_abilities.gon.patch::Nightshade2
+
+34. Repair / Repair 2 - 2 block(s)
+   data_balance/abilities/tinkerer_abilities.gon.patch::Repair
+   data_balance/abilities/tinkerer_abilities.gon.patch::Repair2
+
+35. Fire / Ice / Lightning aspects + paws - 6 block(s)
+   data_balance/passives/mage_passives.gon.patch::FireArmor
+   data_balance/passives/mage_passives.gon.patch::IceArmor
+   data_balance/passives/mage_passives.gon.patch::LightningArmor
+   data_balance/passives/mage_passives.gon.patch::BurningPaws
+   data_balance/passives/mage_passives.gon.patch::IcePaws
+   data_balance/passives/mage_passives.gon.patch::LightningPaws
+
+36. Flaming / Static elites per chapter (+ tooltips) - 16 block(s)
+   data_balance/elite_buffs.gon.patch::Flaming
+   data_balance/elite_buffs.gon.patch::Static
+   data_balance/elite_buffs.gon.patch::Flaming2
+   data_balance/elite_buffs.gon.patch::Static2
+   data_balance/elite_buffs.gon.patch::Flaming3
+   data_balance/elite_buffs.gon.patch::Static3
+   data_balance/elite_buffs.gon.patch::Flaming4
+   data_balance/elite_buffs.gon.patch::Static4
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Flaming
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Static
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Flaming2
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Static2
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Flaming3
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Static3
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Flaming4
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Static4
+
+37. Rising Sun Bandana / Acute Stress Reaction thresholds - 3 block(s)
+   data_balance/items/head_items.gon.patch::RisingSunBandana
+   data_balance/passives/disorders.gon.patch::ASRFight
+   data_balance/passives/disorders.gon.patch::ASRFlight
+
+38. Borrowed Time extra turns - 1 block(s)
+   data_balance/passives/disorders.gon.patch::BorrowedTime
+
+39. Liquid Metal sets - 1 block(s)
+   data_balance/items/trinkets.gon.patch::LiquidMetal
+
+40. Tracy's food stocks - 2 block(s)
+   data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShop
+   data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShopSpecialDay
+

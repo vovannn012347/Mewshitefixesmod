@@ -178,41 +178,44 @@ ReaperStep2 {
     }
 }
 
-//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-ForbiddenFamine { //ForbiddenFamine2 inherits
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST ForbiddenFamine (new) - mine, commented out for testing
+////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+//ForbiddenFamine { //ForbiddenFamine2 inherits
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-//Soulless (BuffImmunity) can't take this buff: spawn an invulnerable Steel Leech instead
-Feed {
-    damage_instance {
-        effects {
-            ApplyToSource {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    ForceUseAbility Feed_SteelLeech
-                }
-            }
-        }
-    }
-}
+//#TEST Feed (new) - mine, commented out for testing
+////Soulless (BuffImmunity) can't take this buff: spawn an invulnerable Steel Leech instead
+//Feed {
+//    damage_instance {
+//        effects {
+//            ApplyToSource {
+//                Conditional_HasStatus {
+//                    status BuffImmunity
+//                    ForceUseAbility Feed_SteelLeech
+//                }
+//            }
+//        }
+//    }
+//}
 
-Feed2 {
-    damage_instance {
-        effects {
-            ApplyToSource {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    ForceUseAbility Feed_SteelLeech
-                }
-            }
-        }
-    }
-}
+//#TEST Feed2 (new) - mine, commented out for testing
+//Feed2 {
+//    damage_instance {
+//        effects {
+//            ApplyToSource {
+//                Conditional_HasStatus {
+//                    status BuffImmunity
+//                    ForceUseAbility Feed_SteelLeech
+//                }
+//            }
+//        }
+//    }
+//}
 
 AnimateDead {
     damage_instance {

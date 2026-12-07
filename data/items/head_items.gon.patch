@@ -3,11 +3,12 @@ BlessedHalo {
 	set [Cleric]
 }
 
-ToxicCanister {
-    passives {
-        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-    }
-}
+//#TEST ToxicCanister (new) - mine, commented out for testing
+//ToxicCanister {
+//    passives {
+//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+//    }
+//}
 
 Halo {
 	desc "ARMOR_FIXED_HALO_DESC"

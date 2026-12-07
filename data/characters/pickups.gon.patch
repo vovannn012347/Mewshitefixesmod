@@ -4,431 +4,447 @@
 //- TransformOnStatusThreshold { status Poison }: in case pickups can receive the Poison status itself (under test)
 //- PoisonFood / PoisonBait: vanilla typo TransformOnElementInfluencex (Holy) fixed, so Holy purifies them
 
-Food {
-    passives.overwrite {
-        HealthPickup {
-            stacks 4
-            frame_range [1 2]
-            stored_food_value 1
-        }
+//#TEST Food (new) - mine, commented out for testing
+//Food {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 4
+//            frame_range [1 2]
+//            stored_food_value 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedFood
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object PoisonFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object PoisonFood
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Fire
-            object CookedFood
-        }
+//#TEST BigFood (new) - mine, commented out for testing
+//BigFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 7
+//            frame_range [3 4]
+//            stored_food_value 2
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedBigFood
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object PoisonedBigFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object PoisonedBigFood
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Poison
-            object PoisonFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object PoisonFood
-        }
-    }
-}
+//#TEST BiggestFood (new) - mine, commented out for testing
+//BiggestFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 10
+//            frame_range [5 5]
+//            stored_food_value 3
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedBiggestFood
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object PoisonedBiggestFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object PoisonedBiggestFood
+//        }
+//    }
+//}
 
-BigFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 7
-            frame_range [3 4]
-            stored_food_value 2
-        }
+//#TEST PurifiedPoisonFood (new) - mine, commented out for testing
+//PurifiedPoisonFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 4
+//            frame_range [17 18]
+//            stored_food_value 1
+//        }
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedPurifiedPoisonFood
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object PoisonFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object PoisonFood
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Fire
-            object CookedBigFood
-        }
+//#TEST Bait (new) - mine, commented out for testing
+//Bait {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 1
+//            frame_range [8 8]
+//            anything_eats true
+//            stored_food_value 0
+//        }
+//        BaitAura {range 3}
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedBait
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object PoisonBait
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object PoisonBait
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Poison
-            object PoisonedBigFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object PoisonedBigFood
-        }
-    }
-}
+//#TEST CookedFood (new) - mine, commented out for testing
+//CookedFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 4
+//            frame_range [9 10]
+//            stored_food_value 2
+//        }
+//        StatusCollector {
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object CookedPoisonFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object CookedPoisonFood
+//        }
+//    }
+//}
 
-BiggestFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 10
-            frame_range [5 5]
-            stored_food_value 3
-        }
+//#TEST CookedBigFood (new) - mine, commented out for testing
+//CookedBigFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 7
+//            frame_range [11 12]
+//            stored_food_value 3
+//        }
+//        StatusCollector {
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object CookedPoisonedBigFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object CookedPoisonedBigFood
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Fire
-            object CookedBiggestFood
-        }
+//#TEST CookedBiggestFood (new) - mine, commented out for testing
+//CookedBiggestFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 10
+//            frame_range [13 13]
+//            stored_food_value 4
+//        }
+//        StatusCollector {
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object CookedPoisonedBiggestFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object CookedPoisonedBiggestFood
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Poison
-            object PoisonedBiggestFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object PoisonedBiggestFood
-        }
-    }
-}
+//#TEST CookedPurifiedPoisonFood (new) - mine, commented out for testing
+//CookedPurifiedPoisonFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 4
+//            frame_range [21 22]
+//            stored_food_value 2
+//        }
+//        StatusCollector {
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object CookedPoisonFood
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object CookedPoisonFood
+//        }
+//    }
+//}
 
-PurifiedPoisonFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 4
-            frame_range [17 18]
-            stored_food_value 1
-        }
-        TransformOnElementInfluence {
-            element Fire
-            object CookedPurifiedPoisonFood
-        }
+//#TEST CookedBait (new) - mine, commented out for testing
+//CookedBait {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 1
+//            frame_range [16 16]
+//            anything_eats true
+//            stored_food_value 0
+//        }
+//        BaitAura {range 3}
+//        StatusCollector {
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Poison
+//            object CookedPoisonBait
+//        }
+//        TransformOnStatusThreshold {
+//            status Poison
+//            threshold 1
+//            object CookedPoisonBait
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Poison
-            object PoisonFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object PoisonFood
-        }
-    }
-}
+//#TEST PoisonFood (new) - mine, commented out for testing
+//PoisonFood {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 0
+//            frame_range [6 7]
+//            stored_food_value 0
+//        }
+//
+//        StatusCollector {
+//            Poison 2
+//            Slow 2
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedPoisonFood
+//        }
+//        TransformOnElementInfluence {
+//            element Holy
+//            object PurifiedPoisonFood
+//        }
+//    }
+//}
 
-Bait {
-    passives.overwrite {
-        HealthPickup {
-            stacks 1
-            frame_range [8 8]
-            anything_eats true
-            stored_food_value 0
-        }
-        BaitAura {range 3}
-        TransformOnElementInfluence {
-            element Fire
-            object CookedBait
-        }
+//#TEST PoisonBait (new) - mine, commented out for testing
+//PoisonBait {
+//    passives.overwrite {
+//        HealthPickup {
+//            stacks 0
+//            frame_range [19 19]
+//            anything_eats true
+//            stored_food_value 0
+//        }
+//        BaitAura {range 3}
+//
+//        StatusCollector {
+//            Poison 2
+//            Slow 2
+//        }
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedPoisonBait
+//        }
+//        TransformOnElementInfluence {
+//            element Holy
+//            object Bait
+//        }
+//    }
+//}
 
-        TransformOnElementInfluence {
-            element Poison
-            object PoisonBait
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object PoisonBait
-        }
-    }
-}
+//#TEST PoisonedBigFood (new) - mine, commented out for testing
+////=== Poisoned big foods: same art as BigFood / BiggestFood, tinted green (red channel cut) ===
+////size-scaled poison; Fire cooks them into the cooked poisoned versions; Holy purifies back to the healthy version
+//PoisonedBigFood {
+//    variant_of FoodBase
+//
+//    graphics {
+//        name "PICKUP_POISONEDMEDIUMFOOD_NAME"
+//        tooltip "PICKUP_POISONEDMEDIUMFOOD_DESC"
+//        tint [.6 1 .6 1]
+//    }
+//    sound {
+//        alt_sounds [[HitGround Obj_FoodLand]]
+//    }
+//
+//    passives {
+//        HealthPickup {
+//            stacks 0
+//            frame_range [3 4]
+//            stored_food_value 0
+//        }
+//
+//        StatusCollector {
+//            Poison 3
+//            Slow 3
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedPoisonedBigFood
+//        }
+//        TransformOnElementInfluence {
+//            element Holy
+//            object BigFood
+//        }
+//    }
+//}
 
-CookedFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 4
-            frame_range [9 10]
-            stored_food_value 2
-        }
-        StatusCollector {
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Poison
-            object CookedPoisonFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object CookedPoisonFood
-        }
-    }
-}
-
-CookedBigFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 7
-            frame_range [11 12]
-            stored_food_value 3
-        }
-        StatusCollector {
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Poison
-            object CookedPoisonedBigFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object CookedPoisonedBigFood
-        }
-    }
-}
-
-CookedBiggestFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 10
-            frame_range [13 13]
-            stored_food_value 4
-        }
-        StatusCollector {
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Poison
-            object CookedPoisonedBiggestFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object CookedPoisonedBiggestFood
-        }
-    }
-}
-
-CookedPurifiedPoisonFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 4
-            frame_range [21 22]
-            stored_food_value 2
-        }
-        StatusCollector {
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Poison
-            object CookedPoisonFood
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object CookedPoisonFood
-        }
-    }
-}
-
-CookedBait {
-    passives.overwrite {
-        HealthPickup {
-            stacks 1
-            frame_range [16 16]
-            anything_eats true
-            stored_food_value 0
-        }
-        BaitAura {range 3}
-        StatusCollector {
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Poison
-            object CookedPoisonBait
-        }
-        TransformOnStatusThreshold {
-            status Poison
-            threshold 1
-            object CookedPoisonBait
-        }
-    }
-}
-
-PoisonFood {
-    passives.overwrite {
-        HealthPickup {
-            stacks 0
-            frame_range [6 7]
-            stored_food_value 0
-        }
-
-        StatusCollector {
-            Poison 2
-            Slow 2
-        }
-
-        TransformOnElementInfluence {
-            element Fire
-            object CookedPoisonFood
-        }
-        TransformOnElementInfluence {
-            element Holy
-            object PurifiedPoisonFood
-        }
-    }
-}
-
-PoisonBait {
-    passives.overwrite {
-        HealthPickup {
-            stacks 0
-            frame_range [19 19]
-            anything_eats true
-            stored_food_value 0
-        }
-        BaitAura {range 3}
-
-        StatusCollector {
-            Poison 2
-            Slow 2
-        }
-        TransformOnElementInfluence {
-            element Fire
-            object CookedPoisonBait
-        }
-        TransformOnElementInfluence {
-            element Holy
-            object Bait
-        }
-    }
-}
-
-//=== Poisoned big foods: same art as BigFood / BiggestFood, tinted green (red channel cut) ===
-//size-scaled poison; Fire cooks them into the cooked poisoned versions; Holy purifies back to the healthy version
-PoisonedBigFood {
-    variant_of FoodBase
-
-    graphics {
-        name "PICKUP_POISONEDMEDIUMFOOD_NAME"
-        tooltip "PICKUP_POISONEDMEDIUMFOOD_DESC"
-        tint [.6 1 .6 1]
-    }
-    sound {
-        alt_sounds [[HitGround Obj_FoodLand]]
-    }
-
-    passives {
-        HealthPickup {
-            stacks 0
-            frame_range [3 4]
-            stored_food_value 0
-        }
-
-        StatusCollector {
-            Poison 3
-            Slow 3
-        }
-
-        TransformOnElementInfluence {
-            element Fire
-            object CookedPoisonedBigFood
-        }
-        TransformOnElementInfluence {
-            element Holy
-            object BigFood
-        }
-    }
-}
-
-PoisonedBiggestFood {
-    variant_of FoodBase
-
-    graphics {
-        name "PICKUP_POISONEDBIGFOOD_NAME"
-        tooltip "PICKUP_POISONEDBIGFOOD_DESC"
-        tint [.6 1 .6 1]
-    }
-    sound {
-        alt_sounds [[HitGround Obj_FoodLand]]
-    }
-
-    passives {
-        HealthPickup {
-            stacks 0
-            frame_range [5 5]
-            stored_food_value 0
-        }
-
-        StatusCollector {
-            Poison 4
-            Slow 4
-        }
-
-        TransformOnElementInfluence {
-            element Fire
-            object CookedPoisonedBiggestFood
-        }
-        TransformOnElementInfluence {
-            element Holy
-            object BiggestFood
-        }
-    }
-}
+//#TEST PoisonedBiggestFood (new) - mine, commented out for testing
+//PoisonedBiggestFood {
+//    variant_of FoodBase
+//
+//    graphics {
+//        name "PICKUP_POISONEDBIGFOOD_NAME"
+//        tooltip "PICKUP_POISONEDBIGFOOD_DESC"
+//        tint [.6 1 .6 1]
+//    }
+//    sound {
+//        alt_sounds [[HitGround Obj_FoodLand]]
+//    }
+//
+//    passives {
+//        HealthPickup {
+//            stacks 0
+//            frame_range [5 5]
+//            stored_food_value 0
+//        }
+//
+//        StatusCollector {
+//            Poison 4
+//            Slow 4
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Fire
+//            object CookedPoisonedBiggestFood
+//        }
+//        TransformOnElementInfluence {
+//            element Holy
+//            object BiggestFood
+//        }
+//    }
+//}
 
 //=== Cooked poisoned big foods: cooked art (frames 11-12 / 13), same green tint, +1 Str like CookedPoisonFood; Holy -> the healthy cooked food ===
 
-CookedPoisonedBigFood {
-    variant_of FoodBase
+//#TEST CookedPoisonedBigFood (new) - mine, commented out for testing
+//CookedPoisonedBigFood {
+//    variant_of FoodBase
+//
+//    graphics {
+//        name "PICKUP_COOKEDPOISONEDMEDIUMFOOD_NAME"
+//        tooltip "PICKUP_COOKEDPOISONEDMEDIUMFOOD_DESC"
+//        tint [.6 1 .6 1]
+//    }
+//    sound {
+//        alt_sounds [[HitGround Obj_FoodLand]]
+//    }
+//
+//    passives {
+//        HealthPickup {
+//            stacks 0
+//            frame_range [11 12]
+//            stored_food_value 0
+//        }
+//
+//        StatusCollector {
+//            Poison 3
+//            Slow 3
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Holy
+//            object CookedBigFood
+//        }
+//    }
+//}
 
-    graphics {
-        name "PICKUP_COOKEDPOISONEDMEDIUMFOOD_NAME"
-        tooltip "PICKUP_COOKEDPOISONEDMEDIUMFOOD_DESC"
-        tint [.6 1 .6 1]
-    }
-    sound {
-        alt_sounds [[HitGround Obj_FoodLand]]
-    }
-
-    passives {
-        HealthPickup {
-            stacks 0
-            frame_range [11 12]
-            stored_food_value 0
-        }
-
-        StatusCollector {
-            Poison 3
-            Slow 3
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Holy
-            object CookedBigFood
-        }
-    }
-}
-
-CookedPoisonedBiggestFood {
-    variant_of FoodBase
-
-    graphics {
-        name "PICKUP_COOKEDPOISONEDBIGFOOD_NAME"
-        tooltip "PICKUP_COOKEDPOISONEDBIGFOOD_DESC"
-        tint [.6 1 .6 1]
-    }
-    sound {
-        alt_sounds [[HitGround Obj_FoodLand]]
-    }
-
-    passives {
-        HealthPickup {
-            stacks 0
-            frame_range [13 13]
-            stored_food_value 0
-        }
-
-        StatusCollector {
-            Poison 4
-            Slow 4
-            StrengthUp 1
-        }
-
-        TransformOnElementInfluence {
-            element Holy
-            object CookedBiggestFood
-        }
-    }
-}
+//#TEST CookedPoisonedBiggestFood (new) - mine, commented out for testing
+//CookedPoisonedBiggestFood {
+//    variant_of FoodBase
+//
+//    graphics {
+//        name "PICKUP_COOKEDPOISONEDBIGFOOD_NAME"
+//        tooltip "PICKUP_COOKEDPOISONEDBIGFOOD_DESC"
+//        tint [.6 1 .6 1]
+//    }
+//    sound {
+//        alt_sounds [[HitGround Obj_FoodLand]]
+//    }
+//
+//    passives {
+//        HealthPickup {
+//            stacks 0
+//            frame_range [13 13]
+//            stored_food_value 0
+//        }
+//
+//        StatusCollector {
+//            Poison 4
+//            Slow 4
+//            StrengthUp 1
+//        }
+//
+//        TransformOnElementInfluence {
+//            element Holy
+//            object CookedBiggestFood
+//        }
+//    }
+//}

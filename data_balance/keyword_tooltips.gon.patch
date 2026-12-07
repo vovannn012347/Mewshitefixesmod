@@ -1,37 +1,45 @@
-EliteBuff_Flaming {
-    tooltip "KEYWORD_ELITE_FLAMING_FIXED_DESC"
-}
+//#TEST EliteBuff_Flaming (new) - mine, commented out for testing
+//EliteBuff_Flaming {
+//    tooltip "KEYWORD_ELITE_FLAMING_FIXED_DESC"
+//}
 
-EliteBuff_Static {
-    tooltip "KEYWORD_ELITE_STATIC_FIXED_DESC"
-}
+//#TEST EliteBuff_Static (new) - mine, commented out for testing
+//EliteBuff_Static {
+//    tooltip "KEYWORD_ELITE_STATIC_FIXED_DESC"
+//}
 
-EliteBuff_Flaming2 {
-    name "KEYWORD_ELITE_FLAMING_NAME"
-    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
-}
+//#TEST EliteBuff_Flaming2 (new) - mine, commented out for testing
+//EliteBuff_Flaming2 {
+//    name "KEYWORD_ELITE_FLAMING_NAME"
+//    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+//}
 
-EliteBuff_Static2 {
-    name "KEYWORD_ELITE_STATIC_NAME"
-    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
-}
+//#TEST EliteBuff_Static2 (new) - mine, commented out for testing
+//EliteBuff_Static2 {
+//    name "KEYWORD_ELITE_STATIC_NAME"
+//    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+//}
 
-EliteBuff_Flaming3 {
-    name "KEYWORD_ELITE_FLAMING_NAME"
-    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
-}
+//#TEST EliteBuff_Flaming3 (new) - mine, commented out for testing
+//EliteBuff_Flaming3 {
+//    name "KEYWORD_ELITE_FLAMING_NAME"
+//    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+//}
 
-EliteBuff_Static3 {
-    name "KEYWORD_ELITE_STATIC_NAME"
-    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
-}
+//#TEST EliteBuff_Static3 (new) - mine, commented out for testing
+//EliteBuff_Static3 {
+//    name "KEYWORD_ELITE_STATIC_NAME"
+//    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+//}
 
-EliteBuff_Flaming4 {
-    name "KEYWORD_ELITE_FLAMING_NAME"
-    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
-}
+//#TEST EliteBuff_Flaming4 (new) - mine, commented out for testing
+//EliteBuff_Flaming4 {
+//    name "KEYWORD_ELITE_FLAMING_NAME"
+//    tooltip "KEYWORD_ELITE_FLAMING2_FIXED_DESC"
+//}
 
-EliteBuff_Static4 {
-    name "KEYWORD_ELITE_STATIC_NAME"
-    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
-}
+//#TEST EliteBuff_Static4 (new) - mine, commented out for testing
+//EliteBuff_Static4 {
+//    name "KEYWORD_ELITE_STATIC_NAME"
+//    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
+//}

@@ -11,17 +11,23 @@ EmptyHand {
 LiquidMetal {
 	
 	desc "ITEM_FIXED_LIQUIDMETAL_DESC"
-
-	passives {
-		//Terminator 2 liquid metal look: dodge and death animations
-		StatusOnBattleStart {
-			SetAnimationAlts {
-				dying liquidmetalDying
-				dodge liquidmetaldodge
-			}
-		}
-	}
+	set Cyborg
 }
+//#TEST LiquidMetal (changed) - mine, commented out for testing
+//LiquidMetal {
+//
+//	desc "ITEM_FIXED_LIQUIDMETAL_DESC"
+//
+//	passives {
+//		//Terminator 2 liquid metal look: dodge and death animations
+//		StatusOnBattleStart {
+//			SetAnimationAlts {
+//				dying liquidmetalDying
+//				dodge liquidmetaldodge
+//			}
+//		}
+//	}
+//}
 
 ChupacabraTongue {
     passives.overwrite {
@@ -31,11 +37,12 @@ ChupacabraTongue {
     }
 }
 
-BeeStinger {
-    passives {
-        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-    }
-}
+//#TEST BeeStinger (new) - mine, commented out for testing
+//BeeStinger {
+//    passives {
+//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+//    }
+//}
 
 TinyPebble {
 	desc "ITEM_FIXED_TINYPEBBLE_DESC"

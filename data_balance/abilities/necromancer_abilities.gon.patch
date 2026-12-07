@@ -1,67 +1,69 @@
-//Animate Dead: any body (ally or enemy), full HP, joins, Undead; captured if it was an enemy or an allied familiar
-//(player cats are uncapturable, so they just get raised)
-AnimateDead {
-    meta {
-        desc "ABILITY_FIXED_ETERNALSERVITUDE_DESC"
-    }
+//#TEST AnimateDead (new) - mine, commented out for testing
+////Animate Dead: any body (ally or enemy), full HP, joins, Undead; captured if it was an enemy or an allied familiar
+////(player cats are uncapturable, so they just get raised)
+//AnimateDead {
+//    meta {
+//        desc "ABILITY_FIXED_ETERNALSERVITUDE_DESC"
+//    }
+//
+//    target {
+//        aoe_restrictions.overwrite [must_have_corpse]
+//    }
+//
+//    damage_instance {
+//        elements [
+//            Shadow
+//        ]
+//        effects.overwrite {
+//            HealPercentMaxHP 100
+//            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
+//                CaptureFamiliar 1
+//            } Else {
+//                Conditional_Familiar {
+//                    CaptureFamiliar 1
+//                }
+//            }
+//            FactionConversion 1
+//            Temporary { //comes back Undead for the rest of the battle
+//                status Undead
+//                stacks 1
+//                turns 99
+//            }
+//        }
+//    }
+//}
 
-    target {
-        aoe_restrictions.overwrite [must_have_corpse]
-    }
-
-    damage_instance {
-        elements [
-            Shadow
-        ]
-        effects.overwrite {
-            HealPercentMaxHP 100
-            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
-                CaptureFamiliar 1
-            } Else {
-                Conditional_Familiar {
-                    CaptureFamiliar 1
-                }
-            }
-            FactionConversion 1
-            Temporary { //comes back Undead for the rest of the battle
-                status Undead
-                stacks 1
-                turns 99
-            }
-        }
-    }
-}
-
-//Animate Dead 2: as tier 1, plus the vanilla extra turn
-AnimateDead2 {
-    meta {
-        desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"
-    }
-
-    target {
-        aoe_restrictions.overwrite [must_have_corpse]
-    }
-
-    damage_instance {
-        elements [
-            Shadow
-        ]
-        effects.overwrite {
-            HealPercentMaxHP 100
-            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
-                CaptureFamiliar 1
-            } Else {
-                Conditional_Familiar {
-                    CaptureFamiliar 1
-                }
-            }
-            FactionConversion 1
-            Temporary { //comes back Undead for the rest of the battle
-                status Undead
-                stacks 1
-                turns 99
-            }
-            TakeExtraTurn 1 //vanilla tier 2 extra turn
-        }
-    }
-}
+//#TEST AnimateDead2 (new) - mine, commented out for testing
+////Animate Dead 2: as tier 1, plus the vanilla extra turn
+//AnimateDead2 {
+//    meta {
+//        desc "ABILITY_FIXED_ETERNALSERVITUDE2_DESC"
+//    }
+//
+//    target {
+//        aoe_restrictions.overwrite [must_have_corpse]
+//    }
+//
+//    damage_instance {
+//        elements [
+//            Shadow
+//        ]
+//        effects.overwrite {
+//            HealPercentMaxHP 100
+//            Conditional_Enemy { //captured: enemies; allied bodies only if they were familiars (checked before the conversion)
+//                CaptureFamiliar 1
+//            } Else {
+//                Conditional_Familiar {
+//                    CaptureFamiliar 1
+//                }
+//            }
+//            FactionConversion 1
+//            Temporary { //comes back Undead for the rest of the battle
+//                status Undead
+//                stacks 1
+//                turns 99
+//            }
+//            TakeExtraTurn 1 //vanilla tier 2 extra turn
+//        }
+//    }
+//}

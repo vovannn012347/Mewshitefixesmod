@@ -45,7 +45,7 @@ JohnnyCryOne {
     }
 	
     bonus_passives {
-        XIsLivingAlliesWithTag washer //count only washers on Johnny's side
+        XIsLivingCharactersWithTag washer
     }
 
     damage_instance {
@@ -59,6 +59,34 @@ JohnnyCryOne {
         }
     }
 }
+//#TEST JohnnyCryOne (changed) - mine, commented out for testing
+//JohnnyCryOne {
+//    template self_buff
+//
+//    graphics {
+//		dont_visualize_ai true
+//        animation cry1
+//    }
+//
+//    target {
+//        X_is custom
+//    }
+//
+//    bonus_passives {
+//        XIsLivingAlliesWithTag washer //count only washers on Johnny's side
+//    }
+//
+//    damage_instance {
+//        effects.overwrite {
+//			Conditional_FormulaIsPositive {
+//				formula 3-X
+//				ImmediateUseAbility JohnnyCriesForWashers
+//			} Else {
+//				ImmediateUseAbility JohnnyBoostsWashers
+//			}
+//        }
+//    }
+//}
 JohnnyCryTwo {
     template self_buff
 
@@ -72,29 +100,61 @@ JohnnyCryTwo {
     }
 	
     bonus_passives {
-        XIsLivingAlliesWithTag washer //count only washers on Johnny's side
+        XIsLivingCharactersWithTag washer
     }
 
     damage_instance {
-        effects.overwrite { //decide on the washer count BEFORE spawning (X may be re-counted after the first spawn)
-			Conditional_FormulaIsPositive { //0-1 washers alive: room for 2
-				formula 2-X
+        effects.overwrite {
+			Conditional_FormulaIsPositive {
+				formula 3-X
 				ImmediateUseAbility JohnnyCriesForWashers
-				Conditional_FormulaIsPositive { //always true, only a wrapper so the second spawn can sit here
-					formula 1
+				Conditional_FormulaIsPositive {
+					formula 2-X
 					ImmediateUseAbility JohnnyCriesForWashers
 				}
 			} Else {
-				Conditional_FormulaIsPositive { //2 washers alive: room for 1
-					formula 3-X
-					ImmediateUseAbility JohnnyCriesForWashers
-				} Else {
-					ImmediateUseAbility JohnnyBoostsWashers
-				}
+				ImmediateUseAbility JohnnyBoostsWashers
 			}
         }
     }
 }
+//#TEST JohnnyCryTwo (changed) - mine, commented out for testing
+//JohnnyCryTwo {
+//    template self_buff
+//
+//    graphics {
+//		dont_visualize_ai true
+//        animation cry2
+//    }
+//
+//    target {
+//        X_is custom
+//    }
+//
+//    bonus_passives {
+//        XIsLivingAlliesWithTag washer //count only washers on Johnny's side
+//    }
+//
+//    damage_instance {
+//        effects.overwrite { //decide on the washer count BEFORE spawning (X may be re-counted after the first spawn)
+//			Conditional_FormulaIsPositive { //0-1 washers alive: room for 2
+//				formula 2-X
+//				ImmediateUseAbility JohnnyCriesForWashers
+//				Conditional_FormulaIsPositive { //always true, only a wrapper so the second spawn can sit here
+//					formula 1
+//					ImmediateUseAbility JohnnyCriesForWashers
+//				}
+//			} Else {
+//				Conditional_FormulaIsPositive { //2 washers alive: room for 1
+//					formula 3-X
+//					ImmediateUseAbility JohnnyCriesForWashers
+//				} Else {
+//					ImmediateUseAbility JohnnyBoostsWashers
+//				}
+//			}
+//        }
+//    }
+//}
 
 JohnnyCriesForWashers {
     template spawn
@@ -127,13 +187,51 @@ JohnnyCriesForWashers {
 
     spawn {
         object CultistWasher
-        faction self //washers join whoever controls Johnny
     }
 
     damage_instance {
         damage 5
     }
 }
+//#TEST JohnnyCriesForWashers (changed) - mine, commented out for testing
+//JohnnyCriesForWashers {
+//    template spawn
+//
+//    meta {
+//    }
+//
+//    tags [summon]
+//
+//    graphics {
+//        fall_from_sky true
+//        bounce_on_hit true
+//    }
+//
+//    cost {
+//        infcantrip true
+//        mana 0
+//    }
+//
+//    target {
+//        range_mode map_edges
+//        target_mode random_tile
+//        max_aoe 0
+//
+//        range_excludes_blocking true
+//        restrictions [must_be_moveable]
+//        aoe_restrictions none
+//        aoe_excludes_self true
+//    }
+//
+//    spawn {
+//        object CultistWasher
+//        faction self //washers join whoever controls Johnny
+//    }
+//
+//    damage_instance {
+//        damage 5
+//    }
+//}
 
 JohnnyBoostsWashers {
     template spell
@@ -153,7 +251,7 @@ JohnnyBoostsWashers {
 		max_targets 2
 
         aoe_excludes_self true
-        aoe_restrictions [must_have_tag allies_only] //boost only Johnny's own cultists
+        aoe_restrictions must_have_tag
         target_requires_tag cultist
     }
 
@@ -166,151 +264,194 @@ JohnnyBoostsWashers {
         }
     }
 }
+//#TEST JohnnyBoostsWashers (changed) - mine, commented out for testing
+//JohnnyBoostsWashers {
+//    template spell
+//
+//    meta { }
+//
+//    cost {
+//        infcantrip true
+//        mana 0
+//    }
+//
+//    target {
+//        target_mode none
+//        min_range 1
+//        max_range 20
+//        max_aoe 0
+//		max_targets 2
+//
+//        aoe_excludes_self true
+//        aoe_restrictions [must_have_tag allies_only] //boost only Johnny's own cultists
+//        target_requires_tag cultist
+//    }
+//
+//    damage_instance {
+//        damage 0
+//        type status_spell
+//
+//        effects {
+//            TakeExtraTurn 1
+//        }
+//    }
+//}
 
 
-//=== Spinnerette: spiderlings are real spawns now, so they take the caster's faction ===
-QueenMinis.overwrite {
-    template spawn
+//#TEST QueenMinis.overwrite (new) - mine, commented out for testing
+////=== Spinnerette: spiderlings are real spawns now, so they take the caster's faction ===
+//QueenMinis.overwrite {
+//    template spawn
+//
+//    meta {
+//        name "EABILITY_SPAWNSPIDERLING_NAME"
+//    }
+//
+//    tags [summon]
+//
+//    graphics {
+//        projectile BabySpider
+//        use_rotation false
+//        animation web
+//        lob true
+//    }
+//
+//    target {
+//        target_mode tile
+//        min_range 1
+//        max_range 3
+//
+//        max_aoe 0
+//        max_targets 2
+//        multihit 2
+//        stagger_multihit_targets true
+//
+//        range_excludes_blocking true
+//        aoe_restrictions [exclude_blocking]
+//    }
+//
+//    spawn {
+//        object TinySpider
+//        faction self
+//    }
+//
+//    damage_instance {
+//        ai_base_score 10
+//        custom_additional_ai_weight tile_close_to_enemy
+//    }
+//}
 
-    meta {
-        name "EABILITY_SPAWNSPIDERLING_NAME"
-    }
+//#TEST SpiderQueen_RevengeSpawn (new) - mine, commented out for testing
+////revenge-only: fired by SpiderQueen's StatusOnTookDamage (every hit), not used by her AI patterns
+//SpiderQueen_RevengeSpawn {
+//    template spawn
+//
+//    tags [summon]
+//
+//    graphics {
+//        animation none
+//    }
+//
+//    cost {
+//        infcantrip true
+//        mana 0
+//    }
+//
+//    target {
+//        target_mode random_tile
+//        min_range 1
+//        max_range 2
+//        max_aoe 0
+//        aoe_restrictions [exclude_blocking]
+//    }
+//
+//    spawn {
+//        object TinySpider
+//        faction self
+//    }
+//}
 
-    tags [summon]
+//#TEST AlienBeastPuke (new) - mine, commented out for testing
+////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+//AlienBeastPuke {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    graphics {
-        projectile BabySpider
-        use_rotation false
-        animation web
-        lob true
-    }
+//#TEST AlienBeastGoop (new) - mine, commented out for testing
+//AlienBeastGoop {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    target {
-        target_mode tile
-        min_range 1
-        max_range 3
+//#TEST ChubsGoop (new) - mine, commented out for testing
+//ChubsGoop {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-        max_aoe 0
-        max_targets 2
-        multihit 2
-        stagger_multihit_targets true
+//#TEST NubsGoop (new) - mine, commented out for testing
+//NubsGoop {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-        range_excludes_blocking true
-        aoe_restrictions [exclude_blocking]
-    }
+//#TEST TrampyDump (new) - mine, commented out for testing
+//TrampyDump {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    spawn {
-        object TinySpider
-        faction self
-    }
+//#TEST SpewerBarf_Normal (new) - mine, commented out for testing
+//SpewerBarf_Normal {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    damage_instance {
-        ai_base_score 10
-        custom_additional_ai_weight tile_close_to_enemy
-    }
-}
+//#TEST SpewerLobbed_Normal (new) - mine, commented out for testing
+//SpewerLobbed_Normal {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-//revenge-only: fired by SpiderQueen's StatusOnTookDamage (every hit), not used by her AI patterns
-SpiderQueen_RevengeSpawn {
-    template spawn
+//#TEST ManglerJab (new) - mine, commented out for testing
+//ManglerJab {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    tags [summon]
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    target {
-        target_mode random_tile
-        min_range 1
-        max_range 2
-        max_aoe 0
-        aoe_restrictions [exclude_blocking]
-    }
-
-    spawn {
-        object TinySpider
-        faction self
-    }
-}
-
-//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-AlienBeastPuke {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-AlienBeastGoop {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-ChubsGoop {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-NubsGoop {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-TrampyDump {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-SpewerBarf_Normal {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-SpewerLobbed_Normal {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-ManglerJab {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-THC_PoisonSwat {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST THC_PoisonSwat (new) - mine, commented out for testing
+//THC_PoisonSwat {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
 ManglerEnrage {
     template self_buff
@@ -398,159 +539,166 @@ HitlerHeadTransform {
 	}
 }
 
-//unga bunga: cast by Lord Bunga at battle start on his enemies (the cats); a captured Lord Bunga (familiar) attaches nothing
-UngaBungaAttach {
-    template targeted_status
+//#TEST UngaBungaAttach (new) - mine, commented out for testing
+////unga bunga: cast by Lord Bunga at battle start on his enemies (the cats); a captured Lord Bunga (familiar) attaches nothing
+//UngaBungaAttach {
+//    template targeted_status
+//
+//    graphics {
+//        animation none
+//    }
+//
+//    cost {
+//        mana 0
+//    }
+//
+//    target {
+//        aoe_mode all
+//        target_mode none
+//        aoe_restrictions enemies_only
+//    }
+//
+//    damage_instance {
+//        effects {
+//            Conditional_SourceHasStatus {
+//                status CaptureFamiliar
+//            } Else {
+//                ApplyPassives {
+//                    StatusEachTurnBegin {
+//                        UseAbility UngaBungaLegible
+//                    }
+//                }
+//            }
+//        }
+//    }
+//}
 
-    graphics {
-        animation none
-    }
+//#TEST UngaBungaLegible (new) - mine, commented out for testing
+////unga bunga listener: at its turn start, a cat with 0 or less intelligence switches the music to iceage_legible
+////(radio edit Mom I Really Hate You on the boss layer), once per battle
+//UngaBungaLegible {
+//    template self_buff
+//
+//    graphics {
+//        animation none
+//    }
+//
+//    cost {
+//        act_points 0
+//        move_points 0
+//    }
+//
+//    self_damage {
+//        effects {
+//            Conditional_FormulaIsPositive {
+//                formula "1-int"
+//                Conditional_OncePerBattle {
+//                    key ungabungalegible
+//                    SwitchMusic {
+//                        new_music iceage_legible
+//                        new_layer boss
+//                    }
+//                }
+//            }
+//        }
+//    }
+//}
 
-    cost {
-        mana 0
-    }
+//#TEST HemPoisonSpray (new) - mine, commented out for testing
+////=== Poison element on enemy poison attacks (poisons food on the tiles) ===
+////Hemlock: a poison spray on the target area right before its shot (attack = spray, the shot is chained)
+//HemPoisonSpray {
+//    template lobbed_attack
+//    chain_ability HemShot
+//
+//    graphics {
+//        animation shoot
+//        dont_orient true
+//        projectile Poisonball
+//    }
+//
+//    target {
+//        min_range 1
+//        max_range 3
+//        max_aoe 1
+//        restrictions [must_have_enemy must_have_living_character]
+//    }
+//
+//    damage_instance {
+//        damage 0
+//
+//        effects {
+//            VisualFXTile PoisonPoof
+//        }
+//
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    target {
-        aoe_mode all
-        target_mode none
-        aoe_restrictions enemies_only
-    }
+//#TEST PoisonShot (new) - mine, commented out for testing
+////Mangy / Mummified Mangy: the poison shot becomes an area shot (like the Hunter's Bomb Shot), poison damage type
+//PoisonShot {
+//    target {
+//        max_aoe 1
+//    }
+//
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    damage_instance {
-        effects {
-            Conditional_SourceHasStatus {
-                status CaptureFamiliar
-            } Else {
-                ApplyPassives {
-                    StatusEachTurnBegin {
-                        UseAbility UngaBungaLegible
-                    }
-                }
-            }
-        }
-    }
-}
+//#TEST PoopCatSpawnPoison (new) - mine, commented out for testing
+////Poop Cat: a poison burst around itself when it spawns in
+//PoopCatSpawnPoison {
+//    template spell
+//
+//    graphics {
+//        animation none
+//        particle none
+//    }
+//
+//    target {
+//        target_mode none
+//        aoe_mode standard
+//        min_range 0
+//        max_range 0
+//        min_aoe 0
+//        max_aoe 1
+//    }
+//
+//    damage_instance {
+//        damage 0
+//
+//        effects {
+//            VisualFXTile PoisonPoof
+//        }
+//
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-//unga bunga listener: at its turn start, a cat with 0 or less intelligence switches the music to iceage_legible
-//(radio edit Mom I Really Hate You on the boss layer), once per battle
-UngaBungaLegible {
-    template self_buff
+//#TEST GasBlast (new) - mine, commented out for testing
+////Gassy: poison fart
+//GasBlast {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    graphics {
-        animation none
-    }
-
-    cost {
-        act_points 0
-        move_points 0
-    }
-
-    self_damage {
-        effects {
-            Conditional_FormulaIsPositive {
-                formula "1-int"
-                Conditional_OncePerBattle {
-                    key ungabungalegible
-                    SwitchMusic {
-                        new_music iceage_legible
-                        new_layer boss
-                    }
-                }
-            }
-        }
-    }
-}
-
-//=== Poison element on enemy poison attacks (poisons food on the tiles) ===
-//Hemlock: a poison spray on the target area right before its shot (attack = spray, the shot is chained)
-HemPoisonSpray {
-    template lobbed_attack
-    chain_ability HemShot
-
-    graphics {
-        animation shoot
-        dont_orient true
-        projectile Poisonball
-    }
-
-    target {
-        min_range 1
-        max_range 3
-        max_aoe 1
-        restrictions [must_have_enemy must_have_living_character]
-    }
-
-    damage_instance {
-        damage 0
-
-        effects {
-            VisualFXTile PoisonPoof
-        }
-
-        elements [
-            Poison
-        ]
-    }
-}
-
-//Mangy / Mummified Mangy: the poison shot becomes an area shot (like the Hunter's Bomb Shot), poison damage type
-PoisonShot {
-    target {
-        max_aoe 1
-    }
-
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-//Poop Cat: a poison burst around itself when it spawns in
-PoopCatSpawnPoison {
-    template spell
-
-    graphics {
-        animation none
-        particle none
-    }
-
-    target {
-        target_mode none
-        aoe_mode standard
-        min_range 0
-        max_range 0
-        min_aoe 0
-        max_aoe 1
-    }
-
-    damage_instance {
-        damage 0
-
-        effects {
-            VisualFXTile PoisonPoof
-        }
-
-        elements [
-            Poison
-        ]
-    }
-}
-
-//Gassy: poison fart
-GasBlast {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-//Bloated Corpse: poison element on its explosion (fart)
-BloatyExplodey {
-    damage_instance {
-        elements.append [
-            Poison
-        ]
-    }
-}
+//#TEST BloatyExplodey (new) - mine, commented out for testing
+////Bloated Corpse: poison element on its explosion (fart)
+//BloatyExplodey {
+//    damage_instance {
+//        elements.append [
+//            Poison
+//        ]
+//    }
+//}

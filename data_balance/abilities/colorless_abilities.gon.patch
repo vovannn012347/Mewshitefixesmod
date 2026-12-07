@@ -1,804 +1,833 @@
-//Make a Wish: vanilla cost and text; hidden 5% chance of a random permanent stat point for the caster (not in the description)
-Donate {
-    self_damage {
-        effects {
-            Conditional_RandomChance {
-                odds 5%
-                RandomPermanentStat 1
-            }
-        }
-    }
-}
-
-//=== Path of the <class>: no longer a permanent transformation - conjures a random (tier 2: upgraded) spell of that class
-//into the bonus spell slot (slot 5), like Path of the Void. The class-specific condition/price stays. Cost 3 mana (tier 2: 2), Jester conjures from any class.
-PathOfTheMage.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEMAGE_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEMAGE_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-    
-    graphics {
-		animation floatingmagic
-    }
-
-    cost {
-        cantrip true
-        mana 3
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility Mage
-        }
-    }
-}
-
-PathOfTheMage2.overwrite {
-    variant_of PathOfTheMage
-    
-    meta {
-        desc "ABILITY_FIXED_PATHOFTHEMAGE2_DESC"
-    }
-
-    cost {
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Mage
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheHunter.overwrite {
-    template lobbed_attack
-    
-    meta {
-        name "ABILITY_PATHOFTHEHUNTER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEHUNTER_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-		animation throwArrow
-		projectile ArrowProjectile
-    }
-
-    cost {
-        infcantrip true
-        mana 3
-    }
-
-    target {
-        min_range 3
-        max_range 5+bonus_range
-    }
-
-    damage_instance {
-        damage 1
-
-        effects {
-            Conditional_Enemy {
-                ApplyToSourceOnKill {
-                    ConjureBonusAbility Hunter
-                }
-            }
-        }
-    }
-}
-
-PathOfTheHunter2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEHUNTER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEHUNTER2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Hunter
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheThief.overwrite {
-    template straightshot_attack
-    
-    meta {
-        name "ABILITY_PATHOFTHETHIEF_NAME"
-        desc "ABILITY_FIXED_PATHOFTHETHIEF_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-        animation throwobject
-    }
-
-    cost {
-        infcantrip true
-        mana 3
-    }
-
-    target {
-        max_aoe 3+bonus_range
-    }
-
-    damage_instance {
-        damage 1
-
-        effects {
-            ApplyStatusIfCrit {
-                ApplyToSource {
-                    ConjureBonusAbility Thief
-                }
-            }
-        }
-    }
-}
-
-PathOfTheThief2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHETHIEF_NAME"
-        desc "ABILITY_FIXED_PATHOFTHETHIEF2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Thief
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheFighter.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEFIGHTER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEFIGHTER_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-		animation angry
-    }
-
-    cost {
-        cantrip true
-        mana 3
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility Fighter
-            IntelligenceUp -int
-        }
-    }
-}
-
-PathOfTheFighter2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEFIGHTER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEFIGHTER2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-        animation angry
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Fighter
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheTank.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHETANK_NAME"
-        desc "ABILITY_FIXED_PATHOFTHETANK_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 3
-        cant_cast X-5
-    }
-
-    target {
-        X_is current_health
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility Tank
-        }
-    }
-}
-
-PathOfTheTank2.overwrite {
-    variant_of PathOfTheTank
-    
-    meta {
-        desc "ABILITY_FIXED_PATHOFTHETANK2_DESC"
-    }
-
-    cost {
-        mana 2
-        cant_cast false
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Tank
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheCleric.overwrite {
-    template targeted_status
-    
-    meta {
-        name "ABILITY_PATHOFTHECLERIC_NAME"
-        desc "ABILITY_FIXED_PATHOFTHECLERIC_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-        animation pray
-    }
-
-    cost {
-        cantrip true
-        mana 3
-    }
-
-    target {
-        max_range 1
-        restrictions must_have_enemy
-    }
-
-    damage_instance {
-        effects {
-            Revive 100%
-            AllStatsUp 1
-            FullHeal 1
-            ApplyToSource {
-                ConjureBonusAbility Medic
-            }
-        }
-    }
-}
-
-PathOfTheCleric2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHECLERIC_NAME"
-        desc "ABILITY_FIXED_PATHOFTHECLERIC2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Medic
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheButcher.overwrite {
-    template targeted_status
-    
-    meta {
-        name "ABILITY_PATHOFTHEBUTCHER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEBUTCHER_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-        animation attack
-    }
-
-    cost {
-        cantrip true
-        mana 3
-    }
-
-    target {
-        max_range 1
-
-        restrictions must_have_tag
-        target_requires_tag food
-    }
-
-    damage_instance {
-        damage 0
-        type status_spell
-
-        effects {
-            CollectsPickups 1
-            CanApplyToInanimate {
-                ApplyToSource {
-                    ConjureBonusAbility Butcher
-                }
-            }
-        }
-    }
-}
-
-PathOfTheButcher2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEBUTCHER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEBUTCHER2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Butcher
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfThePsychic.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEPSYCHIC_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEPSYCHIC_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-		animation psyAttack1
-    }
-
-    cost {
-        cantrip true
-        mana 3
-        cant_cast 1-X
-    }
-
-    target {
-        X_is is_at_max_mana
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility Psychic
-        }
-    }
-}
-
-PathOfThePsychic2.overwrite {
-    variant_of PathOfThePsychic
-    
-    meta {
-        desc "ABILITY_FIXED_PATHOFTHEPSYCHIC2_DESC"
-    }
-
-    cost {
-        mana 2
-        cant_cast false
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Psychic
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheTinkerer.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHETINKERER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHETINKERER_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-
-    }
-    
-    cost {
-        cantrip true
-        mana 3
-        requires_destructible_weapon true
-    }
-    
-    damage_instance {
-        effects {
-            DestroyWeapon 1
-            ConjureBonusAbility Tinkerer
-        }
-    }
-}
-
-PathOfTheTinkerer2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHETINKERER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHETINKERER2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Tinkerer
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheMonk.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEMONK_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEMONK_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-		animation meditate
-    }
-
-    cost {
-        cantrip true
-        mana 3
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility Monk
-            AllStatsUp -1
-        }
-    }
-}
-
-PathOfTheMonk2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEMONK_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEMONK2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Monk
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheDruid.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEDRUID_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEDRUID_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable, musical]
-
-    graphics {
-        animation sing1
-    }
-
-    cost {
-        cantrip true
-        mana 3
-    }
-
-    target {
-        restrictions [must_have_element]
-        target_requires_element [grass]
-    }
-
-    damage_instance {
-        layer all
-        effects {
-            ConjureBonusAbility Druid
-            FlowersOnHit 1
-        }
-    }
-}
-
-PathOfTheDruid2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEDRUID_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEDRUID2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Druid
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheNecromancer.overwrite {
-    template melee_attack
-    
-    meta {
-        name "ABILITY_PATHOFTHENECROMANCER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHENECROMANCER_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    cost {
-        cantrip true
-        mana 3
-    }
-
-    target {
-        aoe_restrictions must_have_destructible_corpse
-        restrictions aoe_must_exist
-    }
-
-    damage_instance {
-        damage 0
-        incidentally_collects_pickups false
-
-        effects {
-            VaporizeCorpse 1
-            ApplyToSource {
-                ConjureBonusAbility Necromancer
-            }
-        }
-    }
-}
-
-PathOfTheNecromancer2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHENECROMANCER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHENECROMANCER2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    graphics {
-    }
-
-    cost {
-        cantrip true
-        mana 2
-    }
-    
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability Necromancer
-                upgraded true
-            }
-        }
-    }
-}
-
-PathOfTheJester.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEJESTER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEJESTER_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    cost {
-        cantrip true
-        mana 3
-    }
-
-    damage_instance {
-        effects {
-            ConjureBonusAbility random
-            RandomStatUp 10
-            RandomStatUp -5
-        }
-    }
-}
-
-PathOfTheJester2.overwrite {
-    template self_buff
-    
-    meta {
-        name "ABILITY_PATHOFTHEJESTER_NAME"
-        desc "ABILITY_FIXED_PATHOFTHEJESTER2_DESC"
-        class Colorless
-    }
-
-    tags [noncopyable]
-
-    cost {
-        cantrip true
-        mana 2
-    }
-
-    damage_instance {
-        effects {
-            ConjureBonusAbility {
-                ability random
-                upgraded true
-            }
-            RandomStatUp 10
-        }
-    }
-}
-
-Metronome {
-    cost {
-		manacost_cant_be_zero false
-        mana 3
-    }
-}
-
-Metronome2 {
-    cost {
-		manacost_cant_be_zero false
-        mana 3
-    }
-}
+//#TEST Donate (new) - mine, commented out for testing
+////Make a Wish: vanilla cost and text; hidden 5% chance of a random permanent stat point for the caster (not in the description)
+//Donate {
+//    self_damage {
+//        effects {
+//            Conditional_RandomChance {
+//                odds 5%
+//                RandomPermanentStat 1
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheMage.overwrite (new) - mine, commented out for testing
+////=== Path of the <class>: no longer a permanent transformation - conjures a random (tier 2: upgraded) spell of that class
+////into the bonus spell slot (slot 5), like Path of the Void. The class-specific condition/price stays. Cost 3 mana (tier 2: 2), Jester conjures from any class.
+//PathOfTheMage.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEMAGE_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEMAGE_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//		animation floatingmagic
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility Mage
+//        }
+//    }
+//}
+
+//#TEST PathOfTheMage2.overwrite (new) - mine, commented out for testing
+//PathOfTheMage2.overwrite {
+//    variant_of PathOfTheMage
+//
+//    meta {
+//        desc "ABILITY_FIXED_PATHOFTHEMAGE2_DESC"
+//    }
+//
+//    cost {
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Mage
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheHunter.overwrite (new) - mine, commented out for testing
+//PathOfTheHunter.overwrite {
+//    template lobbed_attack
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEHUNTER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEHUNTER_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//		animation throwArrow
+//		projectile ArrowProjectile
+//    }
+//
+//    cost {
+//        infcantrip true
+//        mana 3
+//    }
+//
+//    target {
+//        min_range 3
+//        max_range 5+bonus_range
+//    }
+//
+//    damage_instance {
+//        damage 1
+//
+//        effects {
+//            Conditional_Enemy {
+//                ApplyToSourceOnKill {
+//                    ConjureBonusAbility Hunter
+//                }
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheHunter2.overwrite (new) - mine, commented out for testing
+//PathOfTheHunter2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEHUNTER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEHUNTER2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Hunter
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheThief.overwrite (new) - mine, commented out for testing
+//PathOfTheThief.overwrite {
+//    template straightshot_attack
+//
+//    meta {
+//        name "ABILITY_PATHOFTHETHIEF_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHETHIEF_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//        animation throwobject
+//    }
+//
+//    cost {
+//        infcantrip true
+//        mana 3
+//    }
+//
+//    target {
+//        max_aoe 3+bonus_range
+//    }
+//
+//    damage_instance {
+//        damage 1
+//
+//        effects {
+//            ApplyStatusIfCrit {
+//                ApplyToSource {
+//                    ConjureBonusAbility Thief
+//                }
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheThief2.overwrite (new) - mine, commented out for testing
+//PathOfTheThief2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHETHIEF_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHETHIEF2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Thief
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheFighter.overwrite (new) - mine, commented out for testing
+//PathOfTheFighter.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEFIGHTER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEFIGHTER_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//		animation angry
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility Fighter
+//            IntelligenceUp -int
+//        }
+//    }
+//}
+
+//#TEST PathOfTheFighter2.overwrite (new) - mine, commented out for testing
+//PathOfTheFighter2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEFIGHTER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEFIGHTER2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//        animation angry
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Fighter
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheTank.overwrite (new) - mine, commented out for testing
+//PathOfTheTank.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHETANK_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHETANK_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//        cant_cast X-5
+//    }
+//
+//    target {
+//        X_is current_health
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility Tank
+//        }
+//    }
+//}
+
+//#TEST PathOfTheTank2.overwrite (new) - mine, commented out for testing
+//PathOfTheTank2.overwrite {
+//    variant_of PathOfTheTank
+//
+//    meta {
+//        desc "ABILITY_FIXED_PATHOFTHETANK2_DESC"
+//    }
+//
+//    cost {
+//        mana 2
+//        cant_cast false
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Tank
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheCleric.overwrite (new) - mine, commented out for testing
+//PathOfTheCleric.overwrite {
+//    template targeted_status
+//
+//    meta {
+//        name "ABILITY_PATHOFTHECLERIC_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHECLERIC_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//        animation pray
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    target {
+//        max_range 1
+//        restrictions must_have_enemy
+//    }
+//
+//    damage_instance {
+//        effects {
+//            Revive 100%
+//            AllStatsUp 1
+//            FullHeal 1
+//            ApplyToSource {
+//                ConjureBonusAbility Medic
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheCleric2.overwrite (new) - mine, commented out for testing
+//PathOfTheCleric2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHECLERIC_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHECLERIC2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Medic
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheButcher.overwrite (new) - mine, commented out for testing
+//PathOfTheButcher.overwrite {
+//    template targeted_status
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEBUTCHER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEBUTCHER_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//        animation attack
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    target {
+//        max_range 1
+//
+//        restrictions must_have_tag
+//        target_requires_tag food
+//    }
+//
+//    damage_instance {
+//        damage 0
+//        type status_spell
+//
+//        effects {
+//            CollectsPickups 1
+//            CanApplyToInanimate {
+//                ApplyToSource {
+//                    ConjureBonusAbility Butcher
+//                }
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheButcher2.overwrite (new) - mine, commented out for testing
+//PathOfTheButcher2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEBUTCHER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEBUTCHER2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Butcher
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfThePsychic.overwrite (new) - mine, commented out for testing
+//PathOfThePsychic.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEPSYCHIC_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEPSYCHIC_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//		animation psyAttack1
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//        cant_cast 1-X
+//    }
+//
+//    target {
+//        X_is is_at_max_mana
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility Psychic
+//        }
+//    }
+//}
+
+//#TEST PathOfThePsychic2.overwrite (new) - mine, commented out for testing
+//PathOfThePsychic2.overwrite {
+//    variant_of PathOfThePsychic
+//
+//    meta {
+//        desc "ABILITY_FIXED_PATHOFTHEPSYCHIC2_DESC"
+//    }
+//
+//    cost {
+//        mana 2
+//        cant_cast false
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Psychic
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheTinkerer.overwrite (new) - mine, commented out for testing
+//PathOfTheTinkerer.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHETINKERER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHETINKERER_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//        requires_destructible_weapon true
+//    }
+//
+//    damage_instance {
+//        effects {
+//            DestroyWeapon 1
+//            ConjureBonusAbility Tinkerer
+//        }
+//    }
+//}
+
+//#TEST PathOfTheTinkerer2.overwrite (new) - mine, commented out for testing
+//PathOfTheTinkerer2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHETINKERER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHETINKERER2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Tinkerer
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheMonk.overwrite (new) - mine, commented out for testing
+//PathOfTheMonk.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEMONK_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEMONK_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//		animation meditate
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility Monk
+//            AllStatsUp -1
+//        }
+//    }
+//}
+
+//#TEST PathOfTheMonk2.overwrite (new) - mine, commented out for testing
+//PathOfTheMonk2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEMONK_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEMONK2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Monk
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheDruid.overwrite (new) - mine, commented out for testing
+//PathOfTheDruid.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEDRUID_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEDRUID_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable, musical]
+//
+//    graphics {
+//        animation sing1
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    target {
+//        restrictions [must_have_element]
+//        target_requires_element [grass]
+//    }
+//
+//    damage_instance {
+//        layer all
+//        effects {
+//            ConjureBonusAbility Druid
+//            FlowersOnHit 1
+//        }
+//    }
+//}
+
+//#TEST PathOfTheDruid2.overwrite (new) - mine, commented out for testing
+//PathOfTheDruid2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEDRUID_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEDRUID2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Druid
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheNecromancer.overwrite (new) - mine, commented out for testing
+//PathOfTheNecromancer.overwrite {
+//    template melee_attack
+//
+//    meta {
+//        name "ABILITY_PATHOFTHENECROMANCER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHENECROMANCER_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    target {
+//        aoe_restrictions must_have_destructible_corpse
+//        restrictions aoe_must_exist
+//    }
+//
+//    damage_instance {
+//        damage 0
+//        incidentally_collects_pickups false
+//
+//        effects {
+//            VaporizeCorpse 1
+//            ApplyToSource {
+//                ConjureBonusAbility Necromancer
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheNecromancer2.overwrite (new) - mine, commented out for testing
+//PathOfTheNecromancer2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHENECROMANCER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHENECROMANCER2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    graphics {
+//    }
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability Necromancer
+//                upgraded true
+//            }
+//        }
+//    }
+//}
+
+//#TEST PathOfTheJester.overwrite (new) - mine, commented out for testing
+//PathOfTheJester.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEJESTER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEJESTER_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    cost {
+//        cantrip true
+//        mana 3
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility random
+//            RandomStatUp 10
+//            RandomStatUp -5
+//        }
+//    }
+//}
+
+//#TEST PathOfTheJester2.overwrite (new) - mine, commented out for testing
+//PathOfTheJester2.overwrite {
+//    template self_buff
+//
+//    meta {
+//        name "ABILITY_PATHOFTHEJESTER_NAME"
+//        desc "ABILITY_FIXED_PATHOFTHEJESTER2_DESC"
+//        class Colorless
+//    }
+//
+//    tags [noncopyable]
+//
+//    cost {
+//        cantrip true
+//        mana 2
+//    }
+//
+//    damage_instance {
+//        effects {
+//            ConjureBonusAbility {
+//                ability random
+//                upgraded true
+//            }
+//            RandomStatUp 10
+//        }
+//    }
+//}
+
+//#TEST Metronome (new) - mine, commented out for testing
+//Metronome {
+//    cost {
+//		manacost_cant_be_zero false
+//        mana 3
+//    }
+//}
+
+//#TEST Metronome2 (new) - mine, commented out for testing
+//Metronome2 {
+//    cost {
+//		manacost_cant_be_zero false
+//        mana 3
+//    }
+//}

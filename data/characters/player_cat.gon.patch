@@ -1,28 +1,29 @@
-PlayerCat {
-    passives {
-        //frozen units only take damage from their freezer / freeze piercing: hitting them still builds up Bruise for when they thaw
-        AddStatusToBasicAttack { //any basic attack bruises a frozen or slowed target
-            Conditional_HasStatus {
-                status Freeze
-                Bruise 1
-            } Else {
-                Conditional_HasStatus {
-                    status Slow
-                    Bruise 1
-                }
-            }
-        }
-        AddStatusToElementAbilities { //any Ice ability bruises a frozen or slowed target
-            element Ice
-            Conditional_HasStatus {
-                status Freeze
-                Bruise 1
-            } Else {
-                Conditional_HasStatus {
-                    status Slow
-                    Bruise 1
-                }
-            }
-        }
-    }
-}
+//#TEST PlayerCat (new) - mine, commented out for testing
+//PlayerCat {
+//    passives {
+//        //frozen units only take damage from their freezer / freeze piercing: hitting them still builds up Bruise for when they thaw
+//        AddStatusToBasicAttack { //any basic attack bruises a frozen or slowed target
+//            Conditional_HasStatus {
+//                status Freeze
+//                Bruise 1
+//            } Else {
+//                Conditional_HasStatus {
+//                    status Slow
+//                    Bruise 1
+//                }
+//            }
+//        }
+//        AddStatusToElementAbilities { //any Ice ability bruises a frozen or slowed target
+//            element Ice
+//            Conditional_HasStatus {
+//                status Freeze
+//                Bruise 1
+//            } Else {
+//                Conditional_HasStatus {
+//                    status Slow
+//                    Bruise 1
+//                }
+//            }
+//        }
+//    }
+//}

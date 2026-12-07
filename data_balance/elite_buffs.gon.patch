@@ -1,324 +1,332 @@
-//Flaming: matches Fire Aspect tier 1 (keeps the vanilla look and fire trail); chapters 2-4: Flaming2/3/4 = tier 2
-Flaming {
-	specific_chapter 1
+//#TEST Flaming (new) - mine, commented out for testing
+////Flaming: matches Fire Aspect tier 1 (keeps the vanilla look and fire trail); chapters 2-4: Flaming2/3/4 = tier 2
+//Flaming {
+//	specific_chapter 1
+//
+//	passives {
+//		ElementImmune Heat
+//		StatusImmunity [Burn, HeatWave]
+//		AddElementsToBasicAttack Fire
+//		AddStatusToBasicAttack {
+//			Burn 2
+//		}
+//		AddStatusToElementDamage {
+//			element Fire
+//			Burn 1
+//		}
+//		AddDamageToElementDamage {
+//			element Fire
+//			damage 1
+//		}
+//		MeleeRevengeDamage {
+//			damage 0
+//			effects {
+//				VisualFXTile BurnTrigger
+//			}
+//			elements [
+//				Fire
+//			]
+//		}
+//		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//			Conditional_HasStatus {
+//				status Wet
+//				AllStatsUp -1
+//			}
+//			Conditional_HasStatus {
+//				status Freeze
+//				AllStatsUp -1
+//			}
+//		}
+//	}
+//}
 
-	passives {
-		ElementImmune Heat
-		StatusImmunity [Burn, HeatWave]
-		AddElementsToBasicAttack Fire
-		AddStatusToBasicAttack {
-			Burn 2
-		}
-		AddStatusToElementDamage {
-			element Fire
-			Burn 1
-		}
-		AddDamageToElementDamage {
-			element Fire
-			damage 1
-		}
-		MeleeRevengeDamage {
-			damage 0
-			effects {
-				VisualFXTile BurnTrigger
-			}
-			elements [
-				Fire
-			]
-		}
-		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-			Conditional_HasStatus {
-				status Wet
-				AllStatsUp -1
-			}
-			Conditional_HasStatus {
-				status Freeze
-				AllStatsUp -1
-			}
-		}
-	}
-}
+//#TEST Static (new) - mine, commented out for testing
+////Static: matches Lightning Aspect tier 1 (keeps the vanilla look and the shock after moving); chapters 2-4: Static2/3/4 = tier 2
+//Static {
+//	specific_chapter 1
+//
+//	passives {
+//		InnateElement Electric
+//		ElementImmune Electric
+//		AddElementsToBasicAttack Electric
+//		AddStatusToBasicAttack {
+//			Stun [1 .15]
+//		}
+//	}
+//}
 
-//Static: matches Lightning Aspect tier 1 (keeps the vanilla look and the shock after moving); chapters 2-4: Static2/3/4 = tier 2
-Static {
-	specific_chapter 1
+//#TEST Flaming2 (new) - mine, commented out for testing
+////Flaming, chapter 2: Fire Aspect tier 2
+//Flaming2 {
+//	value 1
+//	icon_frame 507
+//	unique true
+//	specific_chapter 2
+//
+//	passives {
+//		EliteParticle Lava_Distortion
+//		EliteTint [1 .75 .5 .50]
+//		InnateElement Fire
+//		ElementImmune Fire
+//		ElementImmune Heat
+//		StatusImmunity [Burn, HeatWave]
+//		TileTrail FireTile
+//		AddElementsToBasicAttack Fire
+//		AddStatusToBasicAttack {
+//			Burn 5
+//		}
+//		AddStatusToElementDamage {
+//			element Fire
+//			Burn 3
+//		}
+//		AddDamageToElementDamage {
+//			element Fire
+//			damage 2
+//		}
+//		MeleeRevengeDamage {
+//			damage 0
+//			effects {
+//				VisualFXTile BurnTrigger
+//			}
+//			elements [
+//				Fire
+//			]
+//		}
+//		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//			Conditional_HasStatus {
+//				status Wet
+//				AllStatsUp -1
+//			}
+//			Conditional_HasStatus {
+//				status Freeze
+//				AllStatsUp -1
+//			}
+//		}
+//		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+//			element Fire
+//			AllStatsUp 1
+//		}
+//		StatusOnUseBasicAttack { //and per basic attack
+//			AllStatsUp 1
+//		}
+//	}
+//}
 
-	passives {
-		InnateElement Electric
-		ElementImmune Electric
-		AddElementsToBasicAttack Electric
-		AddStatusToBasicAttack {
-			Stun [1 .15]
-		}
-	}
-}
+//#TEST Static2 (new) - mine, commented out for testing
+////Static, chapter 2: Lightning Aspect tier 2
+//Static2 {
+//	value 1
+//	icon_frame 509
+//	unique true
+//	specific_chapter 2
+//
+//	passives {
+//		EliteParticle PassiveEnergized
+//		EliteTint [1 1 .7 .50]
+//		DamageNeighborsAfterMove {
+//            type spell
+//            damage 1
+//
+//            effects {
+//                VisualFXTile WaterConduct
+//            }
+//            elements [
+//                Electric
+//            ]
+//        }
+//		InnateElement Electric
+//		ElementImmune Electric
+//		LightningAspectCharge 1
+//		AddElementsToBasicAttack Electric
+//		AddStatusToBasicAttack {
+//			Stun [1 .40]
+//		}
+//		Robot {
+//			allow_energize_self true
+//		}
+//	}
+//}
 
-//Flaming, chapter 2: Fire Aspect tier 2
-Flaming2 {
-	value 1
-	icon_frame 507
-	unique true
-	specific_chapter 2
+//#TEST Flaming3 (new) - mine, commented out for testing
+////Flaming, chapter 3: Fire Aspect tier 2
+//Flaming3 {
+//	value 1
+//	icon_frame 507
+//	unique true
+//	specific_chapter 3
+//
+//	passives {
+//		EliteParticle Lava_Distortion
+//		EliteTint [1 .75 .5 .50]
+//		InnateElement Fire
+//		ElementImmune Fire
+//		ElementImmune Heat
+//		StatusImmunity [Burn, HeatWave]
+//		TileTrail FireTile
+//		AddElementsToBasicAttack Fire
+//		AddStatusToBasicAttack {
+//			Burn 5
+//		}
+//		AddStatusToElementDamage {
+//			element Fire
+//			Burn 3
+//		}
+//		AddDamageToElementDamage {
+//			element Fire
+//			damage 2
+//		}
+//		MeleeRevengeDamage {
+//			damage 0
+//			effects {
+//				VisualFXTile BurnTrigger
+//			}
+//			elements [
+//				Fire
+//			]
+//		}
+//		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//			Conditional_HasStatus {
+//				status Wet
+//				AllStatsUp -1
+//			}
+//			Conditional_HasStatus {
+//				status Freeze
+//				AllStatsUp -1
+//			}
+//		}
+//		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+//			element Fire
+//			AllStatsUp 1
+//		}
+//		StatusOnUseBasicAttack { //and per basic attack
+//			AllStatsUp 1
+//		}
+//	}
+//}
 
-	passives {
-		EliteParticle Lava_Distortion
-		EliteTint [1 .75 .5 .50]
-		InnateElement Fire
-		ElementImmune Fire
-		ElementImmune Heat
-		StatusImmunity [Burn, HeatWave]
-		TileTrail FireTile
-		AddElementsToBasicAttack Fire
-		AddStatusToBasicAttack {
-			Burn 5
-		}
-		AddStatusToElementDamage {
-			element Fire
-			Burn 3
-		}
-		AddDamageToElementDamage {
-			element Fire
-			damage 2
-		}
-		MeleeRevengeDamage {
-			damage 0
-			effects {
-				VisualFXTile BurnTrigger
-			}
-			elements [
-				Fire
-			]
-		}
-		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-			Conditional_HasStatus {
-				status Wet
-				AllStatsUp -1
-			}
-			Conditional_HasStatus {
-				status Freeze
-				AllStatsUp -1
-			}
-		}
-		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
-			element Fire
-			AllStatsUp 1
-		}
-		StatusOnUseBasicAttack { //and per basic attack
-			AllStatsUp 1
-		}
-	}
-}
+//#TEST Static3 (new) - mine, commented out for testing
+////Static, chapter 3: Lightning Aspect tier 2
+//Static3 {
+//	value 1
+//	icon_frame 509
+//	unique true
+//	specific_chapter 3
+//
+//	passives {
+//		EliteParticle PassiveEnergized
+//		EliteTint [1 1 .7 .50]
+//		DamageNeighborsAfterMove {
+//            type spell
+//            damage 1
+//
+//            effects {
+//                VisualFXTile WaterConduct
+//            }
+//            elements [
+//                Electric
+//            ]
+//        }
+//		InnateElement Electric
+//		ElementImmune Electric
+//		LightningAspectCharge 1
+//		AddElementsToBasicAttack Electric
+//		AddStatusToBasicAttack {
+//			Stun [1 .40]
+//		}
+//		Robot {
+//			allow_energize_self true
+//		}
+//	}
+//}
 
-//Static, chapter 2: Lightning Aspect tier 2
-Static2 {
-	value 1
-	icon_frame 509
-	unique true
-	specific_chapter 2
+//#TEST Flaming4 (new) - mine, commented out for testing
+////Flaming, chapter 4: Fire Aspect tier 2
+//Flaming4 {
+//	value 1
+//	icon_frame 507
+//	unique true
+//	specific_chapter 4
+//
+//	passives {
+//		EliteParticle Lava_Distortion
+//		EliteTint [1 .75 .5 .50]
+//		InnateElement Fire
+//		ElementImmune Fire
+//		ElementImmune Heat
+//		StatusImmunity [Burn, HeatWave]
+//		TileTrail FireTile
+//		AddElementsToBasicAttack Fire
+//		AddStatusToBasicAttack {
+//			Burn 5
+//		}
+//		AddStatusToElementDamage {
+//			element Fire
+//			Burn 3
+//		}
+//		AddDamageToElementDamage {
+//			element Fire
+//			damage 2
+//		}
+//		MeleeRevengeDamage {
+//			damage 0
+//			effects {
+//				VisualFXTile BurnTrigger
+//			}
+//			elements [
+//				Fire
+//			]
+//		}
+//		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//			Conditional_HasStatus {
+//				status Wet
+//				AllStatsUp -1
+//			}
+//			Conditional_HasStatus {
+//				status Freeze
+//				AllStatsUp -1
+//			}
+//		}
+//		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+//			element Fire
+//			AllStatsUp 1
+//		}
+//		StatusOnUseBasicAttack { //and per basic attack
+//			AllStatsUp 1
+//		}
+//	}
+//}
 
-	passives {
-		EliteParticle PassiveEnergized
-		EliteTint [1 1 .7 .50]
-		DamageNeighborsAfterMove {
-            type spell
-            damage 1
-
-            effects {
-                VisualFXTile WaterConduct
-            }
-            elements [
-                Electric
-            ]
-        }
-		InnateElement Electric
-		ElementImmune Electric
-		LightningAspectCharge 1
-		AddElementsToBasicAttack Electric
-		AddStatusToBasicAttack {
-			Stun [1 .40]
-		}
-		Robot {
-			allow_energize_self true
-		}
-	}
-}
-
-//Flaming, chapter 3: Fire Aspect tier 2
-Flaming3 {
-	value 1
-	icon_frame 507
-	unique true
-	specific_chapter 3
-
-	passives {
-		EliteParticle Lava_Distortion
-		EliteTint [1 .75 .5 .50]
-		InnateElement Fire
-		ElementImmune Fire
-		ElementImmune Heat
-		StatusImmunity [Burn, HeatWave]
-		TileTrail FireTile
-		AddElementsToBasicAttack Fire
-		AddStatusToBasicAttack {
-			Burn 5
-		}
-		AddStatusToElementDamage {
-			element Fire
-			Burn 3
-		}
-		AddDamageToElementDamage {
-			element Fire
-			damage 2
-		}
-		MeleeRevengeDamage {
-			damage 0
-			effects {
-				VisualFXTile BurnTrigger
-			}
-			elements [
-				Fire
-			]
-		}
-		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-			Conditional_HasStatus {
-				status Wet
-				AllStatsUp -1
-			}
-			Conditional_HasStatus {
-				status Freeze
-				AllStatsUp -1
-			}
-		}
-		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
-			element Fire
-			AllStatsUp 1
-		}
-		StatusOnUseBasicAttack { //and per basic attack
-			AllStatsUp 1
-		}
-	}
-}
-
-//Static, chapter 3: Lightning Aspect tier 2
-Static3 {
-	value 1
-	icon_frame 509
-	unique true
-	specific_chapter 3
-
-	passives {
-		EliteParticle PassiveEnergized
-		EliteTint [1 1 .7 .50]
-		DamageNeighborsAfterMove {
-            type spell
-            damage 1
-
-            effects {
-                VisualFXTile WaterConduct
-            }
-            elements [
-                Electric
-            ]
-        }
-		InnateElement Electric
-		ElementImmune Electric
-		LightningAspectCharge 1
-		AddElementsToBasicAttack Electric
-		AddStatusToBasicAttack {
-			Stun [1 .40]
-		}
-		Robot {
-			allow_energize_self true
-		}
-	}
-}
-
-//Flaming, chapter 4: Fire Aspect tier 2
-Flaming4 {
-	value 1
-	icon_frame 507
-	unique true
-	specific_chapter 4
-
-	passives {
-		EliteParticle Lava_Distortion
-		EliteTint [1 .75 .5 .50]
-		InnateElement Fire
-		ElementImmune Fire
-		ElementImmune Heat
-		StatusImmunity [Burn, HeatWave]
-		TileTrail FireTile
-		AddElementsToBasicAttack Fire
-		AddStatusToBasicAttack {
-			Burn 5
-		}
-		AddStatusToElementDamage {
-			element Fire
-			Burn 3
-		}
-		AddDamageToElementDamage {
-			element Fire
-			damage 2
-		}
-		MeleeRevengeDamage {
-			damage 0
-			effects {
-				VisualFXTile BurnTrigger
-			}
-			elements [
-				Fire
-			]
-		}
-		StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-			Conditional_HasStatus {
-				status Wet
-				AllStatsUp -1
-			}
-			Conditional_HasStatus {
-				status Freeze
-				AllStatsUp -1
-			}
-		}
-		StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
-			element Fire
-			AllStatsUp 1
-		}
-		StatusOnUseBasicAttack { //and per basic attack
-			AllStatsUp 1
-		}
-	}
-}
-
-//Static, chapter 4: Lightning Aspect tier 2
-Static4 {
-	value 1
-	icon_frame 509
-	unique true
-	specific_chapter 4
-
-	passives {
-		EliteParticle PassiveEnergized
-		EliteTint [1 1 .7 .50]
-		DamageNeighborsAfterMove {
-            type spell
-            damage 1
-
-            effects {
-                VisualFXTile WaterConduct
-            }
-            elements [
-                Electric
-            ]
-        }
-		InnateElement Electric
-		ElementImmune Electric
-		LightningAspectCharge 1
-		AddElementsToBasicAttack Electric
-		AddStatusToBasicAttack {
-			Stun [1 .40]
-		}
-		Robot {
-			allow_energize_self true
-		}
-	}
-}
+//#TEST Static4 (new) - mine, commented out for testing
+////Static, chapter 4: Lightning Aspect tier 2
+//Static4 {
+//	value 1
+//	icon_frame 509
+//	unique true
+//	specific_chapter 4
+//
+//	passives {
+//		EliteParticle PassiveEnergized
+//		EliteTint [1 1 .7 .50]
+//		DamageNeighborsAfterMove {
+//            type spell
+//            damage 1
+//
+//            effects {
+//                VisualFXTile WaterConduct
+//            }
+//            elements [
+//                Electric
+//            ]
+//        }
+//		InnateElement Electric
+//		ElementImmune Electric
+//		LightningAspectCharge 1
+//		AddElementsToBasicAttack Electric
+//		AddStatusToBasicAttack {
+//			Stun [1 .40]
+//		}
+//		Robot {
+//			allow_energize_self true
+//		}
+//	}
+//}

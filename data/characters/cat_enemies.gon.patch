@@ -1,380 +1,441 @@
-//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
-SkeletonCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-        health 1
-    }
-}
+//#TEST SkeletonCat (new) - mine, commented out for testing
+////0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
+//SkeletonCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//        health 1
+//    }
+//}
 
-SkeletonCatCorpse {
-    properties {
-        health 1
-    }
-}
+//#TEST SkeletonCatCorpse (new) - mine, commented out for testing
+//SkeletonCatCorpse {
+//    properties {
+//        health 1
+//    }
+//}
 
-TallSkeletonCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-        health 1
-    }
-}
+//#TEST TallSkeletonCat (new) - mine, commented out for testing
+//TallSkeletonCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//        health 1
+//    }
+//}
 
-TallSkeletonCatCorpse {
-    properties {
-        health 1
-    }
-}
+//#TEST TallSkeletonCatCorpse (new) - mine, commented out for testing
+//TallSkeletonCatCorpse {
+//    properties {
+//        health 1
+//    }
+//}
 
-//Poop Cat: poison burst on spawn-in
-PoopCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
+//#TEST PoopCat (new) - mine, commented out for testing
+////Poop Cat: poison burst on spawn-in
+//PoopCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//
+//    passives {
+//        StatusOnSpawnIn {
+//            ImmediateUseAbility_Instant PoopCatSpawnPoison
+//        }
+//    }
+//}
 
-    passives {
-        StatusOnSpawnIn {
-            ImmediateUseAbility_Instant PoopCatSpawnPoison
-        }
-    }
-}
-
-//=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
-TomTom {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Mangy {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Kitten {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-CatCaller {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-GlassSpitter {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Siren {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Jekyll {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Hyde {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-SpikedCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-PopeyeCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-GassyCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-SharkyCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-BoomerCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-WaterKitten {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-AlbinoTomTom {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-SpiderCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-TallSpiderCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Toadie {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-ZombieCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-WolfCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-GolemCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-ScorpionCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Mangy2 {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-GunCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-HornyCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Infested {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-RockHead {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-NoHead {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-AtomicKitten {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-RoboTom {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-CatCultist {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-DemonHooker {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Belcher {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-TumorCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Rover {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Astro {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Mangy3 {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Needlecat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Stacy2p0 {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Raptor {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Ankylosaurus {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Maelestes {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Parasaurolophus {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Yeticat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-SabertoothCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-SabertoothCub {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-MammothBaby {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-Skinned {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-StemCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-FutureBot {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-FatCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-CancerCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-ShadeCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-JackCat {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-ChaosStacy {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
-LoanShark {
-    properties {
-        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-        mana_matters true //mana is actually tracked/spent (like cats)
-    }
-}
+//#TEST TomTom (new) - mine, commented out for testing
+////=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
+//TomTom {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Mangy (new) - mine, commented out for testing
+//Mangy {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Kitten (new) - mine, commented out for testing
+//Kitten {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST CatCaller (new) - mine, commented out for testing
+//CatCaller {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST GlassSpitter (new) - mine, commented out for testing
+//GlassSpitter {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Siren (new) - mine, commented out for testing
+//Siren {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Jekyll (new) - mine, commented out for testing
+//Jekyll {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Hyde (new) - mine, commented out for testing
+//Hyde {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST SpikedCat (new) - mine, commented out for testing
+//SpikedCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST PopeyeCat (new) - mine, commented out for testing
+//PopeyeCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST GassyCat (new) - mine, commented out for testing
+//GassyCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST SharkyCat (new) - mine, commented out for testing
+//SharkyCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST BoomerCat (new) - mine, commented out for testing
+//BoomerCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST WaterKitten (new) - mine, commented out for testing
+//WaterKitten {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST AlbinoTomTom (new) - mine, commented out for testing
+//AlbinoTomTom {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST SpiderCat (new) - mine, commented out for testing
+//SpiderCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST TallSpiderCat (new) - mine, commented out for testing
+//TallSpiderCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Toadie (new) - mine, commented out for testing
+//Toadie {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST ZombieCat (new) - mine, commented out for testing
+//ZombieCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST WolfCat (new) - mine, commented out for testing
+//WolfCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST GolemCat (new) - mine, commented out for testing
+//GolemCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST ScorpionCat (new) - mine, commented out for testing
+//ScorpionCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Mangy2 (new) - mine, commented out for testing
+//Mangy2 {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST GunCat (new) - mine, commented out for testing
+//GunCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST HornyCat (new) - mine, commented out for testing
+//HornyCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Infested (new) - mine, commented out for testing
+//Infested {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST RockHead (new) - mine, commented out for testing
+//RockHead {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST NoHead (new) - mine, commented out for testing
+//NoHead {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST AtomicKitten (new) - mine, commented out for testing
+//AtomicKitten {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST RoboTom (new) - mine, commented out for testing
+//RoboTom {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST CatCultist (new) - mine, commented out for testing
+//CatCultist {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST DemonHooker (new) - mine, commented out for testing
+//DemonHooker {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Belcher (new) - mine, commented out for testing
+//Belcher {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST TumorCat (new) - mine, commented out for testing
+//TumorCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Rover (new) - mine, commented out for testing
+//Rover {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Astro (new) - mine, commented out for testing
+//Astro {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Mangy3 (new) - mine, commented out for testing
+//Mangy3 {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Needlecat (new) - mine, commented out for testing
+//Needlecat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Stacy2p0 (new) - mine, commented out for testing
+//Stacy2p0 {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Raptor (new) - mine, commented out for testing
+//Raptor {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Ankylosaurus (new) - mine, commented out for testing
+//Ankylosaurus {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Maelestes (new) - mine, commented out for testing
+//Maelestes {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Parasaurolophus (new) - mine, commented out for testing
+//Parasaurolophus {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Yeticat (new) - mine, commented out for testing
+//Yeticat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST SabertoothCat (new) - mine, commented out for testing
+//SabertoothCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST SabertoothCub (new) - mine, commented out for testing
+//SabertoothCub {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST MammothBaby (new) - mine, commented out for testing
+//MammothBaby {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Skinned (new) - mine, commented out for testing
+//Skinned {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST StemCat (new) - mine, commented out for testing
+//StemCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST FutureBot (new) - mine, commented out for testing
+//FutureBot {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST FatCat (new) - mine, commented out for testing
+//FatCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST CancerCat (new) - mine, commented out for testing
+//CancerCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST ShadeCat (new) - mine, commented out for testing
+//ShadeCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST JackCat (new) - mine, commented out for testing
+//JackCat {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST ChaosStacy (new) - mine, commented out for testing
+//ChaosStacy {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST LoanShark (new) - mine, commented out for testing
+//LoanShark {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}

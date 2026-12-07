@@ -1,14 +1,16 @@
-CursedHairball {
-    passives {
-        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-    }
-}
+//#TEST CursedHairball (new) - mine, commented out for testing
+//CursedHairball {
+//    passives {
+//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+//    }
+//}
 
-PutridPile {
-    passives {
-        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-    }
-}
+//#TEST PutridPile (new) - mine, commented out for testing
+//PutridPile {
+//    passives {
+//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+//    }
+//}
 
 MarkOfTheBeast {
 	desc "ITEM_FIXED_MARKOFTHEBEAST_DESC"

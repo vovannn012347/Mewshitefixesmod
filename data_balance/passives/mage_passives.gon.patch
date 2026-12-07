@@ -1,448 +1,454 @@
-//=== Elemental aspects: the paws are out of the mage pool, each aspect carries its element (decided 2026-12-05) ===
-FireArmor {
-    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Fire
-            ElementImmune Fire
-            ElementImmune Heat //heat wave
-            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
-            AddElementsToBasicAttack Fire
-            AddStatusToBasicAttack {
-                Burn 2
-            }
-            AddStatusToElementDamage { //fire abilities burn too
-                element Fire
-                Burn 1
-            }
-            AddDamageToElementDamage {
-                element Fire
-                damage 1
-            }
-            MeleeRevengeDamage {
-                damage 0
-                effects {
-                    VisualFXTile BurnTrigger
-                }
-                elements [
-                    Fire
-                ]
-            }
-            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-                Conditional_HasStatus {
-                    status Wet
-                    AllStatsUp -1
-                }
-                Conditional_HasStatus {
-                    status Freeze
-                    AllStatsUp -1
-                }
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Fire
-            ElementImmune Fire
-            ElementImmune Heat //heat wave
-            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
-            AddElementsToBasicAttack Fire
-            AddStatusToBasicAttack {
-                Burn 5
-            }
-            AddStatusToElementDamage { //fire abilities burn too
-                element Fire
-                Burn 3
-            }
-            AddDamageToElementDamage {
-                element Fire
-                damage 2
-            }
-            MeleeRevengeDamage {
-                damage 0
-                effects {
-                    VisualFXTile BurnTrigger
-                }
-                elements [
-                    Fire
-                ]
-            }
-            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-                Conditional_HasStatus {
-                    status Wet
-                    AllStatsUp -1
-                }
-                Conditional_HasStatus {
-                    status Freeze
-                    AllStatsUp -1
-                }
-            }
-            StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
-                element Fire
-                AllStatsUp 1
-            }
-            StatusOnUseBasicAttack { //and per basic attack
-                AllStatsUp 1
-            }
-            TileTrail FireTile //tier 2: leaves a trail of fire
-        }
-    }
-}
+//#TEST FireArmor (new) - mine, commented out for testing
+////=== Elemental aspects: the paws are out of the mage pool, each aspect carries its element (decided 2026-12-05) ===
+//FireArmor {
+//    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
+//    1 {
+//        passives.overwrite {
+//            InnateElement Fire
+//            ElementImmune Fire
+//            ElementImmune Heat //heat wave
+//            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
+//            AddElementsToBasicAttack Fire
+//            AddStatusToBasicAttack {
+//                Burn 2
+//            }
+//            AddStatusToElementDamage { //fire abilities burn too
+//                element Fire
+//                Burn 1
+//            }
+//            AddDamageToElementDamage {
+//                element Fire
+//                damage 1
+//            }
+//            MeleeRevengeDamage {
+//                damage 0
+//                effects {
+//                    VisualFXTile BurnTrigger
+//                }
+//                elements [
+//                    Fire
+//                ]
+//            }
+//            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//                Conditional_HasStatus {
+//                    status Wet
+//                    AllStatsUp -1
+//                }
+//                Conditional_HasStatus {
+//                    status Freeze
+//                    AllStatsUp -1
+//                }
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
+//        passives.overwrite {
+//            InnateElement Fire
+//            ElementImmune Fire
+//            ElementImmune Heat //heat wave
+//            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
+//            AddElementsToBasicAttack Fire
+//            AddStatusToBasicAttack {
+//                Burn 5
+//            }
+//            AddStatusToElementDamage { //fire abilities burn too
+//                element Fire
+//                Burn 3
+//            }
+//            AddDamageToElementDamage {
+//                element Fire
+//                damage 2
+//            }
+//            MeleeRevengeDamage {
+//                damage 0
+//                effects {
+//                    VisualFXTile BurnTrigger
+//                }
+//                elements [
+//                    Fire
+//                ]
+//            }
+//            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//                Conditional_HasStatus {
+//                    status Wet
+//                    AllStatsUp -1
+//                }
+//                Conditional_HasStatus {
+//                    status Freeze
+//                    AllStatsUp -1
+//                }
+//            }
+//            StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+//                element Fire
+//                AllStatsUp 1
+//            }
+//            StatusOnUseBasicAttack { //and per basic attack
+//                AllStatsUp 1
+//            }
+//            TileTrail FireTile //tier 2: leaves a trail of fire
+//        }
+//    }
+//}
 
-IceArmor {
-    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Ice
-            ElementImmune Ice
-            StatusImmunity [Freeze, Slow] //heat wave (Dehydrated) immunity only at tier 2
-            FreezePiercing 1
-            AddElementsToBasicAttack Ice
-            AddStatusToBasicAttack {
-                Freeze [1 .20]
-                Slow 2
-                Conditional_HasStatus { //unlisted: Wet targets always freeze
-                    status Wet
-                    Freeze 1
-                }
-            }
-            AddStatusToElementDamage { //freeze chance on all your ice damage
-                element Ice
-                Freeze [1 .20]
-            }
-            MeleeRevengeDamage {
-                damage 1
-                effects {
-                    Slow 2
-                    Freeze [1, .05]
-                    VisualFXTile IcePoof
-                }
-                elements [
-                    Ice
-                ]
-            }
-            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
-                Conditional_HasStatus {
-                    status Burn
-                    AllStatsUp -1
-                }
-                RemoveStatus Burn
-            }
-            StatusOnUseElementAbility { //upside: cleanse 1 stack of a random debuff per Ice ability used
-                element Ice
-                PartialCleanse 1
-            }
-            StatusOnUseBasicAttack { //and per basic attack
-                PartialCleanse 1
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Ice
-            ElementImmune Ice
-            StatusImmunity [Freeze, Slow] //Dehydrated (HeatWave) is a debuff: the cleanse handles it
-            FreezePiercing 1
-            Brace 2
-            AddElementsToBasicAttack Ice
-            AddStatusToBasicAttack {
-                Freeze [1 .5]
-                Slow 5
-                Conditional_HasStatus { //unlisted: Wet targets always freeze
-                    status Wet
-                    Freeze 1
-                }
-            }
-            AddStatusToElementDamage { //freeze chance on all your ice damage
-                element Ice
-                Freeze [2 .40]
-            }
-            MeleeRevengeDamage {
-                damage 3
-                effects {
-                    Slow 2
-                    Freeze [1, .15]
-                    VisualFXTile IcePoof
-                }
-                elements [
-                    Ice
-                ]
-            }
-            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
-                Conditional_HasStatus {
-                    status Burn
-                    AllStatsUp -1
-                }
-                RemoveStatus Burn
-            }
-            StatusOnUseElementAbility { //upside: cleanse 2 stacks of a random debuff per Ice ability used
-                element Ice
-                PartialCleanse 2
-            }
-            StatusOnUseBasicAttack { //and per basic attack
-                PartialCleanse 2
-            }
-        }
-    }
-}
+//#TEST IceArmor (new) - mine, commented out for testing
+//IceArmor {
+//    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
+//    1 {
+//        passives.overwrite {
+//            InnateElement Ice
+//            ElementImmune Ice
+//            StatusImmunity [Freeze, Slow] //heat wave (Dehydrated) immunity only at tier 2
+//            FreezePiercing 1
+//            AddElementsToBasicAttack Ice
+//            AddStatusToBasicAttack {
+//                Freeze [1 .20]
+//                Slow 2
+//                Conditional_HasStatus { //unlisted: Wet targets always freeze
+//                    status Wet
+//                    Freeze 1
+//                }
+//            }
+//            AddStatusToElementDamage { //freeze chance on all your ice damage
+//                element Ice
+//                Freeze [1 .20]
+//            }
+//            MeleeRevengeDamage {
+//                damage 1
+//                effects {
+//                    Slow 2
+//                    Freeze [1, .05]
+//                    VisualFXTile IcePoof
+//                }
+//                elements [
+//                    Ice
+//                ]
+//            }
+//            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+//                Conditional_HasStatus {
+//                    status Burn
+//                    AllStatsUp -1
+//                }
+//                RemoveStatus Burn
+//            }
+//            StatusOnUseElementAbility { //upside: cleanse 1 stack of a random debuff per Ice ability used
+//                element Ice
+//                PartialCleanse 1
+//            }
+//            StatusOnUseBasicAttack { //and per basic attack
+//                PartialCleanse 1
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
+//        passives.overwrite {
+//            InnateElement Ice
+//            ElementImmune Ice
+//            StatusImmunity [Freeze, Slow] //Dehydrated (HeatWave) is a debuff: the cleanse handles it
+//            FreezePiercing 1
+//            Brace 2
+//            AddElementsToBasicAttack Ice
+//            AddStatusToBasicAttack {
+//                Freeze [1 .5]
+//                Slow 5
+//                Conditional_HasStatus { //unlisted: Wet targets always freeze
+//                    status Wet
+//                    Freeze 1
+//                }
+//            }
+//            AddStatusToElementDamage { //freeze chance on all your ice damage
+//                element Ice
+//                Freeze [2 .40]
+//            }
+//            MeleeRevengeDamage {
+//                damage 3
+//                effects {
+//                    Slow 2
+//                    Freeze [1, .15]
+//                    VisualFXTile IcePoof
+//                }
+//                elements [
+//                    Ice
+//                ]
+//            }
+//            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+//                Conditional_HasStatus {
+//                    status Burn
+//                    AllStatsUp -1
+//                }
+//                RemoveStatus Burn
+//            }
+//            StatusOnUseElementAbility { //upside: cleanse 2 stacks of a random debuff per Ice ability used
+//                element Ice
+//                PartialCleanse 2
+//            }
+//            StatusOnUseBasicAttack { //and per basic attack
+//                PartialCleanse 2
+//            }
+//        }
+//    }
+//}
 
-LightningArmor {
-    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Electric
-            ElementImmune Electric
-            LightningAspectCharge 0
-            AddElementsToBasicAttack Electric
-            AddStatusToBasicAttack {
-                Stun [1 .15]
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Electric
-            ElementImmune Electric
-            LightningAspectCharge 1
-            AddElementsToBasicAttack Electric
-            AddStatusToBasicAttack {
-                Stun [1 .40]
-            }
-            Robot { //energized when hit by electric damage (Lightning Rod 2)
-                allow_energize_self true
-            }
-        }
-    }
-}
+//#TEST LightningArmor (new) - mine, commented out for testing
+//LightningArmor {
+//    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
+//    1 {
+//        passives.overwrite {
+//            InnateElement Electric
+//            ElementImmune Electric
+//            LightningAspectCharge 0
+//            AddElementsToBasicAttack Electric
+//            AddStatusToBasicAttack {
+//                Stun [1 .15]
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
+//        passives.overwrite {
+//            InnateElement Electric
+//            ElementImmune Electric
+//            LightningAspectCharge 1
+//            AddElementsToBasicAttack Electric
+//            AddStatusToBasicAttack {
+//                Stun [1 .40]
+//            }
+//            Robot { //energized when hit by electric damage (Lightning Rod 2)
+//                allow_energize_self true
+//            }
+//        }
+//    }
+//}
 
-//=== Paws (out of the pool, only by artificial means): exact copies of the respective aspect - passives, name, description and icon ===
-BurningPaws {
-    name "PASSIVE_FIREASPECT_NAME"
-    icon FireArmor
-    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Fire
-            ElementImmune Fire
-            ElementImmune Heat //heat wave
-            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
-            AddElementsToBasicAttack Fire
-            AddStatusToBasicAttack {
-                Burn 2
-            }
-            AddStatusToElementDamage { //fire abilities burn too
-                element Fire
-                Burn 1
-            }
-            AddDamageToElementDamage {
-                element Fire
-                damage 1
-            }
-            MeleeRevengeDamage {
-                damage 0
-                effects {
-                    VisualFXTile BurnTrigger
-                }
-                elements [
-                    Fire
-                ]
-            }
-            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-                Conditional_HasStatus {
-                    status Wet
-                    AllStatsUp -1
-                }
-                Conditional_HasStatus {
-                    status Freeze
-                    AllStatsUp -1
-                }
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Fire
-            ElementImmune Fire
-            ElementImmune Heat //heat wave
-            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
-            AddElementsToBasicAttack Fire
-            AddStatusToBasicAttack {
-                Burn 5
-            }
-            AddStatusToElementDamage { //fire abilities burn too
-                element Fire
-                Burn 3
-            }
-            AddDamageToElementDamage {
-                element Fire
-                damage 2
-            }
-            MeleeRevengeDamage {
-                damage 0
-                effects {
-                    VisualFXTile BurnTrigger
-                }
-                elements [
-                    Fire
-                ]
-            }
-            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
-                Conditional_HasStatus {
-                    status Wet
-                    AllStatsUp -1
-                }
-                Conditional_HasStatus {
-                    status Freeze
-                    AllStatsUp -1
-                }
-            }
-            StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
-                element Fire
-                AllStatsUp 1
-            }
-            StatusOnUseBasicAttack { //and per basic attack
-                AllStatsUp 1
-            }
-            TileTrail FireTile //tier 2: leaves a trail of fire
-        }
-    }
-}
+//#TEST BurningPaws (new) - mine, commented out for testing
+////=== Paws (out of the pool, only by artificial means): exact copies of the respective aspect - passives, name, description and icon ===
+//BurningPaws {
+//    name "PASSIVE_FIREASPECT_NAME"
+//    icon FireArmor
+//    desc "PASSIVE_FIXED_FIREELEMENT_DESC"
+//    1 {
+//        passives.overwrite {
+//            InnateElement Fire
+//            ElementImmune Fire
+//            ElementImmune Heat //heat wave
+//            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
+//            AddElementsToBasicAttack Fire
+//            AddStatusToBasicAttack {
+//                Burn 2
+//            }
+//            AddStatusToElementDamage { //fire abilities burn too
+//                element Fire
+//                Burn 1
+//            }
+//            AddDamageToElementDamage {
+//                element Fire
+//                damage 1
+//            }
+//            MeleeRevengeDamage {
+//                damage 0
+//                effects {
+//                    VisualFXTile BurnTrigger
+//                }
+//                elements [
+//                    Fire
+//                ]
+//            }
+//            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//                Conditional_HasStatus {
+//                    status Wet
+//                    AllStatsUp -1
+//                }
+//                Conditional_HasStatus {
+//                    status Freeze
+//                    AllStatsUp -1
+//                }
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_FIREELEMENT2_DESC"
+//        passives.overwrite {
+//            InnateElement Fire
+//            ElementImmune Fire
+//            ElementImmune Heat //heat wave
+//            StatusImmunity [Burn, HeatWave] //HeatWave = Dehydrated (heat wave status)
+//            AddElementsToBasicAttack Fire
+//            AddStatusToBasicAttack {
+//                Burn 5
+//            }
+//            AddStatusToElementDamage { //fire abilities burn too
+//                element Fire
+//                Burn 3
+//            }
+//            AddDamageToElementDamage {
+//                element Fire
+//                damage 2
+//            }
+//            MeleeRevengeDamage {
+//                damage 0
+//                effects {
+//                    VisualFXTile BurnTrigger
+//                }
+//                elements [
+//                    Fire
+//                ]
+//            }
+//            StatusEachTurnBegin { //downside: each turn you start Wet and/or Frozen, All Stats Down 1 (each, lasts the battle)
+//                Conditional_HasStatus {
+//                    status Wet
+//                    AllStatsUp -1
+//                }
+//                Conditional_HasStatus {
+//                    status Freeze
+//                    AllStatsUp -1
+//                }
+//            }
+//            StatusOnUseElementAbility { //tier 2 upside: All Stats Up 1 per Fire ability used
+//                element Fire
+//                AllStatsUp 1
+//            }
+//            StatusOnUseBasicAttack { //and per basic attack
+//                AllStatsUp 1
+//            }
+//            TileTrail FireTile //tier 2: leaves a trail of fire
+//        }
+//    }
+//}
 
-IcePaws {
-    name "PASSIVE_ICEASPECT_NAME"
-    icon IceArmor
-    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Ice
-            ElementImmune Ice
-            StatusImmunity [Freeze, Slow] //heat wave (Dehydrated) immunity only at tier 2
-            FreezePiercing 1
-            AddElementsToBasicAttack Ice
-            AddStatusToBasicAttack {
-                Freeze [1 .20]
-                Slow 2
-                Conditional_HasStatus { //unlisted: Wet targets always freeze
-                    status Wet
-                    Freeze 1
-                }
-            }
-            AddStatusToElementDamage { //freeze chance on all your ice damage
-                element Ice
-                Freeze [1 .20]
-            }
-            MeleeRevengeDamage {
-                damage 1
-                effects {
-                    Slow 2
-                    Freeze [1, .05]
-                    VisualFXTile IcePoof
-                }
-                elements [
-                    Ice
-                ]
-            }
-            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
-                Conditional_HasStatus {
-                    status Burn
-                    AllStatsUp -1
-                }
-                RemoveStatus Burn
-            }
-            StatusOnUseElementAbility { //upside: cleanse 1 stack of a random debuff per Ice ability used
-                element Ice
-                PartialCleanse 1
-            }
-            StatusOnUseBasicAttack { //and per basic attack
-                PartialCleanse 1
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Ice
-            ElementImmune Ice
-            StatusImmunity [Freeze, Slow] //Dehydrated (HeatWave) is a debuff: the cleanse handles it
-            FreezePiercing 1
-            Brace 2
-            AddElementsToBasicAttack Ice
-            AddStatusToBasicAttack {
-                Freeze [1 .5]
-                Slow 5
-                Conditional_HasStatus { //unlisted: Wet targets always freeze
-                    status Wet
-                    Freeze 1
-                }
-            }
-            AddStatusToElementDamage { //freeze chance on all your ice damage
-                element Ice
-                Freeze [2 .40]
-            }
-            MeleeRevengeDamage {
-                damage 3
-                effects {
-                    Slow 2
-                    Freeze [1, .15]
-                    VisualFXTile IcePoof
-                }
-                elements [
-                    Ice
-                ]
-            }
-            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
-                Conditional_HasStatus {
-                    status Burn
-                    AllStatsUp -1
-                }
-                RemoveStatus Burn
-            }
-            StatusOnUseElementAbility { //upside: cleanse 2 stacks of a random debuff per Ice ability used
-                element Ice
-                PartialCleanse 2
-            }
-            StatusOnUseBasicAttack { //and per basic attack
-                PartialCleanse 2
-            }
-        }
-    }
-}
+//#TEST IcePaws (new) - mine, commented out for testing
+//IcePaws {
+//    name "PASSIVE_ICEASPECT_NAME"
+//    icon IceArmor
+//    desc "PASSIVE_FIXED_ICEELEMENT_DESC"
+//    1 {
+//        passives.overwrite {
+//            InnateElement Ice
+//            ElementImmune Ice
+//            StatusImmunity [Freeze, Slow] //heat wave (Dehydrated) immunity only at tier 2
+//            FreezePiercing 1
+//            AddElementsToBasicAttack Ice
+//            AddStatusToBasicAttack {
+//                Freeze [1 .20]
+//                Slow 2
+//                Conditional_HasStatus { //unlisted: Wet targets always freeze
+//                    status Wet
+//                    Freeze 1
+//                }
+//            }
+//            AddStatusToElementDamage { //freeze chance on all your ice damage
+//                element Ice
+//                Freeze [1 .20]
+//            }
+//            MeleeRevengeDamage {
+//                damage 1
+//                effects {
+//                    Slow 2
+//                    Freeze [1, .05]
+//                    VisualFXTile IcePoof
+//                }
+//                elements [
+//                    Ice
+//                ]
+//            }
+//            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+//                Conditional_HasStatus {
+//                    status Burn
+//                    AllStatsUp -1
+//                }
+//                RemoveStatus Burn
+//            }
+//            StatusOnUseElementAbility { //upside: cleanse 1 stack of a random debuff per Ice ability used
+//                element Ice
+//                PartialCleanse 1
+//            }
+//            StatusOnUseBasicAttack { //and per basic attack
+//                PartialCleanse 1
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_ICEELEMENT2_DESC"
+//        passives.overwrite {
+//            InnateElement Ice
+//            ElementImmune Ice
+//            StatusImmunity [Freeze, Slow] //Dehydrated (HeatWave) is a debuff: the cleanse handles it
+//            FreezePiercing 1
+//            Brace 2
+//            AddElementsToBasicAttack Ice
+//            AddStatusToBasicAttack {
+//                Freeze [1 .5]
+//                Slow 5
+//                Conditional_HasStatus { //unlisted: Wet targets always freeze
+//                    status Wet
+//                    Freeze 1
+//                }
+//            }
+//            AddStatusToElementDamage { //freeze chance on all your ice damage
+//                element Ice
+//                Freeze [2 .40]
+//            }
+//            MeleeRevengeDamage {
+//                damage 3
+//                effects {
+//                    Slow 2
+//                    Freeze [1, .15]
+//                    VisualFXTile IcePoof
+//                }
+//                elements [
+//                    Ice
+//                ]
+//            }
+//            StatusEachTurnBegin { //starting the turn Burning: All Stats Down 1 (lasts the battle), then the fire is put out
+//                Conditional_HasStatus {
+//                    status Burn
+//                    AllStatsUp -1
+//                }
+//                RemoveStatus Burn
+//            }
+//            StatusOnUseElementAbility { //upside: cleanse 2 stacks of a random debuff per Ice ability used
+//                element Ice
+//                PartialCleanse 2
+//            }
+//            StatusOnUseBasicAttack { //and per basic attack
+//                PartialCleanse 2
+//            }
+//        }
+//    }
+//}
 
-LightningPaws {
-    name "PASSIVE_LIGHTNINGASPECT_NAME"
-    icon LightningArmor
-    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
-    1 {
-        passives.overwrite {
-            InnateElement Electric
-            ElementImmune Electric
-            LightningAspectCharge 0
-            AddElementsToBasicAttack Electric
-            AddStatusToBasicAttack {
-                Stun [1 .15]
-            }
-        }
-    }
-    2 {
-        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
-        passives.overwrite {
-            InnateElement Electric
-            ElementImmune Electric
-            LightningAspectCharge 1
-            AddElementsToBasicAttack Electric
-            AddStatusToBasicAttack {
-                Stun [1 .40]
-            }
-            Robot { //energized when hit by electric damage (Lightning Rod 2)
-                allow_energize_self true
-            }
-        }
-    }
-}
+//#TEST LightningPaws (new) - mine, commented out for testing
+//LightningPaws {
+//    name "PASSIVE_LIGHTNINGASPECT_NAME"
+//    icon LightningArmor
+//    desc "PASSIVE_FIXED_LIGHTNINGELEMENT_DESC"
+//    1 {
+//        passives.overwrite {
+//            InnateElement Electric
+//            ElementImmune Electric
+//            LightningAspectCharge 0
+//            AddElementsToBasicAttack Electric
+//            AddStatusToBasicAttack {
+//                Stun [1 .15]
+//            }
+//        }
+//    }
+//    2 {
+//        desc "PASSIVE_FIXED_LIGHTNINGELEMENT2_DESC"
+//        passives.overwrite {
+//            InnateElement Electric
+//            ElementImmune Electric
+//            LightningAspectCharge 1
+//            AddElementsToBasicAttack Electric
+//            AddStatusToBasicAttack {
+//                Stun [1 .40]
+//            }
+//            Robot { //energized when hit by electric damage (Lightning Rod 2)
+//                allow_energize_self true
+//            }
+//        }
+//    }
+//}
 
 One {
     desc "PASSIVE_FIXED_ONE_DESC"

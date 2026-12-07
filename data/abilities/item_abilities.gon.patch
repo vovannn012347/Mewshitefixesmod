@@ -22,94 +22,103 @@ wp_BucketOfAcid {
     }
 }
 
-//=== aux instead of the CurrentWeaponDamageUp status (same mechanism as wp_ObsidianChunk) ===
-wp_AlienBlaster {
-    self_damage {
-        effects.overwrite {
-            LateStatusApplication {
-                AddWeaponAux 1
-            }
-        }
-    }
+//#TEST wp_AlienBlaster (new) - mine, commented out for testing
+////=== aux instead of the CurrentWeaponDamageUp status (same mechanism as wp_ObsidianChunk) ===
+//wp_AlienBlaster {
+//    self_damage {
+//        effects.overwrite {
+//            LateStatusApplication {
+//                AddWeaponAux 1
+//            }
+//        }
+//    }
+//
+//    damage_instance {
+//        damage item_aux+1
+//    }
+//}
 
-    damage_instance {
-        damage item_aux+1
-    }
-}
+//#TEST wp_MegaAlienBlaster (new) - mine, commented out for testing
+//wp_MegaAlienBlaster {
+//    self_damage {
+//        effects.overwrite {
+//            LateStatusApplication {
+//                AddWeaponAux 5
+//            }
+//        }
+//    }
+//
+//    damage_instance {
+//        damage item_aux+1
+//    }
+//}
 
-wp_MegaAlienBlaster {
-    self_damage {
-        effects.overwrite {
-            LateStatusApplication {
-                AddWeaponAux 5
-            }
-        }
-    }
+//#TEST wp_FuryArm (new) - mine, commented out for testing
+//wp_FuryArm {
+//    self_damage {
+//        effects.overwrite {
+//            LateStatusApplication {
+//                AddWeaponAux 1
+//            }
+//        }
+//    }
+//
+//    damage_instance {
+//        damage item_aux+1
+//    }
+//}
 
-    damage_instance {
-        damage item_aux+1
-    }
-}
+//#TEST wp_PoisonVial (new) - mine, commented out for testing
+////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+//wp_PoisonVial {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-wp_FuryArm {
-    self_damage {
-        effects.overwrite {
-            LateStatusApplication {
-                AddWeaponAux 1
-            }
-        }
-    }
+//#TEST wp_LacedNeedle (new) - mine, commented out for testing
+//wp_LacedNeedle {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-    damage_instance {
-        damage item_aux+1
-    }
-}
+//#TEST wp_Garbage (new) - mine, commented out for testing
+//wp_Garbage {
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-wp_PoisonVial {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST wp_UraniumRod (new) - mine, commented out for testing
+//wp_UraniumRod {
+//    damage_instance {
+//        elements.append [
+//            Poison
+//        ]
+//    }
+//}
 
-wp_LacedNeedle {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST wp_IrradiatedObject_Poison (new) - mine, commented out for testing
+//wp_IrradiatedObject_Poison { //only the poison variant
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}
 
-wp_Garbage {
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-wp_UraniumRod {
-    damage_instance {
-        elements.append [
-            Poison
-        ]
-    }
-}
-
-wp_IrradiatedObject_Poison { //only the poison variant
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
-
-face_FartFace { //Robo/Steven's Fart Face inherit
-    damage_instance {
-        elements [
-            Poison
-        ]
-    }
-}
+//#TEST face_FartFace (new) - mine, commented out for testing
+//face_FartFace { //Robo/Steven's Fart Face inherit
+//    damage_instance {
+//        elements [
+//            Poison
+//        ]
+//    }
+//}

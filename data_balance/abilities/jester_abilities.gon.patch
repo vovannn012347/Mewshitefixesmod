@@ -1,5 +1,6 @@
-SmartMetronome {
-    cost {
-        mana 2
-    }
-}
+//#TEST SmartMetronome (new) - mine, commented out for testing
+//SmartMetronome {
+//    cost {
+//        mana 2
+//    }
+//}

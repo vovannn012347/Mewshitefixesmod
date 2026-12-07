@@ -1,10 +1,11 @@
-//Suck Stone: at the start of the wearer's turn, drains up to 5 mana from everyone in range (no damage)
-MeStone_Fixed {
-    desc "ITEM_FIXED_MESTONE_FIXED_DESC"
-
-    passives.overwrite {
-        StatusEachTurnBegin {
-            ForceUseAbility tk_SuckStone
-        }
-    }
-}
+//#TEST MeStone_Fixed (new) - mine, commented out for testing
+////Suck Stone: at the start of the wearer's turn, drains up to 5 mana from everyone in range (no damage)
+//MeStone_Fixed {
+//    desc "ITEM_FIXED_MESTONE_FIXED_DESC"
+//
+//    passives.overwrite {
+//        StatusEachTurnBegin {
+//            ForceUseAbility tk_SuckStone
+//        }
+//    }
+//}
