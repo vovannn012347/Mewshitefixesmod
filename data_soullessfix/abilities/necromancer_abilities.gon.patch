@@ -1,29 +1,9 @@
-//Soulless can't take the buff: if the caster did not get AddLeechesStatus (hidden status from vanilla Feed): spawn an invulnerable Steel Leech, or if one is out, buff it (All Stats Up 1)
+//Soulless can't take the buff: after Feed, check whether the caster got AddLeechesStatus (hidden status from
+//vanilla Feed); if not, spawn an invulnerable Steel Leech or buff the existing one (Electrolyze pattern)
 Feed {
-    damage_instance {
-        effects {
-            ApplyToSource {
-                Conditional_HasStatus {
-                    status AddLeechesStatus
-                } Else {
-                    ForceUseAbility Feed_SteelLeech1
-                }
-            }
-        }
-    }
+    chain_ability Feed_BuffCheck
 }
 
-//tier 2: if a Steel Leech is already on the map, buff it (All Stats Up 1 + an extra turn) instead of spawning another
 Feed2 {
-    damage_instance {
-        effects {
-            ApplyToSource {
-                Conditional_HasStatus {
-                    status AddLeechesStatus
-                } Else {
-                    ForceUseAbility Feed_SteelLeech2
-                }
-            }
-        }
-    }
+    chain_ability Feed2_BuffCheck
 }
