@@ -6,7 +6,7 @@ Blocks that also had mana regen lines (Spinnerette, Poop Cat, Paraisaria) are ba
 Text rows in combined.csv.append are left as they are (unused text does nothing).
 
 === BUGFIX PART (data) ===
-1. Unga Bunga (Lord Bunga legible song) - 4 block(s)
+1. [BACK - 2026-12-07, testing] Unga Bunga (Lord Bunga legible song) - 4 block(s)
    data/abilities/special_enemy_abilities.gon.patch::UngaBungaAttach
    data/abilities/special_enemy_abilities.gon.patch::UngaBungaLegible
    data/characters/bosses.gon.patch::LordBunga
