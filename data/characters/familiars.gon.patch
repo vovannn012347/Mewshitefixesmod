@@ -5,10 +5,16 @@ SteelLeech {
     graphics {
         name "FAMILIAR_LEECH_STEEL_NAME"
         tooltip "FAMILIAR_FLY_STEEL_DESC"
+        tint [0.6 0.6 0.6 1] //steel grey
     }
 
     properties {
         kill_required false
+        tag [worm steelleech] //steelleech: Feed 2 (Soulless) checks for an existing Steel Leech
+    }
+
+    ai {
+        brain PlayerBrain //player-controlled, like the druid friends
     }
 
     passives {

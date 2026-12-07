@@ -114,6 +114,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/abilities/butcher_abilities.gon.patch::Burp2_GasCloud
 
 8. [BACK - 2026-12-07, testing] Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze - 16 block(s)
+   + 2026-12-07: Feed 2 with a Steel Leech already out buffs it (All Stats Up 1 + extra turn) via Feed_SteelLeech2 / Feed_SteelLeechBuff; Steel Leech is player-controlled and grey
    data/abilities/abilities.gon.patch::Soulless_MarkAllEnemies
    data/abilities/abilities.gon.patch::Feed_SteelLeech
    data/abilities/butcher_abilities.gon.patch::Sharpen
