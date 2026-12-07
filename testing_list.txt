@@ -1,5 +1,5 @@
 Commented out for testing - 2026-12-07
-Active now: your initial version + Rainbow's Dynamic Music and Spawning Animations + your own later commits (Hunter tint, Spinnerette 0%).
+Active now: your initial version + Rainbow's Dynamic Music and Spawning Animations + your own later commits (Hunter tint 0.13). Spinnerette's "chance 0%" is commented out together with my spawn replacement it belonged to.
 Every commented block starts with a line "//#TEST <name> (new|changed)". "changed" = your original is active right above it.
 To test a block: remove the active original above it (if any), then remove the leading // from the block lines.
 Text rows in combined.csv.append are left as they are (unused text does nothing).
