@@ -1,10 +1,11 @@
-//Soulless (BuffImmunity) can't take this buff: a stance switch refreshes the basic attack instead
+//Soulless can't take the buff: if the vanilla status (NextBasicAttackCritsThisTurn) did not stick: a stance switch refreshes the basic attack instead
 Mixup {
     1 {
         passives {
             StatusOnStanceSwitch {
                 Conditional_HasStatus {
-                    status BuffImmunity
+                    status NextBasicAttackCritsThisTurn
+                } Else {
                     RefreshActPoints 1
                 }
             }
@@ -14,7 +15,8 @@ Mixup {
         passives {
             StatusOnStanceSwitch {
                 Conditional_HasStatus {
-                    status BuffImmunity
+                    status NextBasicAttackCritsThisTurn
+                } Else {
                     RefreshActPoints 1
                 }
             }

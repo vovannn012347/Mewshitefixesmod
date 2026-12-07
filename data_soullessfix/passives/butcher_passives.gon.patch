@@ -1,10 +1,11 @@
-//Soulless (BuffImmunity) can't take this buff: overheal refreshes the weapon instead
+//Soulless can't take the buff: if the vanilla status (StrengthUp) did not stick: overheal refreshes the weapon instead
 Gurgitator {
     1 {
         passives {
             StatusOnOverHealed {
                 Conditional_HasStatus {
-                    status BuffImmunity
+                    status StrengthUp
+                } Else {
                     RefreshWeaponAbility 1
                 }
             }
@@ -14,7 +15,8 @@ Gurgitator {
         passives {
             StatusOnOverHealed {
                 Conditional_HasStatus {
-                    status BuffImmunity
+                    status StrengthUp
+                } Else {
                     RefreshWeaponAbility 1
                 }
             }

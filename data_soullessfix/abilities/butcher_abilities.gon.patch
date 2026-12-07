@@ -1,9 +1,10 @@
-//Soulless (BuffImmunity) can't take this buff: refresh the weapon instead (Sharpen2 inherits)
+//Soulless can't take the buff: if the vanilla status (CurrentWeaponDamageUp) did not stick: refresh the weapon instead (Sharpen2 inherits)
 Sharpen {
     damage_instance {
         effects {
             Conditional_HasStatus {
-                status BuffImmunity
+                status CurrentWeaponDamageUp
+            } Else {
                 RefreshWeaponAbility 1
             }
         }

@@ -1,10 +1,11 @@
-//Soulless (BuffImmunity) can't take this buff: each spell cast refreshes the weapon instead
+//Soulless can't take the buff: if the vanilla status (CurrentWeaponDamageUp) did not stick: each spell cast refreshes the weapon instead
 Energizer {
     1 {
         passives {
             StatusOnCastSpell {
                 Conditional_HasStatus {
-                    status BuffImmunity
+                    status CurrentWeaponDamageUp
+                } Else {
                     RefreshWeaponAbility 1
                 }
             }
@@ -14,7 +15,8 @@ Energizer {
         passives {
             StatusOnCastSpell {
                 Conditional_HasStatus {
-                    status BuffImmunity
+                    status CurrentWeaponDamageUp
+                } Else {
                     RefreshWeaponAbility 1
                 }
             }

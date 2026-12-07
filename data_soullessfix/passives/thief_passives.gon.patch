@@ -1,21 +1,29 @@
-//Soulless (BuffImmunity) can't take this buff: Marked on all enemies at battle start instead
+//Soulless can't take the buff: if it has no AlphaCat at its first turn start, Marked on all enemies instead (once per battle)
 AlphaStrike {
     1 {
         passives {
-            StatusOnBattleStart {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    ForceUseAbility Soulless_MarkAllEnemies
+            StatusEachTurnBegin {
+                Conditional_OncePerBattle {
+                    key soulless_alphastrike
+                    Conditional_HasStatus {
+                        status AlphaCat
+                    } Else {
+                        ForceUseAbility Soulless_MarkAllEnemies
+                    }
                 }
             }
         }
     }
     2 {
         passives {
-            StatusOnBattleStart {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    ForceUseAbility Soulless_MarkAllEnemies
+            StatusEachTurnBegin {
+                Conditional_OncePerBattle {
+                    key soulless_alphastrike
+                    Conditional_HasStatus {
+                        status AlphaCat
+                    } Else {
+                        ForceUseAbility Soulless_MarkAllEnemies
+                    }
                 }
             }
         }

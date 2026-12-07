@@ -1,4 +1,4 @@
-//=== Electrolyze: if the weapon buff can't stick (Soulless = BuffImmunity, or passives that block it),
+//=== Electrolyze: if the weapon buff can't stick (Soulless, or passives that block it),
 //the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 per discharge this battle ===
 Electrolyze { //Electrolyze2 inherits
     chain_ability Electrolyze_BuffCheck
@@ -63,12 +63,13 @@ Electrolyze_Discharge {
     }
 }
 
-//Soulless (BuffImmunity) can't take this buff: refresh the weapon instead (Hone2 already refreshes)
+//Soulless can't take the buff: if the vanilla status (CurrentWeaponDamageUp) did not stick, refresh the weapon instead (Hone2 already refreshes)
 Hone {
     damage_instance {
         effects {
             Conditional_HasStatus {
-                status BuffImmunity
+                status CurrentWeaponDamageUp
+            } Else {
                 RefreshWeaponAbility 1
             }
         }
