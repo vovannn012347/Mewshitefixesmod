@@ -11,27 +11,26 @@ PoisonTips {
     }
 }
 
-//#TEST AlphaStrike (new) - mine, commented out for testing
-////Soulless (BuffImmunity) can't take this buff: Marked on all enemies at battle start instead
-//AlphaStrike {
-//    1 {
-//        passives {
-//            StatusOnBattleStart {
-//                Conditional_HasStatus {
-//                    status BuffImmunity
-//                    ForceUseAbility Soulless_MarkAllEnemies
-//                }
-//            }
-//        }
-//    }
-//    2 {
-//        passives {
-//            StatusOnBattleStart {
-//                Conditional_HasStatus {
-//                    status BuffImmunity
-//                    ForceUseAbility Soulless_MarkAllEnemies
-//                }
-//            }
-//        }
-//    }
-//}
+//Soulless (BuffImmunity) can't take this buff: Marked on all enemies at battle start instead
+AlphaStrike {
+    1 {
+        passives {
+            StatusOnBattleStart {
+                Conditional_HasStatus {
+                    status BuffImmunity
+                    ForceUseAbility Soulless_MarkAllEnemies
+                }
+            }
+        }
+    }
+    2 {
+        passives {
+            StatusOnBattleStart {
+                Conditional_HasStatus {
+                    status BuffImmunity
+                    ForceUseAbility Soulless_MarkAllEnemies
+                }
+            }
+        }
+    }
+}

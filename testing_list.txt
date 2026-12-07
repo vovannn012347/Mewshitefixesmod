@@ -113,7 +113,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/abilities/butcher_abilities.gon.patch::Burp2
    data/abilities/butcher_abilities.gon.patch::Burp2_GasCloud
 
-8. Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze - 16 block(s)
+8. [BACK - 2026-12-07, testing] Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze - 16 block(s)
    data/abilities/abilities.gon.patch::Soulless_MarkAllEnemies
    data/abilities/abilities.gon.patch::Feed_SteelLeech
    data/abilities/butcher_abilities.gon.patch::Sharpen

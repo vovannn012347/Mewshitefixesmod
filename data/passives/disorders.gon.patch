@@ -82,12 +82,11 @@ FelineAids {
     }
 }
 
-//#TEST Soulless (new) - mine, commented out for testing
-////Soulless: immune to Permanent Madness from any source (like Brave's StatusImmunity [... PermanentMadness])
-//Soulless {
-//    desc "DISORDER_FIXED_SOULLESS_DESC" //hints at the Soulless fallbacks (buff abilities do something else for it)
-//
-//    passives {
-//        StatusImmunity [PermanentMadness]
-//    }
-//}
+//Soulless: immune to Permanent Madness from any source (like Brave's StatusImmunity [... PermanentMadness])
+Soulless {
+    desc "DISORDER_FIXED_SOULLESS_DESC" //hints at the Soulless fallbacks (buff abilities do something else for it)
+
+    passives {
+        StatusImmunity [PermanentMadness]
+    }
+}
