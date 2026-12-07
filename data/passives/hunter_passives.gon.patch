@@ -39,7 +39,6 @@ TaintedMother {
 //only if you did not basic attack this turn, all saved attacks are doubled -> 2 * (saved + unused)
 Quiver {
     2 {
-        desc "PASSIVE_FIXED_QUIVER2_DESC"
         passives.overwrite {
             Quiver 1
             StatusOnTurnEndIfDidntCastAbilityTypes {
