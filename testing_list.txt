@@ -300,3 +300,4 @@ S2. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s) (was i
    data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShop
    data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShopSpecialDay
 
+Steel Leech interactions to test: Remote Detonator (invulnerable familiar may survive its own explosion), Replace, Upgrade, Druid Swap
