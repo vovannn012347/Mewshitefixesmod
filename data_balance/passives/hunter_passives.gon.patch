@@ -1,0 +1,22 @@
+//Quiver: tier 1 stays vanilla (Quiver 1 saves every unused basic attack, extra attack credits included);
+//tier 2 (vanilla Quiver 2 just saved 2 whenever you hadn't attacked): vanilla saving as in tier 1, then at turn end,
+//only if this cat has not basic attacked this battle (hidden tag set on its first basic attack), all saved attacks are doubled
+Quiver {
+    2 {
+        passives.overwrite {
+            Quiver 1
+            StatusOnUseBasicAttack {
+                ApplyPassives {
+                    AddHiddenTag quiver_attacked
+                }
+            }
+            StatusEachTurnEnd {
+                Conditional_HasTag {
+                    tag quiver_attacked
+                } Else {
+                    DoubleStatus Quivered
+                }
+            }
+        }
+    }
+}

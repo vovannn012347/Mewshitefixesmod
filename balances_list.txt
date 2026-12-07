@@ -59,3 +59,4 @@
 XXXperimental changes:
 +(balance)experiment x: now also randomly applies stas up or stats down... permanently
 +(balance)exeperimental treatments: now brittle and apply stat ups and stat downs when broken as stated in their description effects... albeit randomly
++(balance)quiver 2: saves unused basic attacks like tier 1 (extra attack credits included), then at turn end doubles all saved attacks if the cat has not basic attacked this battle (hidden tag on first basic attack); vanilla description kept
