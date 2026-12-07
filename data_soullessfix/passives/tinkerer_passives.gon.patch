@@ -1,0 +1,23 @@
+//Soulless (BuffImmunity) can't take this buff: each spell cast refreshes the weapon instead
+Energizer {
+    1 {
+        passives {
+            StatusOnCastSpell {
+                Conditional_HasStatus {
+                    status BuffImmunity
+                    RefreshWeaponAbility 1
+                }
+            }
+        }
+    }
+    2 {
+        passives {
+            StatusOnCastSpell {
+                Conditional_HasStatus {
+                    status BuffImmunity
+                    RefreshWeaponAbility 1
+                }
+            }
+        }
+    }
+}

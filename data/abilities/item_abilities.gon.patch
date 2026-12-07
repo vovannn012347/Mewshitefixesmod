@@ -22,52 +22,6 @@ wp_BucketOfAcid {
     }
 }
 
-//#TEST wp_AlienBlaster (new) - mine, commented out for testing
-////=== aux instead of the CurrentWeaponDamageUp status (same mechanism as wp_ObsidianChunk) ===
-//wp_AlienBlaster {
-//    self_damage {
-//        effects.overwrite {
-//            LateStatusApplication {
-//                AddWeaponAux 1
-//            }
-//        }
-//    }
-//
-//    damage_instance {
-//        damage item_aux+1
-//    }
-//}
-
-//#TEST wp_MegaAlienBlaster (new) - mine, commented out for testing
-//wp_MegaAlienBlaster {
-//    self_damage {
-//        effects.overwrite {
-//            LateStatusApplication {
-//                AddWeaponAux 5
-//            }
-//        }
-//    }
-//
-//    damage_instance {
-//        damage item_aux+1
-//    }
-//}
-
-//#TEST wp_FuryArm (new) - mine, commented out for testing
-//wp_FuryArm {
-//    self_damage {
-//        effects.overwrite {
-//            LateStatusApplication {
-//                AddWeaponAux 1
-//            }
-//        }
-//    }
-//
-//    damage_instance {
-//        damage item_aux+1
-//    }
-//}
-
 //=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
 wp_PoisonVial {
     damage_instance {

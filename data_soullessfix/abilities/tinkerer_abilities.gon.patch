@@ -1,0 +1,76 @@
+//=== Electrolyze: if the weapon buff can't stick (Soulless = BuffImmunity, or passives that block it),
+//the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 per discharge this battle ===
+Electrolyze { //Electrolyze2 inherits
+    chain_ability Electrolyze_BuffCheck
+}
+
+//runs after Electrolyze: did the hidden weapon status stick?
+Electrolyze_BuffCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status CurrentWeaponAddElectricElement
+            } Else {
+                //Force (queued, normal cast) so cast_count counts it; Immediate skips cast bookkeeping
+                ForceUseAbility Electrolyze_Discharge
+            }
+        }
+    }
+}
+
+//arcs into every neighbouring tile like an Electric Nail; the area grows by .25 per discharge this battle
+//(area 1 = the 4 neighbours, 2 after 4 discharges, 3 after 8...), damage 3 = what the weapon would have gained
+Electrolyze_Discharge {
+    template spell
+
+    graphics {
+        particle Bolt
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode none
+        aoe_mode standard
+        min_aoe 1
+        max_aoe "1+X*.25"
+        aoe_considers_character_size true
+        aoe_excludes_self true
+        X_is cast_count
+    }
+
+    damage_instance {
+        damage 3
+        type spell
+        elements [
+            Electric
+        ]
+    }
+}
+
+//Soulless (BuffImmunity) can't take this buff: refresh the weapon instead (Hone2 already refreshes)
+Hone {
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status BuffImmunity
+                RefreshWeaponAbility 1
+            }
+        }
+    }
+}

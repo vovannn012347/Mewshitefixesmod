@@ -113,23 +113,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/abilities/butcher_abilities.gon.patch::Burp2
    data/abilities/butcher_abilities.gon.patch::Burp2_GasCloud
 
-8. [BACK - 2026-12-07, testing] Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze - 16 block(s)
-   data/abilities/abilities.gon.patch::Soulless_MarkAllEnemies
-   data/abilities/abilities.gon.patch::Feed_SteelLeech
-   data/abilities/butcher_abilities.gon.patch::Sharpen
-   data/abilities/necromancer_abilities.gon.patch::Feed
-   data/abilities/necromancer_abilities.gon.patch::Feed2
-   data/abilities/tinkerer_abilities.gon.patch::Electrolyze
-   data/abilities/tinkerer_abilities.gon.patch::Electrolyze_BuffCheck
-   data/abilities/tinkerer_abilities.gon.patch::Electrolyze_Discharge
-   data/abilities/tinkerer_abilities.gon.patch::Hone
-   data/characters/familiars.gon.patch::SteelLeech
-   data/passives/butcher_passives.gon.patch::Gurgitator
-   data/passives/disorders.gon.patch::Soulless
-   data/passives/hunter_passives.gon.patch::HawkEye
-   data/passives/monk_passives.gon.patch::Mixup
-   data/passives/thief_passives.gon.patch::AlphaStrike
-   data/passives/tinkerer_passives.gon.patch::Energizer
+8. [MOVED to data_soullessfix - tested OK 2026-12-07] Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze
 
 9. Demoman 2 fixed description - 1 block(s)
    data/passives/tinkerer_passives.gon.patch::DemoMan (your original restored above it)
@@ -153,13 +137,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/passives/disorders.gon.patch::Ebola
    data/passives/disorders.gon.patch::Infestation
 
-13. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s)
-   data/abilities/item_abilities.gon.patch::wp_AlienBlaster
-   data/abilities/item_abilities.gon.patch::wp_MegaAlienBlaster
-   data/abilities/item_abilities.gon.patch::wp_FuryArm
-   data/items/weapons.gon.patch::AlienBlaster
-   data/items/weapons.gon.patch::MegaAlienBlaster
-   data/items/weapons.gon.patch::RoboticArm
+13. [MOVED to data_soullessfix - active, tested OK 2026-12-01] Alien Blaster / Mega Alien Blaster / Robotic Arm use aux
 
 14. Liquid Metal dodge/death animations - 1 block(s)
    data/items/trinkets.gon.patch::LiquidMetal (your original restored above it)
@@ -193,6 +171,37 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data_balance/abilities/colorless_abilities.gon.patch::Metronome
    data_balance/abilities/colorless_abilities.gon.patch::Metronome2
    data_balance/abilities/jester_abilities.gon.patch::SmartMetronome
+
+
+=== SOULLESS FIX PART (data_soullessfix) ===
+Fixes for things that broke on Soulless (BuffImmunity): buff abilities get a fallback, weapon stacking uses aux instead of a status.
+All active (uncommented).
+S1. Soulless rework + Electrolyze - 16 block(s) (was item 8)
+   data_soullessfix/abilities/abilities.gon.patch::Soulless_MarkAllEnemies
+   data_soullessfix/abilities/abilities.gon.patch::Feed_SteelLeech
+   data_soullessfix/abilities/butcher_abilities.gon.patch::Sharpen
+   data_soullessfix/abilities/necromancer_abilities.gon.patch::Feed
+   data_soullessfix/abilities/necromancer_abilities.gon.patch::Feed2
+   data_soullessfix/abilities/tinkerer_abilities.gon.patch::Electrolyze
+   data_soullessfix/abilities/tinkerer_abilities.gon.patch::Electrolyze_BuffCheck
+   data_soullessfix/abilities/tinkerer_abilities.gon.patch::Electrolyze_Discharge
+   data_soullessfix/abilities/tinkerer_abilities.gon.patch::Hone
+   data_soullessfix/characters/familiars.gon.patch::SteelLeech
+   data_soullessfix/passives/butcher_passives.gon.patch::Gurgitator
+   data_soullessfix/passives/disorders.gon.patch::Soulless
+   data_soullessfix/passives/hunter_passives.gon.patch::HawkEye
+   data_soullessfix/passives/monk_passives.gon.patch::Mixup
+   data_soullessfix/passives/thief_passives.gon.patch::AlphaStrike
+   data_soullessfix/passives/tinkerer_passives.gon.patch::Energizer
+   text: FAMILIAR_LEECH_STEEL_NAME, DISORDER_FIXED_SOULLESS_DESC
+
+S2. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s) (was item 13)
+   data_soullessfix/abilities/item_abilities.gon.patch::wp_AlienBlaster
+   data_soullessfix/abilities/item_abilities.gon.patch::wp_MegaAlienBlaster
+   data_soullessfix/abilities/item_abilities.gon.patch::wp_FuryArm
+   data_soullessfix/items/weapons.gon.patch::AlienBlaster
+   data_soullessfix/items/weapons.gon.patch::MegaAlienBlaster
+   data_soullessfix/items/weapons.gon.patch::RoboticArm
 
 
 === BALANCE PART (data_balance) ===

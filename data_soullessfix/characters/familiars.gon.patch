@@ -1,0 +1,17 @@
+//invulnerable leech, made like SteelFly (variant of the charmed familiar + AllDamageImmune_IncludingSpeculative)
+SteelLeech {
+    variant_of CharmedLeech
+
+    graphics {
+        name "FAMILIAR_LEECH_STEEL_NAME"
+        tooltip "FAMILIAR_FLY_STEEL_DESC"
+    }
+
+    properties {
+        kill_required false
+    }
+
+    passives {
+        AllDamageImmune_IncludingSpeculative 1
+    }
+}
