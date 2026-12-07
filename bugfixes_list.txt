@@ -106,7 +106,7 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +(bugfix)Protect the Weak 2: threshold 10 HP (description says 10, data had 5)
 +(bugfix)Mind Control: extra turn now works
 +(update)Electrolyze (Soulless fallback): discharge arc around the cat, area +.25 per discharge
-+Soulless and similar abilities rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike/Bullseye Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose (creepycat behavior)
++Soulless and similar abilities rework: Hone/Sharpen/Energizer/Gurgitator refresh weapon, Mixup refreshes basic attack, First Strike / Bullseye consumable Mark all enemies, Feed spawns an invulnerable Steel Leech, immune to Permanent Madness; Call Over / Meow unchanged on purpose (creepycat behavior)
 
 //built in from Rainbow's "Dynamic Music and Spawning Animations" (not on Nexus, not seen in moddb as claimed by Rainbow, i tried to be nice and im player-centered, so i do not need an explicit permission to apply fuking FIXES, those are not genuine ideas but cut content), 2026-12-02:
 +-(bugfix)Disable "AI Visualization" on a variety of boss spells that consist of transformations (thus, no need to do so) or that don't inherently target units (such as Johnny's cries). AI Visualization highlights tiles that a spell or ability targets - This has no impact on gameplay.

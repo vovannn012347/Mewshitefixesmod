@@ -1,0 +1,4 @@
+//Soulless can't take the Bullseye buffs (MaxAccuracy / AllDamageCrits): check after use and mark all enemies instead
+cm_Bullseye {
+    chain_ability cm_Bullseye_BuffCheck
+}

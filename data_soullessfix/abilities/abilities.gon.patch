@@ -262,3 +262,28 @@ Feed_SteelLeechNewBuff2 {
         }
     }
 }
+
+//runs after the Bullseye consumable: did AllDamageCrits stick? no (Soulless) -> Marked on all enemies
+cm_Bullseye_BuffCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status AllDamageCrits
+            } Else {
+                ForceUseAbility Soulless_MarkAllEnemies
+            }
+        }
+    }
+}
+
