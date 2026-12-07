@@ -180,16 +180,15 @@ HitlerHead {
 	
 }
 
-//#TEST LordBunga (new) - mine, commented out for testing
-////unga bunga: at battle start a hostile Lord Bunga (Ice Age boss) attaches a listener to the cats;
-////a cat with 0 or less intelligence then switches his song to the legible radio edit (once per battle)
-//LordBunga {
-//    passives {
-//        StatusOnBattleStart {
-//            ForceUseAbility UngaBungaAttach
-//        }
-//    }
-//}
+//unga bunga: at battle start a hostile Lord Bunga (Ice Age boss) attaches a listener to the cats;
+//a cat with 0 or less intelligence then switches his song to the legible radio edit (once per battle)
+LordBunga {
+    passives {
+        StatusOnBattleStart {
+            ForceUseAbility UngaBungaAttach
+        }
+    }
+}
 
 //#TEST BomberRat (new) - mine, commented out for testing
 ////=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===

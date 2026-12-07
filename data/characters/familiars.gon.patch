@@ -1,27 +1,3 @@
-//invulnerable leech, made like SteelFly (variant of the charmed familiar + AllDamageImmune_IncludingSpeculative)
-SteelLeech {
-    variant_of CharmedLeech
-
-    graphics {
-        name "FAMILIAR_LEECH_STEEL_NAME"
-        tooltip "FAMILIAR_FLY_STEEL_DESC"
-        tint [0.6 0.6 0.6 1] //steel grey
-    }
-
-    properties {
-        kill_required false
-        tag [worm steelleech] //steelleech: Feed 2 (Soulless) checks for an existing Steel Leech
-    }
-
-    ai {
-        brain PlayerBrain //player-controlled, like the druid friends
-    }
-
-    passives {
-        AllDamageImmune_IncludingSpeculative 1
-    }
-}
-
 //#TEST Catbot (new) - mine, commented out for testing
 ////=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
 //Catbot {

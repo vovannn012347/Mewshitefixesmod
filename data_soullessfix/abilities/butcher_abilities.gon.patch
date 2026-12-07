@@ -1,0 +1,11 @@
+//Soulless (BuffImmunity) can't take this buff: refresh the weapon instead (Sharpen2 inherits)
+Sharpen {
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status BuffImmunity
+                RefreshWeaponAbility 1
+            }
+        }
+    }
+}

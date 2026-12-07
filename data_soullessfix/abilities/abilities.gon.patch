@@ -1,0 +1,119 @@
+//Soulless fallback for First Strike / Bullseye: Marked 1 on every enemy (same targeting as elite_AbsorbantAbility)
+Soulless_MarkAllEnemies {
+    template targeted_status
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        aoe_mode all
+        target_mode none
+        aoe_restrictions enemies_only
+    }
+
+    damage_instance {
+        damage 0
+        effects {
+            Marked 1
+        }
+    }
+}
+
+//Soulless fallback for Feed: an invulnerable leech next to the caster (like Steel Ball's Steel Fly)
+Feed_SteelLeech {
+    template spawn
+
+    tags [summon]
+
+    graphics {
+        animation none
+        lob true
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode random_tile
+        min_range 1
+        max_range 2
+        max_aoe 0
+        aoe_restrictions [exclude_blocking]
+    }
+
+    spawn {
+        object SteelLeech
+        faction self
+    }
+}
+
+//Soulless Feed 2: counts living Steel Leeches (X, like Zaratana's rock count); none -> spawn one, otherwise buff them
+Feed_SteelLeech2 {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        X_is custom
+    }
+
+    bonus_passives {
+        XIsLivingCharactersWithTag steelleech
+    }
+
+    self_damage {
+        effects {
+            Conditional_FormulaIsPositive {
+                formula "X"
+                ForceUseAbility Feed_SteelLeechBuff
+            } Else {
+                ForceUseAbility Feed_SteelLeech
+            }
+        }
+    }
+}
+
+//buff for the existing Steel Leech(es): All Stats Up 1 and an extra turn
+Feed_SteelLeechBuff {
+    template targeted_status
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode none
+        aoe_mode all
+        aoe_restrictions [allies_only]
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasTag {
+                tag steelleech
+                AllStatsUp 1
+                TakeExtraTurn 1
+            }
+        }
+    }
+}

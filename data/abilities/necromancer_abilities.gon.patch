@@ -187,34 +187,6 @@ ForbiddenFamine { //ForbiddenFamine2 inherits
     }
 }
 
-//Soulless (BuffImmunity) can't take this buff: spawn an invulnerable Steel Leech instead
-Feed {
-    damage_instance {
-        effects {
-            ApplyToSource {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    ForceUseAbility Feed_SteelLeech
-                }
-            }
-        }
-    }
-}
-
-//tier 2: if a Steel Leech is already on the map, buff it (All Stats Up 1 + an extra turn) instead of spawning another
-Feed2 {
-    damage_instance {
-        effects {
-            ApplyToSource {
-                Conditional_HasStatus {
-                    status BuffImmunity
-                    ForceUseAbility Feed_SteelLeech2
-                }
-            }
-        }
-    }
-}
-
 AnimateDead {
     damage_instance {
         elements [
