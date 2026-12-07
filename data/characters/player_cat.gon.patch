@@ -1,13 +1,5 @@
-//unga bunga: a cat with 0 or less intelligence hears Lord Bunga's song with legible lyrics
-//checked at the start of each of its turns, so a cat dropping to 0 int mid-fight (Path of the Fighter...) also switches it
 PlayerCat {
     passives {
-        StatusEachTurnBegin {
-            Conditional_FormulaIsPositive {
-                formula 1-int
-                ImmediateUseAbility_Instant UngaBungaLegible
-            }
-        }
         //frozen units only take damage from their freezer / freeze piercing: hitting them still builds up Bruise for when they thaw
         AddStatusToBasicAttack { //any basic attack bruises a frozen or slowed target
             Conditional_HasStatus {

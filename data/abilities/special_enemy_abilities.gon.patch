@@ -398,12 +398,12 @@ HitlerHeadTransform {
 	}
 }
 
-//unga bunga: cast by a cat with 0 or less intelligence; only the cat's enemies are checked, so a captured
-//(familiar, allied) Lord Bunga never counts; switches once per battle to iceage_legible (radio edit Mom I Really Hate You on the boss layer)
-UngaBungaLegible {
+//unga bunga: cast by Lord Bunga at battle start on his enemies (the cats); a captured Lord Bunga (familiar) attaches nothing
+UngaBungaAttach {
     template targeted_status
 
     graphics {
+        animation none
     }
 
     cost {
@@ -418,17 +418,42 @@ UngaBungaLegible {
 
     damage_instance {
         effects {
-            Conditional_HasTag {
-                tag lordbunga
-                Conditional_HasStatus {
-                    status CaptureFamiliar
-                } Else {
-                    Conditional_OncePerBattle {
-                        key ungabungalegible
-                        SwitchMusic {
-                            new_music iceage_legible
-                            new_layer boss
-                        }
+            Conditional_SourceHasStatus {
+                status CaptureFamiliar
+            } Else {
+                ApplyPassives {
+                    StatusEachTurnBegin {
+                        UseAbility UngaBungaLegible
+                    }
+                }
+            }
+        }
+    }
+}
+
+//unga bunga listener: at its turn start, a cat with 0 or less intelligence switches the music to iceage_legible
+//(radio edit Mom I Really Hate You on the boss layer), once per battle
+UngaBungaLegible {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        act_points 0
+        move_points 0
+    }
+
+    self_damage {
+        effects {
+            Conditional_FormulaIsPositive {
+                formula "1-int"
+                Conditional_OncePerBattle {
+                    key ungabungalegible
+                    SwitchMusic {
+                        new_music iceage_legible
+                        new_layer boss
                     }
                 }
             }

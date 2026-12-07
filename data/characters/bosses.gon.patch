@@ -162,10 +162,13 @@ HitlerHead {
 	
 }
 
-//hidden tag so cats can find a hostile Lord Bunga (unga bunga legible lyrics)
+//unga bunga: at battle start a hostile Lord Bunga (Ice Age boss) attaches a listener to the cats;
+//a cat with 0 or less intelligence then switches his song to the legible radio edit (once per battle)
 LordBunga {
-    properties {
-        hidden_tag lordbunga
+    passives {
+        StatusOnBattleStart {
+            ForceUseAbility UngaBungaAttach
+        }
     }
 }
 
