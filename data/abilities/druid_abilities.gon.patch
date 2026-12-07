@@ -210,33 +210,31 @@ AntlerSwipe2 { //bonus attack for Elk Form
     }
 }
 
-//#TEST ControlPlantsPartTwo2 (new) - mine, commented out for testing
-////Control Plants 2: after the damage + Poison part, a second whole-map part hits everything standing on grass
-////(food included, no faction restriction) with a 0-damage Poison element, so food on grass turns poisoned
-//ControlPlantsPartTwo2 {
-//    chain_ability ControlPlantsPartThree2
-//}
-//#TEST ControlPlantsPartThree2 (new) - mine, commented out for testing
-//ControlPlantsPartThree2 {
-//    template spell
-//
-//    graphics {
-//        animation none
-//    }
-//
-//    target {
-//        target_mode none
-//        aoe_mode all
-//
-//        aoe_restrictions [character_must_be_affected_by_tile_with_element]
-//        aoe_tile_requires_element Grass
-//    }
-//
-//    damage_instance {
-//        damage 0
-//
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+//Control Plants 2: after the damage + Poison part, a second whole-map part hits everything standing on grass
+//(food included, no faction restriction) with a 0-damage Poison element, so food on grass turns poisoned
+ControlPlantsPartTwo2 {
+    chain_ability ControlPlantsPartThree2
+}
+ControlPlantsPartThree2 {
+    template spell
+
+    graphics {
+        animation none
+    }
+
+    target {
+        target_mode none
+        aoe_mode all
+
+        aoe_restrictions [character_must_be_affected_by_tile_with_element]
+        aoe_tile_requires_element Grass
+    }
+
+    damage_instance {
+        damage 0
+
+        elements [
+            Poison
+        ]
+    }
+}

@@ -816,18 +816,16 @@
 //    }
 //}
 
-//#TEST Metronome (new) - mine, commented out for testing
-//Metronome {
-//    cost {
-//		manacost_cant_be_zero false
-//        mana 3
-//    }
-//}
+Metronome {
+    cost {
+		manacost_cant_be_zero false
+        mana 3
+    }
+}
 
-//#TEST Metronome2 (new) - mine, commented out for testing
-//Metronome2 {
-//    cost {
-//		manacost_cant_be_zero false
-//        mana 3
-//    }
-//}
+Metronome2 {
+    cost {
+		manacost_cant_be_zero false
+        mana 3
+    }
+}

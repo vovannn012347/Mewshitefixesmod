@@ -108,12 +108,11 @@ CultistWasher {
 	}
 }
 
-//#TEST PoisonFrog (new) - mine, commented out for testing
-//PoisonFrog {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
+PoisonFrog {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
 
 //#TEST SkeletonShambler (new) - mine, commented out for testing
 ////0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
@@ -252,17 +251,16 @@ Gorger {
     }
 }
 
-//#TEST Hemlock (new) - mine, commented out for testing
-////Hemlock: attack is the poison spray, which chains into the vanilla shot
-//Hemlock {
-//    graphics {
-//        tooltip "ENEMY_HEMLOCK_FIXED_DESC" //vanilla tooltip never said it poisons
-//    }
-//
-//    abilities {
-//        attack HemPoisonSpray
-//    }
-//}
+//Hemlock: attack is the poison spray, which chains into the vanilla shot
+Hemlock {
+    graphics {
+        tooltip "ENEMY_HEMLOCK_FIXED_DESC" //vanilla tooltip never said it poisons
+    }
+
+    abilities {
+        attack HemPoisonSpray
+    }
+}
 
 //#TEST Rat (new) - mine, commented out for testing
 ////=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===

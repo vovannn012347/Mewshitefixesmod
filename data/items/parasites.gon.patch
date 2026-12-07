@@ -1,15 +1,10 @@
 Tapeworm {
 	desc "PARASITE_FIXED_TAPEWORM_DESC"
     weightless.overwrite true
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
 }
-//#TEST Tapeworm (changed) - mine, commented out for testing
-//Tapeworm {
-//	desc "PARASITE_FIXED_TAPEWORM_DESC"
-//    weightless.overwrite true
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
 
 Cooties {
 	desc "ARMOR_FIXED_COOTIES_DESC"

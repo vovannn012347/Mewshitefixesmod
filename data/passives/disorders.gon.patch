@@ -1,93 +1,86 @@
 //=== Diseases: cure roll at the end of every round (matches the vanilla descriptions); the vanilla end-of-battle roll stays ===
 
-//#TEST CommonCold (new) - mine, commented out for testing
-//CommonCold {
-//    passives {
-//        StatusEachRoundEnd {
-//            CureDisease {
-//                chance 30%
-//                disease CommonCold
-//            }
-//        }
-//    }
-//}
+CommonCold {
+    passives {
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 30%
+                disease CommonCold
+            }
+        }
+    }
+}
 
-//#TEST Flu (new) - mine, commented out for testing
-//Flu {
-//    passives {
-//        StatusEachRoundEnd {
-//            CureDisease {
-//                chance 20%
-//                disease Flu
-//            }
-//        }
-//    }
-//}
+Flu {
+    passives {
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 20%
+                disease Flu
+            }
+        }
+    }
+}
 
-//#TEST Pox (new) - mine, commented out for testing
-//Pox {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//        StatusEachRoundEnd {
-//            CureDisease {
-//                chance 5%
-//                disease Pox
-//            }
-//        }
-//    }
-//}
+Pox {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 5%
+                disease Pox
+            }
+        }
+    }
+}
 
-//#TEST Ebola (new) - mine, commented out for testing
-//Ebola {
-//    passives {
-//        StatusEachRoundEnd {
-//            CureDisease {
-//                chance 5%
-//                disease Ebola
-//            }
-//        }
-//    }
-//}
+Ebola {
+    passives {
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 5%
+                disease Ebola
+            }
+        }
+    }
+}
 
-//#TEST Covid (new) - mine, commented out for testing
-//Covid {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//        StatusEachRoundEnd {
-//            CureDisease {
-//                chance 15%
-//                disease Covid
-//                can_apply_to_anything true
-//            }
-//        }
-//    }
-//}
+Covid {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        StatusEachRoundEnd {
+            CureDisease {
+                chance 15%
+                disease Covid
+                can_apply_to_anything true
+            }
+        }
+    }
+}
 
-//#TEST Infestation (new) - mine, commented out for testing
-////=== Infestation: spawn at the START of the turn (vanilla SpawnEachTurn fires at the end) ===
-////full overwrite here: vanilla has SpawnEachTurn twice, so SpawnEachTurn.overwrite {} can't target both
-////luck: maggot is a good roll, flea is a bad roll (same polarity as vanilla "good false")
-//Infestation {
-//    passives.overwrite {
-//        StatusEachTurnBegin {
-//            Conditional_GoodRoll {
-//                odds .5
-//                ForceUseAbility Infestation_SpawnMaggot
-//            }
-//            Conditional_BadRoll {
-//                odds .15
-//                ForceUseAbility Infestation_SpawnFlea
-//            }
-//        }
-//    }
-//}
+//=== Infestation: spawn at the START of the turn (vanilla SpawnEachTurn fires at the end) ===
+//full overwrite here: vanilla has SpawnEachTurn twice, so SpawnEachTurn.overwrite {} can't target both
+//luck: maggot is a good roll, flea is a bad roll (same polarity as vanilla "good false")
+Infestation {
+    passives.overwrite {
+        StatusEachTurnBegin {
+            Conditional_GoodRoll {
+                odds .5
+                ForceUseAbility Infestation_SpawnMaggot
+            }
+            Conditional_BadRoll {
+                odds .15
+                ForceUseAbility Infestation_SpawnFlea
+            }
+        }
+    }
+}
 
-//#TEST FelineAids (new) - mine, commented out for testing
-//FelineAids {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
+FelineAids {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
 
 //#TEST Soulless (new) - mine, commented out for testing
 ////Soulless: immune to Permanent Madness from any source (like Brave's StatusImmunity [... PermanentMadness])

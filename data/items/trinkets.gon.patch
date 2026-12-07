@@ -37,12 +37,11 @@ ChupacabraTongue {
     }
 }
 
-//#TEST BeeStinger (new) - mine, commented out for testing
-//BeeStinger {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
+BeeStinger {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
 
 TinyPebble {
 	desc "ITEM_FIXED_TINYPEBBLE_DESC"

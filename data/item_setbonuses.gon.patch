@@ -1,6 +1,5 @@
-//#TEST Fecal (new) - mine, commented out for testing
-//Fecal {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
+Fecal {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}

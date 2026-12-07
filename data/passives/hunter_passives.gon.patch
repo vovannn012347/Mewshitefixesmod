@@ -1,40 +1,38 @@
-//#TEST BroodMother (new) - mine, commented out for testing
-//BroodMother {
-//    2 {
-//        passives {
-//            AddPassivesToMinions {
-//                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//            }
-//            AddPassivesToCharmed {
-//                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//            }
-//        }
-//    }
-//}
+BroodMother {
+    2 {
+        passives {
+            AddPassivesToMinions {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+            AddPassivesToCharmed {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+        }
+    }
+}
 
-//#TEST TaintedMother (new) - mine, commented out for testing
-//TaintedMother {
-//    1 {
-//        passives {
-//            AddPassivesToMinions {
-//                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//            }
-//            AddPassivesToCharmed {
-//                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//            }
-//        }
-//    }
-//    2 {
-//        passives {
-//            AddPassivesToMinions {
-//                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//            }
-//            AddPassivesToCharmed {
-//                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//            }
-//        }
-//    }
-//}
+TaintedMother {
+    1 {
+        passives {
+            AddPassivesToMinions {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+            AddPassivesToCharmed {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+        }
+    }
+    2 {
+        passives {
+            AddPassivesToMinions {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+            AddPassivesToCharmed {
+                AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+            }
+        }
+    }
+}
 
 //#TEST HawkEye (new) - mine, commented out for testing
 ////Soulless (BuffImmunity) can't take this buff: Marked on all enemies at battle start instead

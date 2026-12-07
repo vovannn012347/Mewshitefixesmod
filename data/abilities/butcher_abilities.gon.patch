@@ -1,87 +1,81 @@
-//#TEST BadGas (new) - mine, commented out for testing
-////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-//BadGas { //BadGas2 inherits
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+BadGas { //BadGas2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
-//#TEST Burp (new) - mine, commented out for testing
-//Burp { //base and upgrade (rot is close to poison); Burp2 inherits
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+Burp { //base and upgrade (rot is close to poison); Burp2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
-//#TEST DeathWind (new) - mine, commented out for testing
-//DeathWind { //DeathWind2 inherits
-//    damage_instance {
-//        elements.append [
-//            Poison
-//        ]
-//    }
-//}
+DeathWind { //DeathWind2 inherits
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
 
-//#TEST FireFart (new) - mine, commented out for testing
-//FireFart { //FireFart2 inherits
-//    damage_instance {
-//        elements.append [
-//            Poison
-//        ]
-//    }
-//}
+FireFart { //FireFart2 inherits
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
 
 
-//#TEST Burp2 (new) - mine, commented out for testing
-////=== Burp 2 leaves a poison cloud (Gasper's GasCloud: Poison 1 to anything inside, Poison element) ===
-////chained like ChaosStacyAttack -> ChaosStacyAttackChain, in the burp's direction
-//Burp2 {
-//    chain_ability Burp2_GasCloud
-//
-//    //Poison 2 -> 1: the gas cloud adds +1 Poison on top
-//    damage_instance {
-//        effects {
-//            Poison 1
-//        }
-//    }
-//}
+//=== Burp 2 leaves a poison cloud (Gasper's GasCloud: Poison 1 to anything inside, Poison element) ===
+//chained like ChaosStacyAttack -> ChaosStacyAttackChain, in the burp's direction
+Burp2 {
+    chain_ability Burp2_GasCloud
 
-//#TEST Burp2_GasCloud (new) - mine, commented out for testing
-//Burp2_GasCloud {
-//    template spawn
-//
-//    graphics {
-//        animation none
-//        lob true
-//        lob_height 0
-//        lob_yoff -.5
-//    }
-//
-//    cost {
-//        infcantrip true
-//        mana 0
-//    }
-//
-//    target {
-//        target_mode direction
-//        aoe_mode line
-//        min_aoe 1
-//        max_aoe 1
-//        aoe_excludes_self true
-//        aoe_restrictions none
-//    }
-//
-//    spawn {
-//        object GasCloud
-//        faction default
-//        first_turn initiative
-//        layer gas
-//    }
-//}
+    //Poison 2 -> 1: the gas cloud adds +1 Poison on top
+    damage_instance {
+        effects {
+            Poison 1
+        }
+    }
+}
+
+Burp2_GasCloud {
+    template spawn
+
+    graphics {
+        animation none
+        lob true
+        lob_height 0
+        lob_yoff -.5
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode direction
+        aoe_mode line
+        min_aoe 1
+        max_aoe 1
+        aoe_excludes_self true
+        aoe_restrictions none
+    }
+
+    spawn {
+        object GasCloud
+        faction default
+        first_turn initiative
+        layer gas
+    }
+}
 
 //#TEST Sharpen (new) - mine, commented out for testing
 ////Soulless (BuffImmunity) can't take this buff: refresh the weapon instead (Sharpen2 inherits)

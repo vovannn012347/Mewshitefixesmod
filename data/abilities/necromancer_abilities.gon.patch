@@ -178,15 +178,14 @@ ReaperStep2 {
     }
 }
 
-//#TEST ForbiddenFamine (new) - mine, commented out for testing
-////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-//ForbiddenFamine { //ForbiddenFamine2 inherits
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+ForbiddenFamine { //ForbiddenFamine2 inherits
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
 //#TEST Feed (new) - mine, commented out for testing
 ////Soulless (BuffImmunity) can't take this buff: spawn an invulnerable Steel Leech instead

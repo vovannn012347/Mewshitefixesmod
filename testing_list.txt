@@ -2,6 +2,7 @@ Commented out for testing - 2026-12-07
 Active now: your initial version + Rainbow's Dynamic Music and Spawning Animations + your own later commits (Hunter tint 0.13). Spinnerette's "chance 0%" is commented out together with my spawn replacement it belonged to.
 Every commented block starts with a line "//#TEST <name> (new|changed)". "changed" = your original is active right above it.
 To test a block: remove the active original above it (if any), then remove the leading // from the block lines.
+Blocks that also had mana regen lines (Spinnerette, Poop Cat, Paraisaria) are back with those lines still commented (group 3 not tested yet).
 Text rows in combined.csv.append are left as they are (unused text does nothing).
 
 === BUGFIX PART (data) ===
@@ -74,7 +75,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/characters/enemies.gon.patch::LoveBot
    data/characters/enemies.gon.patch::SecurityBot
 
-6. Poison food (pickups) + Poison element on poisonous abilities/items/passives - 73 block(s)
+6. [BACK - tested 2026-12-07] Poison food (pickups) + Poison element on poisonous abilities/items/passives - 73 block(s)
    data/abilities/butcher_abilities.gon.patch: 4 blocks
    data/abilities/colorless_abilities.gon.patch: 2 blocks
    data/abilities/disorder_abilities.gon.patch: 3 blocks
@@ -108,7 +109,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/items/armor_sets.gon.patch::ThiefTattoo (your original restored above it)
    data/items/parasites.gon.patch::Tapeworm (your original restored above it)
 
-7. Burp 2 poison cloud - 2 block(s)
+7. [BACK - tested 2026-12-07] Burp 2 poison cloud - 2 block(s)
    data/abilities/butcher_abilities.gon.patch::Burp2
    data/abilities/butcher_abilities.gon.patch::Burp2_GasCloud
 
@@ -133,7 +134,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 9. Demoman 2 fixed description - 1 block(s)
    data/passives/tinkerer_passives.gon.patch::DemoMan (your original restored above it)
 
-10. Spinnerette spiderlings follow her faction - 3 block(s)
+10. [BACK - tested 2026-12-07] Spinnerette spiderlings follow her faction - 3 block(s)
    data/abilities/special_enemy_abilities.gon.patch::QueenMinis.overwrite
    data/abilities/special_enemy_abilities.gon.patch::SpiderQueen_RevengeSpawn
    data/characters/bosses.gon.patch::SpiderQueen (your original restored above it) [also mana regen]
@@ -144,7 +145,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/abilities/special_enemy_abilities.gon.patch::JohnnyCriesForWashers (your original restored above it)
    data/abilities/special_enemy_abilities.gon.patch::JohnnyBoostsWashers (your original restored above it)
 
-12. Disease cure every round / Infestation at turn start - 6 block(s)
+12. [BACK - tested 2026-12-07] Disease cure every round / Infestation at turn start - 6 block(s)
    data/abilities/disorder_abilities.gon.patch::Infestation_SpawnMaggot
    data/abilities/disorder_abilities.gon.patch::Infestation_SpawnFlea
    data/passives/disorders.gon.patch::CommonCold
@@ -166,11 +167,11 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 15. Tracy's special item rarity - 1 block(s)
    data/item_pools/scaffolding.gon.patch::tracy_houseshop_bonusrare (your original restored above it)
 
-16. Joker Card single JokerCardUsed definition - 2 block(s)
+16. [BACK - tested 2026-12-07] Joker Card single JokerCardUsed definition - 2 block(s)
    data/items/consumables.gon.patch::JokerCardUsed (your original restored above it)
    data/items/consumables.gon.patch::JokerCardUsed (your original restored above it)
 
-17. Cumulative Blast physical_spell - 1 block(s)
+17. [BACK - tested 2026-12-07] Cumulative Blast physical_spell - 1 block(s)
    data/abilities/psychic_abilities.gon.patch::CumulativeBlast
 
 18. Grow Head grows the head - 1 block(s)
@@ -182,10 +183,10 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 20. Counterspell in the colorless pool - 1 block(s)
    data/classes/classes.gon.patch::Colorless
 
-21. Protect the Weak 2 threshold 10 - 1 block(s)
+21. [BACK - tested 2026-12-07] Protect the Weak 2 threshold 10 - 1 block(s)
    data/passives/medic_passives.gon.patch::ProtectTheWeak
 
-22. Metronome / Smart Metronome (your originals restored; split halves commented) - 6 block(s)
+22. [BACK - tested 2026-12-07] Metronome / Smart Metronome (your originals restored; split halves commented) - 6 block(s)
    data/abilities/colorless_abilities.gon.patch::Metronome (your original restored above it)
    data/abilities/colorless_abilities.gon.patch::Metronome2 (your original restored above it)
    data/abilities/jester_abilities.gon.patch::SmartMetronome (your original restored above it)

@@ -1,12 +1,11 @@
-//#TEST ProtectTheWeak (new) - mine, commented out for testing
-////Protect the Weak 2: the description says 10 HP, vanilla data still had 5
-////(key spelled "theshold" like vanilla, since that's the key this passive reads in the vanilla data)
-//ProtectTheWeak {
-//    2 {
-//        passives {
-//            LowHealthAllyDodgeChanceAura {
-//                theshold 10
-//            }
-//        }
-//    }
-//}
+//Protect the Weak 2: the description says 10 HP, vanilla data still had 5
+//(key spelled "theshold" like vanilla, since that's the key this passive reads in the vanilla data)
+ProtectTheWeak {
+    2 {
+        passives {
+            LowHealthAllyDodgeChanceAura {
+                theshold 10
+            }
+        }
+    }
+}

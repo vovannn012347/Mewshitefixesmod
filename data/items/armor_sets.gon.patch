@@ -1,15 +1,10 @@
 ThiefTattoo {
 	desc "ARMOR_FIXED_THIEFTATTOO_DESC"
     weightless.overwrite true
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
 }
-//#TEST ThiefTattoo (changed) - mine, commented out for testing
-//ThiefTattoo {
-//	desc "ARMOR_FIXED_THIEFTATTOO_DESC"
-//    weightless.overwrite true
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
 
 CatWhiskers {
 	desc "ARMOR_FIXED_CATWHISKERS_DESC"

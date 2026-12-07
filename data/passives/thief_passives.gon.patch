@@ -1,16 +1,15 @@
-//#TEST PoisonTips (new) - mine, commented out for testing
-//PoisonTips {
-//    1 {
-//        passives {
-//            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//        }
-//    }
-//    2 {
-//        passives {
-//            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//        }
-//    }
-//}
+PoisonTips {
+    1 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+    2 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+}
 
 //#TEST AlphaStrike (new) - mine, commented out for testing
 ////Soulless (BuffImmunity) can't take this buff: Marked on all enemies at battle start instead

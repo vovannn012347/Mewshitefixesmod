@@ -141,11 +141,10 @@ JestersSoul {
     }
 }
 
-//#TEST DirtyClaws (new) - mine, commented out for testing
-//DirtyClaws {
-//    2 {
-//        passives {
-//            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//        }
-//    }
-//}
+DirtyClaws {
+    2 {
+        passives {
+            AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+        }
+    }
+}

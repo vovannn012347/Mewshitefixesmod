@@ -68,57 +68,51 @@ wp_BucketOfAcid {
 //    }
 //}
 
-//#TEST wp_PoisonVial (new) - mine, commented out for testing
-////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-//wp_PoisonVial {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+wp_PoisonVial {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
-//#TEST wp_LacedNeedle (new) - mine, commented out for testing
-//wp_LacedNeedle {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+wp_LacedNeedle {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
-//#TEST wp_Garbage (new) - mine, commented out for testing
-//wp_Garbage {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+wp_Garbage {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
-//#TEST wp_UraniumRod (new) - mine, commented out for testing
-//wp_UraniumRod {
-//    damage_instance {
-//        elements.append [
-//            Poison
-//        ]
-//    }
-//}
+wp_UraniumRod {
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}
 
-//#TEST wp_IrradiatedObject_Poison (new) - mine, commented out for testing
-//wp_IrradiatedObject_Poison { //only the poison variant
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+wp_IrradiatedObject_Poison { //only the poison variant
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
-//#TEST face_FartFace (new) - mine, commented out for testing
-//face_FartFace { //Robo/Steven's Fart Face inherit
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+face_FartFace { //Robo/Steven's Fart Face inherit
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}

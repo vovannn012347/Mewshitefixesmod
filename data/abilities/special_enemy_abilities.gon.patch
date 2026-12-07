@@ -298,160 +298,149 @@ JohnnyBoostsWashers {
 //}
 
 
-//#TEST QueenMinis.overwrite (new) - mine, commented out for testing
-////=== Spinnerette: spiderlings are real spawns now, so they take the caster's faction ===
-//QueenMinis.overwrite {
-//    template spawn
-//
-//    meta {
-//        name "EABILITY_SPAWNSPIDERLING_NAME"
-//    }
-//
-//    tags [summon]
-//
-//    graphics {
-//        projectile BabySpider
-//        use_rotation false
-//        animation web
-//        lob true
-//    }
-//
-//    target {
-//        target_mode tile
-//        min_range 1
-//        max_range 3
-//
-//        max_aoe 0
-//        max_targets 2
-//        multihit 2
-//        stagger_multihit_targets true
-//
-//        range_excludes_blocking true
-//        aoe_restrictions [exclude_blocking]
-//    }
-//
-//    spawn {
-//        object TinySpider
-//        faction self
-//    }
-//
-//    damage_instance {
-//        ai_base_score 10
-//        custom_additional_ai_weight tile_close_to_enemy
-//    }
-//}
+//=== Spinnerette: spiderlings are real spawns now, so they take the caster's faction ===
+QueenMinis.overwrite {
+    template spawn
 
-//#TEST SpiderQueen_RevengeSpawn (new) - mine, commented out for testing
-////revenge-only: fired by SpiderQueen's StatusOnTookDamage (every hit), not used by her AI patterns
-//SpiderQueen_RevengeSpawn {
-//    template spawn
-//
-//    tags [summon]
-//
-//    graphics {
-//        animation none
-//    }
-//
-//    cost {
-//        infcantrip true
-//        mana 0
-//    }
-//
-//    target {
-//        target_mode random_tile
-//        min_range 1
-//        max_range 2
-//        max_aoe 0
-//        aoe_restrictions [exclude_blocking]
-//    }
-//
-//    spawn {
-//        object TinySpider
-//        faction self
-//    }
-//}
+    meta {
+        name "EABILITY_SPAWNSPIDERLING_NAME"
+    }
 
-//#TEST AlienBeastPuke (new) - mine, commented out for testing
-////=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
-//AlienBeastPuke {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    tags [summon]
 
-//#TEST AlienBeastGoop (new) - mine, commented out for testing
-//AlienBeastGoop {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    graphics {
+        projectile BabySpider
+        use_rotation false
+        animation web
+        lob true
+    }
 
-//#TEST ChubsGoop (new) - mine, commented out for testing
-//ChubsGoop {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    target {
+        target_mode tile
+        min_range 1
+        max_range 3
 
-//#TEST NubsGoop (new) - mine, commented out for testing
-//NubsGoop {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+        max_aoe 0
+        max_targets 2
+        multihit 2
+        stagger_multihit_targets true
 
-//#TEST TrampyDump (new) - mine, commented out for testing
-//TrampyDump {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+        range_excludes_blocking true
+        aoe_restrictions [exclude_blocking]
+    }
 
-//#TEST SpewerBarf_Normal (new) - mine, commented out for testing
-//SpewerBarf_Normal {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    spawn {
+        object TinySpider
+        faction self
+    }
 
-//#TEST SpewerLobbed_Normal (new) - mine, commented out for testing
-//SpewerLobbed_Normal {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    damage_instance {
+        ai_base_score 10
+        custom_additional_ai_weight tile_close_to_enemy
+    }
+}
 
-//#TEST ManglerJab (new) - mine, commented out for testing
-//ManglerJab {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+//revenge-only: fired by SpiderQueen's StatusOnTookDamage (every hit), not used by her AI patterns
+SpiderQueen_RevengeSpawn {
+    template spawn
 
-//#TEST THC_PoisonSwat (new) - mine, commented out for testing
-//THC_PoisonSwat {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    tags [summon]
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode random_tile
+        min_range 1
+        max_range 2
+        max_aoe 0
+        aoe_restrictions [exclude_blocking]
+    }
+
+    spawn {
+        object TinySpider
+        faction self
+    }
+}
+
+//=== Poison element: poisonous hits also poison food on the tile (TransformOnElementInfluence Poison) ===
+AlienBeastPuke {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+AlienBeastGoop {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+ChubsGoop {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+NubsGoop {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+TrampyDump {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+SpewerBarf_Normal {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+SpewerLobbed_Normal {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+ManglerJab {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+THC_PoisonSwat {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
 
 ManglerEnrage {
     template self_buff
@@ -604,101 +593,96 @@ HitlerHeadTransform {
 //    }
 //}
 
-//#TEST HemPoisonSpray (new) - mine, commented out for testing
-////=== Poison element on enemy poison attacks (poisons food on the tiles) ===
-////Hemlock: a poison spray on the target area right before its shot (attack = spray, the shot is chained)
-//HemPoisonSpray {
-//    template lobbed_attack
-//    chain_ability HemShot
-//
-//    graphics {
-//        animation shoot
-//        dont_orient true
-//        projectile Poisonball
-//    }
-//
-//    target {
-//        min_range 1
-//        max_range 3
-//        max_aoe 1
-//        restrictions [must_have_enemy must_have_living_character]
-//    }
-//
-//    damage_instance {
-//        damage 0
-//
-//        effects {
-//            VisualFXTile PoisonPoof
-//        }
-//
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+//=== Poison element on enemy poison attacks (poisons food on the tiles) ===
+//Hemlock: a poison spray on the target area right before its shot (attack = spray, the shot is chained)
+HemPoisonSpray {
+    template lobbed_attack
+    chain_ability HemShot
 
-//#TEST PoisonShot (new) - mine, commented out for testing
-////Mangy / Mummified Mangy: the poison shot becomes an area shot (like the Hunter's Bomb Shot), poison damage type
-//PoisonShot {
-//    target {
-//        max_aoe 1
-//    }
-//
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    graphics {
+        animation shoot
+        dont_orient true
+        projectile Poisonball
+    }
 
-//#TEST PoopCatSpawnPoison (new) - mine, commented out for testing
-////Poop Cat: a poison burst around itself when it spawns in
-//PoopCatSpawnPoison {
-//    template spell
-//
-//    graphics {
-//        animation none
-//        particle none
-//    }
-//
-//    target {
-//        target_mode none
-//        aoe_mode standard
-//        min_range 0
-//        max_range 0
-//        min_aoe 0
-//        max_aoe 1
-//    }
-//
-//    damage_instance {
-//        damage 0
-//
-//        effects {
-//            VisualFXTile PoisonPoof
-//        }
-//
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    target {
+        min_range 1
+        max_range 3
+        max_aoe 1
+        restrictions [must_have_enemy must_have_living_character]
+    }
 
-//#TEST GasBlast (new) - mine, commented out for testing
-////Gassy: poison fart
-//GasBlast {
-//    damage_instance {
-//        elements [
-//            Poison
-//        ]
-//    }
-//}
+    damage_instance {
+        damage 0
 
-//#TEST BloatyExplodey (new) - mine, commented out for testing
-////Bloated Corpse: poison element on its explosion (fart)
-//BloatyExplodey {
-//    damage_instance {
-//        elements.append [
-//            Poison
-//        ]
-//    }
-//}
+        effects {
+            VisualFXTile PoisonPoof
+        }
+
+        elements [
+            Poison
+        ]
+    }
+}
+
+//Mangy / Mummified Mangy: the poison shot becomes an area shot (like the Hunter's Bomb Shot), poison damage type
+PoisonShot {
+    target {
+        max_aoe 1
+    }
+
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+//Poop Cat: a poison burst around itself when it spawns in
+PoopCatSpawnPoison {
+    template spell
+
+    graphics {
+        animation none
+        particle none
+    }
+
+    target {
+        target_mode none
+        aoe_mode standard
+        min_range 0
+        max_range 0
+        min_aoe 0
+        max_aoe 1
+    }
+
+    damage_instance {
+        damage 0
+
+        effects {
+            VisualFXTile PoisonPoof
+        }
+
+        elements [
+            Poison
+        ]
+    }
+}
+
+//Gassy: poison fart
+GasBlast {
+    damage_instance {
+        elements [
+            Poison
+        ]
+    }
+}
+
+//Bloated Corpse: poison element on its explosion (fart)
+BloatyExplodey {
+    damage_instance {
+        elements.append [
+            Poison
+        ]
+    }
+}

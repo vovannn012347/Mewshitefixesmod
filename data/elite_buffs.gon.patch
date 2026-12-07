@@ -29,12 +29,11 @@ Absorbant {//mana suck partcile
 //	}
 //}
 
-//#TEST Creepy (new) - mine, commented out for testing
-//Creepy {
-//    passives {
-//        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
-//    }
-//}
+Creepy {
+    passives {
+        AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
+    }
+}
 
 //#TEST Absorbant2 (new) - mine, commented out for testing
 ////Absorbent, chapter 2: at its turn start its enemies lose 10 mana and take exactly that much damage (Tall Tumor's mana-to-damage)

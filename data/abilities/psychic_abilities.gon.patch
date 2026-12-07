@@ -134,13 +134,12 @@ AncestralRecall2 {
     }
 }
 
-//#TEST CumulativeBlast (new) - mine, commented out for testing
-////Cumulative Blast hits as a physical spell (CumulativeBlast2 inherits)
-//CumulativeBlast {
-//    damage_instance {
-//        type physical_spell
-//    }
-//}
+//Cumulative Blast hits as a physical spell (CumulativeBlast2 inherits)
+CumulativeBlast {
+    damage_instance {
+        type physical_spell
+    }
+}
 
 //#TEST GrowHead (new) - mine, commented out for testing
 ////Grow Head: every cast also grows the head like Naegleria fowleri (CatPartsSizeScale head 1.3) for the rest of the battle.
