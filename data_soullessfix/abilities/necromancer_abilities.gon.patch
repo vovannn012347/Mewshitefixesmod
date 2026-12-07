@@ -1,4 +1,4 @@
-//Soulless can't take the buff: if the caster did not get AddLeechesStatus (hidden status from vanilla Feed): spawn an invulnerable Steel Leech instead
+//Soulless can't take the buff: if the caster did not get AddLeechesStatus (hidden status from vanilla Feed): spawn an invulnerable Steel Leech, or if one is out, buff it (All Stats Up 1)
 Feed {
     damage_instance {
         effects {
@@ -6,7 +6,7 @@ Feed {
                 Conditional_HasStatus {
                     status AddLeechesStatus
                 } Else {
-                    ForceUseAbility Feed_SteelLeech
+                    ForceUseAbility Feed_SteelLeech1
                 }
             }
         }

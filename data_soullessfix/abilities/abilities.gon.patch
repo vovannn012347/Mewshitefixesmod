@@ -104,7 +104,7 @@ Feed_SteelLeechBuff {
     target {
         target_mode none
         aoe_mode all
-        aoe_restrictions [allies_only]
+        aoe_restrictions [allies_only familiars_only] //your own familiars
     }
 
     damage_instance {
@@ -113,6 +113,68 @@ Feed_SteelLeechBuff {
                 tag steelleech
                 AllStatsUp 1
                 TakeExtraTurn 1
+            }
+        }
+    }
+}
+
+//Soulless Feed 1: counts living Steel Leeches; none -> spawn one, otherwise buff them (no extra turn, that's tier 2)
+Feed_SteelLeech1 {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        X_is custom
+    }
+
+    bonus_passives {
+        XIsLivingCharactersWithTag steelleech
+    }
+
+    self_damage {
+        effects {
+            Conditional_FormulaIsPositive {
+                formula "X"
+                ForceUseAbility Feed_SteelLeechBuff1
+            } Else {
+                ForceUseAbility Feed_SteelLeech
+            }
+        }
+    }
+}
+
+//buff for your existing Steel Leech(es), tier 1: All Stats Up 1 only
+Feed_SteelLeechBuff1 {
+    template targeted_status
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode none
+        aoe_mode all
+        aoe_restrictions [allies_only familiars_only] //your own familiars
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasTag {
+                tag steelleech
+                AllStatsUp 1
             }
         }
     }
