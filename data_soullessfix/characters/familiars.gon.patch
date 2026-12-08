@@ -1,16 +1,17 @@
-//invulnerable leech, made like SteelFly (variant of the charmed familiar + AllDamageImmune_IncludingSpeculative)
+//invulnerable leech, made like SteelFly (variant of a charmed familiar + AllDamageImmune_IncludingSpeculative);
+//the larger Beefy Leech (scale 1.5, RemoteLeech on its basic attack); tint above 1 to lighten it (tint multiplies)
 SteelLeech {
-    variant_of CharmedLeech
+    variant_of BeefyCharmedLeech
 
     graphics {
         name "FAMILIAR_LEECH_STEEL_NAME"
         tooltip "FAMILIAR_FLY_STEEL_DESC"
-        tint [0.6 0.6 0.6 1] //steel grey
+        tint [1.6 1.6 1.7 1] //light steel
     }
 
     properties {
         kill_required false
-        tag [worm steelleech] //steelleech: Feed 2 (Soulless) checks for an existing Steel Leech
+        tag [worm steelleech] //steelleech: Feed (Soulless) checks for an existing Steel Leech
     }
 
     ai {
@@ -19,5 +20,51 @@ SteelLeech {
 
     passives {
         AllDamageImmune_IncludingSpeculative 1
+    }
+}
+
+//Feed 2 (Soulless): the sewer Water Leech as an invulnerable, player-controlled familiar;
+//always in its swimming form (no "out of water" state), walks normally, charge attack that steals health
+SteelLeech2 {
+    variant_of WaterLeech
+
+    graphics {
+        name "FAMILIAR_LEECH_STEEL_NAME"
+        tooltip "FAMILIAR_FLY_STEEL_DESC"
+        tint [1.6 1.6 1.7 1] //light steel
+    }
+
+    properties {
+        faction allies
+        inherit_faction true
+        kill_required false
+        corpse_health 1
+        tag [worm steelleech]
+    }
+
+    abilities {
+        move DefaultMove
+        attack SteelLeechDash
+    }
+
+    passives.overwrite {
+        WaterWalk 1
+        AllDamageImmune_IncludingSpeculative 1
+
+        FormChanger {
+            Water {
+                partial_animation_suffix "Water"
+
+                passives {
+                    AddMovement 2
+                }
+            }
+
+            initial_form Water
+        }
+    }
+
+    ai {
+        brain PlayerBrain
     }
 }

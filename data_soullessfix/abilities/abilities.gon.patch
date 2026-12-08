@@ -228,10 +228,23 @@ Feed_SteelLeechBuff2 {
     }
 }
 
-//Feed 2 spawn: a Steel Leech that gets All Stats Up 2 right after spawning
+//Feed 2 spawn: a Steel Leech 2 (sewer Water Leech) that gets All Stats Up 2 right after spawning
 Feed_SteelLeechSpawn2 {
     variant_of Feed_SteelLeech
     chain_ability Feed_SteelLeechNewBuff2
+
+    spawn {
+        object SteelLeech2
+    }
+}
+
+//Steel Leech 2's charge: the Water Leech dash (piercing, Leech 1 = heals by the damage dealt), free for the familiar
+SteelLeechDash {
+    variant_of LeechDash
+
+    cost {
+        mana 0
+    }
 }
 
 //freshly spawned Feed 2 Steel Leech: All Stats Up 2
