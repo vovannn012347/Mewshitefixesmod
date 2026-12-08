@@ -1,12 +1,11 @@
 //invulnerable leech, made like SteelFly (variant of a charmed familiar + AllDamageImmune_IncludingSpeculative);
-//the larger Beefy Leech (scale 1.5, RemoteLeech on its basic attack); tint above 1 to lighten it (tint multiplies)
+//the larger Beefy Leech (scale 1.5, RemoteLeech on its basic attack); whitened like the Steel Fly with a flat tint
 SteelLeech {
     variant_of BeefyCharmedLeech
 
     graphics {
         name "FAMILIAR_LEECH_STEEL_NAME"
         tooltip "FAMILIAR_FLY_STEEL_DESC"
-        tint [1.6 1.6 1.7 1] //light steel
     }
 
     properties {
@@ -20,18 +19,18 @@ SteelLeech {
 
     passives {
         AllDamageImmune_IncludingSpeculative 1
+        EliteFlatTint [.82 .83 .86 .6] //flat (lerp) tint, 60% toward light steel grey, keeps some shading
     }
 }
 
 //Feed 2 (Soulless): the sewer Water Leech as an invulnerable, player-controlled familiar;
-//always in its swimming form (no "out of water" state), walks normally, charge attack that steals health
+//always in its swimming form (no "out of water" state), walks normally, own charge attack with RemoteLeech
 SteelLeech2 {
     variant_of WaterLeech
 
     graphics {
         name "FAMILIAR_LEECH_STEEL_NAME"
         tooltip "FAMILIAR_FLY_STEEL_DESC"
-        tint [1.6 1.6 1.7 1] //light steel
     }
 
     properties {
@@ -50,6 +49,7 @@ SteelLeech2 {
     passives.overwrite {
         WaterWalk 1
         AllDamageImmune_IncludingSpeculative 1
+        EliteFlatTint [.82 .83 .86 .6] //flat (lerp) tint toward light steel grey
 
         FormChanger {
             Water {

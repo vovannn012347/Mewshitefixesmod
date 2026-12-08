@@ -238,12 +238,19 @@ Feed_SteelLeechSpawn2 {
     }
 }
 
-//Steel Leech 2's charge: the Water Leech dash (piercing, Leech 1 = heals by the damage dealt), free for the familiar
+//Steel Leech 2's own charge: the Water Leech dash (piercing, its animations), free, and it transfers health
+//like the charmed leech familiars do (RemoteLeech instead of Leech)
 SteelLeechDash {
     variant_of LeechDash
 
     cost {
         mana 0
+    }
+
+    damage_instance {
+        effects.overwrite {
+            RemoteLeech 1
+        }
     }
 }
 
