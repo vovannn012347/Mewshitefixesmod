@@ -52,3 +52,10 @@ RemoteDetonator2 {
         }
     }
 }
+
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+MechSuitBarrage {
+    target {
+        can_multihit true
+    }
+}

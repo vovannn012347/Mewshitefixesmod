@@ -1,0 +1,24 @@
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+SideSlash {
+    target {
+        can_multihit true
+    }
+}
+
+SideSlash2 {
+    target {
+        can_multihit true
+    }
+}
+
+MeteorSlam {
+    target {
+        can_multihit true
+    }
+}
+
+MeteorSlam2 {
+    target {
+        can_multihit true
+    }
+}

@@ -108,3 +108,16 @@
 //        knockback 2
 //    }
 //}
+
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+ForceCone {
+    target {
+        can_multihit true
+    }
+}
+
+ForceCone2 {
+    target {
+        can_multihit true
+    }
+}

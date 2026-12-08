@@ -1,0 +1,60 @@
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+TankTantrum {
+    target {
+        can_multihit true
+    }
+}
+
+TankTantrum2 {
+    target {
+        can_multihit true
+    }
+}
+
+FaultLine {
+    target {
+        can_multihit true
+    }
+}
+
+FaultLine2 {
+    target {
+        can_multihit true
+    }
+}
+
+Fissure {
+    target {
+        can_multihit true
+    }
+}
+
+Fissure2 {
+    target {
+        can_multihit true
+    }
+}
+
+StoneGaze {
+    target {
+        can_multihit true
+    }
+}
+
+StoneGaze2 {
+    target {
+        can_multihit true
+    }
+}
+
+Earthquake {
+    target {
+        can_multihit true
+    }
+}
+
+Earthquake2 {
+    target {
+        can_multihit true
+    }
+}

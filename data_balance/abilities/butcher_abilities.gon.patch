@@ -1,0 +1,24 @@
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+Roast {
+    target {
+        can_multihit true
+    }
+}
+
+Roast2 {
+    target {
+        can_multihit true
+    }
+}
+
+FireFart {
+    target {
+        can_multihit true
+    }
+}
+
+FireFart2 {
+    target {
+        can_multihit true
+    }
+}

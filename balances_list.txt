@@ -60,3 +60,4 @@ XXXperimental changes:
 +(balance)experiment x: now also randomly applies stas up or stats down... permanently
 +(balance)exeperimental treatments: now brittle and apply stat ups and stat downs when broken as stated in their description effects... albeit randomly
 +(balance)quiver 2: saves unused basic attacks like tier 1 (extra attack credits included), then at turn end doubles all saved attacks if the cat has not basic attacked this battle (hidden tag on first basic attack); vanilla description kept
++(balance)area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack): Side Slash, Tantrum, Meteor Slam, Frost Blast, Wind Slash, Wall of Fire, Thunderburst, Firebolt, Roast, Fire Fart, Air Burst, Gravity Wave, Fault Line, Fissure, Stone Breath, Earthquake, Barrage, Battle Axe, Death's Scythe, Lighter, Hair Spray, Old Extinguisher, Grenade, Mini Nuke, Puzzle Box (upgraded versions included)

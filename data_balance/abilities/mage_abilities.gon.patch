@@ -1,0 +1,60 @@
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+FreezeRay {
+    target {
+        can_multihit true
+    }
+}
+
+FreezeRay2 {
+    target {
+        can_multihit true
+    }
+}
+
+WindSlash {
+    target {
+        can_multihit true
+    }
+}
+
+WindSlash2 {
+    target {
+        can_multihit true
+    }
+}
+
+WallOfFire {
+    target {
+        can_multihit true
+    }
+}
+
+WallOfFire2 {
+    target {
+        can_multihit true
+    }
+}
+
+Thunderburst {
+    target {
+        can_multihit true
+    }
+}
+
+Thunderburst2 {
+    target {
+        can_multihit true
+    }
+}
+
+FireBolt {
+    target {
+        can_multihit true
+    }
+}
+
+FireBolt2 {
+    target {
+        can_multihit true
+    }
+}

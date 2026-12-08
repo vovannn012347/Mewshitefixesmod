@@ -53,3 +53,52 @@
 //        aoe_restrictions.overwrite none
 //    }
 //}
+
+//area attacks hit large units once per tile they cover (can_multihit, as the hunter basic attack)
+wp_BattleAxe {
+    target {
+        can_multihit true
+    }
+}
+
+wp_DeathsScythe {
+    target {
+        can_multihit true
+    }
+}
+
+wp_Lighter {
+    target {
+        can_multihit true
+    }
+}
+
+wp_HairSpray {
+    target {
+        can_multihit true
+    }
+}
+
+wp_OldExtinguisher {
+    target {
+        can_multihit true
+    }
+}
+
+wp_Grenade {
+    target {
+        can_multihit true
+    }
+}
+
+wp_MiniNuke {
+    target {
+        can_multihit true
+    }
+}
+
+wp_PuzzleBox {
+    target {
+        can_multihit true
+    }
+}
