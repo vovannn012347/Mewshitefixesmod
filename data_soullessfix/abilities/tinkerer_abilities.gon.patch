@@ -1,5 +1,5 @@
 //=== Electrolyze: if the weapon buff can't stick (Soulless, or passives that block it),
-//the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 per discharge this battle ===
+//the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 and the damage .5 per discharge this battle ===
 Electrolyze { //Electrolyze2 inherits
     chain_ability Electrolyze_BuffCheck
 }
@@ -30,7 +30,7 @@ Electrolyze_BuffCheck {
 }
 
 //arcs into every neighbouring tile like an Electric Nail; the area grows by .25 per discharge this battle
-//(area 1 = the 4 neighbours, 2 after 4 discharges, 3 after 8...), damage 3 = what the weapon would have gained
+//(area 1 = the 4 neighbours, 2 after 4 discharges, 3 after 8...); damage 3 (what the weapon would have gained) +.5 per discharge this battle
 Electrolyze_Discharge {
     template spell
 
@@ -55,7 +55,7 @@ Electrolyze_Discharge {
     }
 
     damage_instance {
-        damage 3
+        damage "3+X*.5" //+1 damage per 2 discharges this battle (X = cast_count, same as the area)
         type spell
         elements [
             Electric
