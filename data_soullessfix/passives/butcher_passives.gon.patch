@@ -2,7 +2,7 @@
 Gurgitator {
     2 {
         passives {
-            StatusOnOverHealed {
+            StatusOnOverHealed.append {
                 Conditional_HasStatus {
                     status CurrentWeaponDamageUp
                 } Else {
