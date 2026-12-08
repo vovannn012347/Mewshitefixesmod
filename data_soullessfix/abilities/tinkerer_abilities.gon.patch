@@ -1,5 +1,5 @@
 //=== Electrolyze: if the weapon buff can't stick (Soulless, or passives that block it),
-//the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .25 and the damage .5 per discharge this battle ===
+//the charge arcs into the neighbouring tiles instead (like an Electric Nail), the area ramping .5 and the damage 1 per discharge this battle, hitting large units once per tile ===
 Electrolyze { //Electrolyze2 inherits
     chain_ability Electrolyze_BuffCheck
 }
@@ -29,8 +29,9 @@ Electrolyze_BuffCheck {
     }
 }
 
-//arcs into every neighbouring tile like an Electric Nail; the area grows by .25 per discharge this battle
-//(area 1 = the 4 neighbours, 2 after 4 discharges, 3 after 8...); damage 3 (what the weapon would have gained) +.5 per discharge this battle
+//arcs into every neighbouring tile like an Electric Nail; the area grows by .5 per discharge this battle
+//(area 1 = the 4 neighbours, 2 after 2 discharges, 3 after 4...); damage 3 (what the weapon would have gained) +1 per discharge this battle;
+//magic damage (type spell): Magic Damage Up adds to it; large units take a hit per tile
 Electrolyze_Discharge {
     template spell
 
@@ -48,14 +49,15 @@ Electrolyze_Discharge {
         target_mode none
         aoe_mode standard
         min_aoe 1
-        max_aoe "1+X*.25"
+        max_aoe "1+X*.5" //+.5 area per discharge this battle
         aoe_considers_character_size true
         aoe_excludes_self true
         X_is cast_count
+        can_multihit true //a large unit is hit once per tile it covers
     }
 
     damage_instance {
-        damage "3+X*.5" //+1 damage per 2 discharges this battle (X = cast_count, same as the area)
+        damage "3+X" //+1 damage per discharge this battle (X = cast_count, same as the area)
         type spell
         elements [
             Electric
