@@ -1,6 +1,7 @@
 Hunter {
 	innate_passives {
-		EliteFlatTint [red 1]
+		EliteTint [green 0.15]
+		//EliteFlatTint [green 1]
 		//this will get 1% greener with every mod update
 		//EliteTint [1 1 1 1]
 		//this one goes after normal tint is full, maximum green

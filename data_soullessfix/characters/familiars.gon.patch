@@ -21,10 +21,6 @@ SteelLeech {
 		
         AllDamageImmune_IncludingSpeculative 1
         EliteFlatTint [.82 .83 .86 .6] //flat (lerp) tint, 60% toward light steel grey, keeps some shading
-		DebuffImmunity 1
-        BuffImmunity {
-            exclude AllStatsUp
-        }
     }
 }
 
@@ -98,11 +94,6 @@ SteelLeech2 {
         SwimmingFormChange {
             form_in Water
             form_out Out
-        }
-		
-		DebuffImmunity 1
-        BuffImmunity {
-            exclude AllStatsUp
         }
     }
 		
