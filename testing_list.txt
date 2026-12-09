@@ -69,8 +69,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 
 8. [MOVED to data_soullessfix - tested OK 2026-12-07] Soulless rework (weapon refresh, marks, Steel Leech) + Electrolyze
 
-9. Demoman 2 fixed description - 1 block(s)
-   data/passives/tinkerer_passives.gon.patch::DemoMan (your original restored above it)
+9. [ACTIVE 2026-12-09] Demoman: both tiers say "Always craft a bomb." (text only)
 
 10. [BACK - tested 2026-12-07] Spinnerette spiderlings follow her faction - 3 block(s)
    data/abilities/special_enemy_abilities.gon.patch::QueenMinis.overwrite

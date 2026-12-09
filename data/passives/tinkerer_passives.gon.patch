@@ -12,7 +12,7 @@ DemoMan  {
         }
     }
     2 {
-        desc "PASSIVE_DEMOMAN2_DESC"
+        desc "PASSIVE_FIXED_DEMOMAN_DESC" //tier 2 also always crafts a bomb, vanilla text says Tech 1 or less
         passives {
             AlternateCraftingPools {
                 tinkerer_0 tinkerer_0_bombs
@@ -23,29 +23,3 @@ DemoMan  {
         }
     }
 }
-//#TEST DemoMan (changed) - mine, commented out for testing
-//DemoMan  {
-//    desc "PASSIVE_FIXED_DEMOMAN_DESC"
-//
-//    1 {
-//        passives {
-//            AlternateCraftingPools {
-//                tinkerer_0 tinkerer_0_bombs
-//                tinkerer_1 tinkerer_1_bombs
-//                tinkerer_2 tinkerer_2_bombs
-//                tinkerer_3 tinkerer_3_bombs
-//            }
-//        }
-//    }
-//    2 {
-//        desc "PASSIVE_FIXED_DEMOMAN2_DESC"
-//        passives {
-//            AlternateCraftingPools {
-//                tinkerer_0 tinkerer_0_bombs
-//                tinkerer_1 tinkerer_1_bombs
-//                tinkerer_2 tinkerer_2_bombs
-//                tinkerer_3 tinkerer_3_bombs
-//            }
-//        }
-//    }
-//}
