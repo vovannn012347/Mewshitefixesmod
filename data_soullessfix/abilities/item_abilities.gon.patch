@@ -41,18 +41,15 @@ wp_FuryArm {
     }
 }
 
-//Soulless can't take the forced move: checked with a dummy buff (AllStatsUp +1/-1, ForceMoveTowardsEnemies clears too fast); it moves anyway, unanimated, like SCP-173 (Soulless_Move)
+//Soulless can't take the forced move: a dummy buff (AllStatsUp 1) is checked by a chained ability after the hit
+//(effects of one hit are evaluated together, so the check can't be in the same hit); no buff -> Soulless_Move
 //Pawn
 tk_Pawn {
+    chain_ability tk_Pawn_SoullessCheck
+
     damage_instance {
         effects.append {
-            AllStatsUp 1 //dummy buff: Soulless refuses it
-            Conditional_HasStatus {
-                status AllStatsUp
-            } Else {
-                ForceUseAbility Soulless_Move
-            }
-            AllStatsUp -1 //takes the dummy stack back off (Soulless refuses this debuff too)
+            AllStatsUp 1 //dummy buff, Soulless refuses it; tk_Pawn_SoullessCheck reads it after this hit has landed
         }
     }
 }

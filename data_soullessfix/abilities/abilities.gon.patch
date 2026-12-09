@@ -182,3 +182,68 @@ Soulless_Move {
     }
 }
 
+//chained after Crusade: every ally without the dummy buff (Soulless) moves anyway; removes the dummy buff
+Crusade_SoullessCheck {
+    template spell
+
+    graphics {
+        animation none
+        particle none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    target {
+        target_mode none
+        aoe_mode all
+        aoe_considers_character_size false
+        knockback_mode zero
+        aoe_restrictions [allies_only]
+    }
+
+    damage_instance {
+        damage 0
+        type status_spell
+        effects {
+            Conditional_HasStatus {
+                status AllStatsUp
+            } Else {
+                ForceUseAbility Soulless_Move
+            }
+            AllStatsUp -1 //takes the dummy stack back off (Soulless refuses this too)
+        }
+    }
+}
+
+//chained after 1D Chess (Dumb Move) and Pawn: the caster without the dummy buff (Soulless) moves anyway
+DumbMove_SoullessCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status AllStatsUp
+            } Else {
+                ForceUseAbility Soulless_Move
+            }
+            AllStatsUp -1 //takes the dummy stack back off (Soulless refuses this too)
+        }
+    }
+}
+
+tk_Pawn_SoullessCheck {
+    variant_of DumbMove_SoullessCheck
+}
+
