@@ -1,6 +1,8 @@
 -mech suit 2 (fixing pending): instead of costing 0 mana, it summons a better suit (Mech Suit version 2)
  -increased stats, initial armor (shield), Brace
- -death rattle Eject_Explode: ejects the cat (if it has one) and launches it to a random tile, then chains into the normal MechExplode (the vanilla one downs the pilot)
+ -death rattle Eject_Explode (version 2 of MechExplode): vanilla MechExplode already throws the pilot to a random tile 5-7 away
+  and explodes the suit, but its self_damage ApplyToConsumed { Die 1 } downs the pilot; version 2 keeps the random throw
+  and the explosion (ExplodeCharacter_NoDie) and drops the Die, so the cat is just thrown away
  -bonus turn: the game already has champion and elite versions of the mech, test whether those get more turns
 -decrease price on autopilot for tinkerer (ai often does bogus stuff instead)
 
