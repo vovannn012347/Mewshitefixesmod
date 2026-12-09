@@ -41,16 +41,18 @@ wp_FuryArm {
     }
 }
 
-//Soulless can't take the forced move (hidden status ForceMoveTowardsEnemies): it moves anyway, unanimated, like SCP-173 (Soulless_Move)
+//Soulless can't take the forced move: checked with a dummy buff (AllStatsUp +1/-1, ForceMoveTowardsEnemies clears too fast); it moves anyway, unanimated, like SCP-173 (Soulless_Move)
 //Pawn
 tk_Pawn {
     damage_instance {
-        effects {
+        effects.append {
+            AllStatsUp 1 //dummy buff: Soulless refuses it
             Conditional_HasStatus {
-                status ForceMoveTowardsEnemies
+                status AllStatsUp
             } Else {
                 ForceUseAbility Soulless_Move
             }
+            AllStatsUp -1 //takes the dummy stack back off (Soulless refuses this debuff too)
         }
     }
 }
