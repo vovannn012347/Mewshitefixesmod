@@ -57,7 +57,6 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +(bugfix)melted body mutation now gives +2 constitution
 +(bugfix)incorporated acid mod into this
 +(bugfix)fixed previous changes missing descriptons
-+(bugfix)frozen units build up Bruise instead of shrugging hits off: basic attacks and Ice abilities apply Bruise 1 to frozen or slowed units; Freeze and Slow tooltips mention it
 
 === current changes (December 2026) ===
 +(bugfix)fix jonny cultists faction when jonny enslaved (now is ability instead of hardcoded unfixable BS)

@@ -12,10 +12,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/characters/bosses.gon.patch::LordBunga
    audio/music/music_info.gon.patch::iceage_legible
 
-2. Bruise on frozen / slowed units (+ Freeze/Slow tooltips) - 3 block(s)
-   data/characters/player_cat.gon.patch::PlayerCat
-   data/keyword_tooltips.gon.patch::Freeze
-   data/keyword_tooltips.gon.patch::Slow
+2. [MOVED to the balance part - item 41] Bruise on frozen / slowed units
 
 3. Mana regen for enemies (base_mana_regen 0 + mana_matters) - 132 block(s)
    data/characters/bosses.gon.patch: 17 blocks
@@ -299,6 +296,11 @@ S2. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s) (was i
 40. Tracy's food stocks - 2 block(s)
    data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShop
    data_balance/shops/tracy_house_shop.gon.patch::TracyHouseShopSpecialDay
+
+41. Ice paws: Bruise on frozen / slowed units (+ Freeze/Slow tooltips) - 3 block(s) (was item 2)
+   data_balance/characters/player_cat.gon.patch::PlayerCat
+   data_balance/keyword_tooltips.gon.patch::Freeze
+   data_balance/keyword_tooltips.gon.patch::Slow
 
 Steel Leech interactions to test: Remote Detonator (invulnerable familiar may survive its own explosion), Replace, Upgrade, Druid Swap
 

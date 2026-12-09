@@ -28,13 +28,3 @@ EliteBuff_Absorbant {
 //EliteBuff_BossAbsorbant4 {
 //    alias EliteBuff_Absorbant4
 //}
-//#TEST Freeze (new) - mine, commented out for testing
-//Freeze {
-//    tooltip "KEYWORD_FREEZE_FIXED_DESC"
-//}
-//#TEST Slow (new) - mine, commented out for testing
-//Slow {
-//    tooltip_stacks "KEYWORD_SLOW_FIXED_DESC"
-//    tooltip_stackless "KEYWORD_SLOW_FIXED_DESC_STACKLESS"
-//    tooltip_stacks_neg "KEYWORD_SLOW_FIXED_DESC_STACKLESS"
-//}

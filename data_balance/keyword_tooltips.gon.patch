@@ -43,3 +43,15 @@
 //    name "KEYWORD_ELITE_STATIC_NAME"
 //    tooltip "KEYWORD_ELITE_STATIC2_FIXED_DESC"
 //}
+
+//Ice paws balance: frozen / slowed units build up Bruise (with data_balance/characters/player_cat.gon.patch)
+//#TEST Freeze (new) - mine, commented out for testing
+//Freeze {
+//    tooltip "KEYWORD_FREEZE_FIXED_DESC"
+//}
+//#TEST Slow (new) - mine, commented out for testing
+//Slow {
+//    tooltip_stacks "KEYWORD_SLOW_FIXED_DESC"
+//    tooltip_stackless "KEYWORD_SLOW_FIXED_DESC_STACKLESS"
+//    tooltip_stacks_neg "KEYWORD_SLOW_FIXED_DESC_STACKLESS"
+//}
