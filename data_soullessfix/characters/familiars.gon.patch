@@ -10,7 +10,7 @@ SteelLeech {
 
     properties {
         kill_required false
-        tag [worm steelleech] //steelleech: Feed (Soulless) checks for an existing Steel Leech
+        tag [worm steelleech] //steelleech: lets buffs find the Steel Leeches
     }
 
     ai {

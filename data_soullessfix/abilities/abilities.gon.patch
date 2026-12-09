@@ -55,7 +55,7 @@ Feed_SteelLeech {
     }
 }
 
-//runs after Feed: did the leech buff stick? no (Soulless) -> Feed_SteelLeech1
+//runs after Feed: did the leech buff stick? no (Soulless) -> spawn a Steel Leech
 Feed_BuffCheck {
     template self_buff
 
@@ -73,13 +73,13 @@ Feed_BuffCheck {
             Conditional_HasStatus {
                 status AddLeechesStatus
             } Else {
-                ForceUseAbility Feed_SteelLeech1
+                ForceUseAbility Feed_SteelLeech
             }
         }
     }
 }
 
-//runs after Feed 2: did the leech buff stick? no (Soulless) -> Feed_SteelLeech2
+//runs after Feed 2: did the leech buff stick? no (Soulless) -> spawn a Steel Leech 2 with All Stats Up 2
 Feed2_BuffCheck {
     template self_buff
 
@@ -97,132 +97,7 @@ Feed2_BuffCheck {
             Conditional_HasStatus {
                 status AddLeechesStatus
             } Else {
-                ForceUseAbility Feed_SteelLeech2
-            }
-        }
-    }
-}
-
-//Soulless Feed 1: counts living Steel Leeches (X, like Zaratana's rock count); none -> spawn, otherwise buff
-Feed_SteelLeech1 {
-    template self_buff
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    target {
-        X_is custom
-    }
-
-    bonus_passives {
-        XIsLivingCharactersWithTag steelleech
-    }
-
-    self_damage {
-        effects {
-            Conditional_FormulaIsPositive {
-                formula "X"
-                ForceUseAbility Feed_SteelLeechBuff1
-            } Else {
-                ForceUseAbility Feed_SteelLeech
-            }
-        }
-    }
-}
-
-//Soulless Feed 2: counts living Steel Leeches (X, like Zaratana's rock count); none -> spawn, otherwise buff
-Feed_SteelLeech2 {
-    template self_buff
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    target {
-        X_is custom
-    }
-
-    bonus_passives {
-        XIsLivingCharactersWithTag steelleech
-    }
-
-    self_damage {
-        effects {
-            Conditional_FormulaIsPositive {
-                formula "X"
-                ForceUseAbility Feed_SteelLeechBuff2
-            } Else {
                 ForceUseAbility Feed_SteelLeechSpawn2
-            }
-        }
-    }
-}
-
-//Feed 1 on an existing Steel Leech: All Stats Up 1
-Feed_SteelLeechBuff1 {
-    template targeted_status
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    target {
-        target_mode none
-        aoe_mode all
-        aoe_restrictions [allies_only familiars_only] //your own familiars
-    }
-
-    damage_instance {
-        effects {
-            Conditional_HasTag {
-                tag steelleech
-                AllStatsUp 1
-            }
-        }
-    }
-}
-
-//Feed 2 on an existing Steel Leech: All Stats Up 2 and an extra turn (TakeExtraTurn as Cupid's Arrow)
-Feed_SteelLeechBuff2 {
-    template targeted_status
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    target {
-        target_mode none
-        aoe_mode all
-        aoe_restrictions [allies_only familiars_only] //your own familiars
-    }
-
-    damage_instance {
-        effects {
-            Conditional_HasTag {
-                tag steelleech
-                AllStatsUp 2
-                TakeExtraTurn 1
             }
         }
     }
@@ -242,6 +117,11 @@ Feed_SteelLeechSpawn2 {
 //like the charmed leech familiars do (RemoteLeech instead of Leech)
 SteelLeechDash {
     variant_of LeechDash
+
+    meta {
+        ability_icon Leeches //necromancer Leeches icon (health transfer)
+        type_icon "melee"
+    }
 
     cost {
         mana 0
