@@ -230,8 +230,30 @@ Soulless_MixupCheck {
     }
 }
 
-//chained after Crusade / 1D Chess / Pawn: no dummy weapon damage (Soulless) -> Soulless_Move; removes the dummy stack
-Move_SoullessCheck {
+//used by the unit a forced move (Crusade / 1D Chess / Pawn) was applied to: gives itself a dummy buff
+//(weapon damage: nothing else removes it), then the check reads it after this hit has landed
+MovementTest_SoullessCat {
+    template self_buff
+    chain_ability MovementCheck_SoullessCat
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            CurrentWeaponDamageUp 1
+        }
+    }
+}
+
+//no dummy buff (Soulless) -> Soulless_Move; then takes the dummy stack back off
+MovementCheck_SoullessCat {
     template self_buff
 
     graphics {
@@ -250,7 +272,8 @@ Move_SoullessCheck {
             } Else {
                 ForceUseAbility Soulless_Move
             }
-            CurrentWeaponDamageUp -1 //takes the dummy stack back off (Soulless refuses this too)
+            CurrentWeaponDamageUp -1 //Soulless refuses this too
         }
     }
 }
+
