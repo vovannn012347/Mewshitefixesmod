@@ -67,3 +67,233 @@
 //        }
 //    }
 //}
+
+//Necromancer "power from below": 25% cheaper (rounded up); Dig Up the Dead, Summon Shade, Evil Incarnate,
+//Eternal Servitude, Leech Swarm and Demonic Pact keep vanilla costs; tier-2 variants without their own cost inherit
+MaggotArmy {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+MaggotArmy2 {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+Reanimate {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+Rebirth {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+Pestilence {
+    cost {
+        mana 3 //vanilla 4
+    }
+}
+
+Weakness {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+SoulLink {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+WeAreOne {
+    cost {
+        mana 12 //vanilla 15
+    }
+}
+
+Scare {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+Whisper {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+DarkStep {
+    cost {
+        mana 3 //vanilla 4
+    }
+}
+
+Shriek {
+    cost {
+        mana 7 //vanilla 9
+    }
+}
+
+Seppuku {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+Unearth {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+Unearth2 {
+    cost {
+        mana 3 //vanilla 4
+    }
+}
+
+BloodGeyser {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+SummonBones {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+SummonBones2 {
+    cost {
+        mana 3 //vanilla 4
+    }
+}
+
+Bloodletting {
+    cost {
+        mana 6 //vanilla 8
+    }
+}
+
+Bloodletting2 {
+    cost {
+        mana 3 //vanilla 4
+    }
+}
+
+MassPsychosis {
+    cost {
+        mana 12 //vanilla 15
+    }
+}
+
+MassPsychosis2 {
+    cost {
+        mana 9 //vanilla 11
+    }
+}
+
+Debone {
+    cost {
+        mana 6 //vanilla 7
+    }
+}
+
+Reap {
+    cost {
+        mana 6 //vanilla 7
+    }
+}
+
+Reap2 {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+CarrionShot {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+LifeDrain {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+CoffinFlop {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+DonateBlood {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+Seance {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+GoLimp {
+    cost {
+        mana 3 //vanilla 4
+    }
+}
+
+Curse {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+Hush {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+ReaperStep {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+TradeLife {
+    cost {
+        mana 4 //vanilla 5
+    }
+}
+
+Gravecrawl {
+    cost {
+        mana 6 //vanilla 8
+    }
+}
+
+Gravecrawl2 {
+    cost {
+        mana 5 //vanilla 6
+    }
+}
+
+ClewOfLeeches {
+    cost {
+        mana 6 //vanilla 8
+    }
+}
