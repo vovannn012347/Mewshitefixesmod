@@ -1,4 +1,7 @@
--mech suit 2: bonus turn still to test/decide (Mk II suit, auto eject on death and mana cost are done)
+-mech suit 2 (fixing pending): instead of costing 0 mana, it summons a better suit (Mech Suit version 2)
+ -increased stats, initial armor (shield), Brace
+ -death rattle Eject_Explode: ejects the cat (if it has one) and launches it to a random tile, then chains into the normal MechExplode (the vanilla one downs the pilot)
+ -bonus turn: the game already has champion and elite versions of the mech, test whether those get more turns
 -decrease price on autopilot for tinkerer (ai often does bogus stuff instead)
 
 -unify elite buffs with respective passives
