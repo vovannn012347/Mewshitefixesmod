@@ -1,24 +1,16 @@
-//Soulless can't take the buff: if the vanilla status (NextBasicAttackCritsThisTurn) did not stick: a stance switch refreshes the basic attack instead
+//Soulless can't take the buff: after a stance switch, a separate check reads NextBasicAttackCritsThisTurn; none -> refresh the basic attack
 Mixup {
     1 {
         passives {
             StatusOnStanceSwitch {
-                Conditional_HasStatus {
-                    status NextBasicAttackCritsThisTurn
-                } Else {
-                    RefreshActPoints 1
-                }
+                ForceUseAbility Soulless_MixupCheck
             }
         }
     }
     2 {
         passives {
             StatusOnStanceSwitch {
-                Conditional_HasStatus {
-                    status NextBasicAttackCritsThisTurn
-                } Else {
-                    RefreshActPoints 1
-                }
+                ForceUseAbility Soulless_MixupCheck
             }
         }
     }

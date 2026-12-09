@@ -1,24 +1,16 @@
-//Soulless can't take the buff: if the vanilla status (CurrentWeaponDamageUp) did not stick: each spell cast refreshes the weapon instead
+//Soulless can't take the buff: after a spell, a separate check reads the weapon damage (CurrentWeaponDamageUp); none -> refresh the weapon
 Energizer {
     1 {
         passives {
             StatusOnCastSpell {
-                Conditional_HasStatus {
-                    status CurrentWeaponDamageUp
-                } Else {
-                    RefreshWeaponAbility 1
-                }
+                ForceUseAbility Soulless_WeaponCheck
             }
         }
     }
     2 {
         passives {
             StatusOnCastSpell {
-                Conditional_HasStatus {
-                    status CurrentWeaponDamageUp
-                } Else {
-                    RefreshWeaponAbility 1
-                }
+                ForceUseAbility Soulless_WeaponCheck
             }
         }
     }

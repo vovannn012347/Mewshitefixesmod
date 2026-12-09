@@ -41,7 +41,7 @@ wp_FuryArm {
     }
 }
 
-//Soulless can't take the forced move: a dummy buff (AllStatsUp 1) is checked by a chained ability after the hit
+//Soulless can't take the forced move: a dummy buff (CurrentWeaponDamageUp 1) is checked by a chained ability after the hit
 //(effects of one hit are evaluated together, so the check can't be in the same hit); no buff -> Soulless_Move
 //Pawn
 tk_Pawn {
@@ -49,7 +49,7 @@ tk_Pawn {
 
     damage_instance {
         effects.append {
-            AllStatsUp 1 //dummy buff, Soulless refuses it; tk_Pawn_SoullessCheck reads it after this hit has landed
+            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; tk_Pawn_SoullessCheck reads it after this hit has landed
         }
     }
 }

@@ -209,11 +209,11 @@ Crusade_SoullessCheck {
         type status_spell
         effects {
             Conditional_HasStatus {
-                status AllStatsUp
+                status CurrentWeaponDamageUp
             } Else {
                 ForceUseAbility Soulless_Move
             }
-            AllStatsUp -1 //takes the dummy stack back off (Soulless refuses this too)
+            CurrentWeaponDamageUp -1 //takes the dummy stack back off (Soulless refuses this too)
         }
     }
 }
@@ -234,11 +234,11 @@ DumbMove_SoullessCheck {
     damage_instance {
         effects {
             Conditional_HasStatus {
-                status AllStatsUp
+                status CurrentWeaponDamageUp
             } Else {
                 ForceUseAbility Soulless_Move
             }
-            AllStatsUp -1 //takes the dummy stack back off (Soulless refuses this too)
+            CurrentWeaponDamageUp -1 //takes the dummy stack back off (Soulless refuses this too)
         }
     }
 }
@@ -247,3 +247,50 @@ tk_Pawn_SoullessCheck {
     variant_of DumbMove_SoullessCheck
 }
 
+//runs after Sharpen / Hone (chained) and Energizer / Gurgitator 2 (forced): no weapon damage (Soulless) -> refresh the weapon
+Soulless_WeaponCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status CurrentWeaponDamageUp
+            } Else {
+                RefreshWeaponAbility 1
+            }
+        }
+    }
+}
+
+//runs after a Mixup stance switch (forced): no crit buff (Soulless) -> refresh the basic attack
+Soulless_MixupCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status NextBasicAttackCritsThisTurn
+            } Else {
+                RefreshActPoints 1
+            }
+        }
+    }
+}

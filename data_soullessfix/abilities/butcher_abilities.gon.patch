@@ -1,12 +1,5 @@
-//Soulless can't take the buff: if the vanilla status (CurrentWeaponDamageUp) did not stick: refresh the weapon instead (Sharpen2 inherits)
+//Soulless can't take the buff: a chained check reads the weapon damage (CurrentWeaponDamageUp) after the hit landed;
+//none (Soulless) -> refresh the weapon instead
 Sharpen {
-    damage_instance {
-        effects {
-            Conditional_HasStatus {
-                status CurrentWeaponDamageUp
-            } Else {
-                RefreshWeaponAbility 1
-            }
-        }
-    }
+    chain_ability Soulless_WeaponCheck
 }

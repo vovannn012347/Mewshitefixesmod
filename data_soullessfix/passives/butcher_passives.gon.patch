@@ -1,13 +1,9 @@
-//Soulless can't take the buff: tier 2 only - if the weapon damage (CurrentWeaponDamageUp) did not stick on overheal, refresh the weapon instead
+//Soulless can't take the buff: tier 2 only - after an overheal, a separate check reads the weapon damage; none -> refresh the weapon
 Gurgitator {
     2 {
         passives {
             StatusOnOverHealed.append {
-                Conditional_HasStatus {
-                    status CurrentWeaponDamageUp
-                } Else {
-                    RefreshWeaponAbility 1
-                }
+                ForceUseAbility Soulless_WeaponCheck
             }
         }
     }

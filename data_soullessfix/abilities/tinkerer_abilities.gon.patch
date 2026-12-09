@@ -65,15 +65,8 @@ Electrolyze_Discharge {
     }
 }
 
-//Soulless can't take the buff: if the vanilla status (CurrentWeaponDamageUp) did not stick, refresh the weapon instead (Hone2 already refreshes)
+//Soulless can't take the buff: a chained check reads the weapon damage (CurrentWeaponDamageUp) after the hit landed;
+//none (Soulless) -> refresh the weapon instead (Hone2 already refreshes)
 Hone {
-    damage_instance {
-        effects {
-            Conditional_HasStatus {
-                status CurrentWeaponDamageUp
-            } Else {
-                RefreshWeaponAbility 1
-            }
-        }
-    }
+    chain_ability Soulless_WeaponCheck
 }
