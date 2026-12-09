@@ -210,11 +210,21 @@ Adoubement {
     target {
         min_range 0
     }
+    damage_instance {
+        effects.append {
+            ForceUseAbility AlphaIdle_Apply
+        }
+    }
 }
 
 DivineProtection {
     target {
         min_range 0
+    }
+    damage_instance {
+        effects.append {
+            ForceUseAbility AlphaIdle_Apply
+        }
     }
 }
 
@@ -228,16 +238,63 @@ ChosenWarrior {
     target {
         min_range 0
     }
+    damage_instance {
+        effects.append {
+            ForceUseAbility AlphaIdle_Apply
+        }
+    }
 }
 
 SwiftSanctify {
     target {
         min_range 0
     }
+    damage_instance {
+        effects.append {
+            ForceUseAbility AlphaIdle_Apply
+        }
+    }
 }
 
 GuardianAngel {
     target {
         min_range 0
+    }
+    damage_instance {
+        effects.append {
+            ForceUseAbility AlphaIdle_Apply
+        }
+    }
+}
+
+//Alpha idle stance: whoever the Medic makes the Alpha idles in the collarless stance while it stays the Alpha
+//(run via ForceUseAbility so it lands after this hit's AlphaCat status)
+AlphaIdle_Apply {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            TempPassiveWhileHasStatus {
+                status AlphaCat
+                AlternateIdleAnimation idle //collarless cats have no class idle, so plain idle
+            }
+        }
+    }
+}
+
+GetDown {
+    damage_instance {
+        effects.append {
+            ForceUseAbility AlphaIdle_Apply
+        }
     }
 }
