@@ -42,24 +42,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/characters/guillotina.gon.patch::Guillotina2Head (your original restored above it)
    data/characters/guillotina.gon.patch::Guillotina3Body (your original restored above it)
 
-4. Absorbent elites per chapter + boss Absorbent - 17 block(s)
-   data/abilities/abilities.gon.patch::elite_AbsorbantAbility2
-   data/abilities/abilities.gon.patch::elite_AbsorbantAbility3
-   data/abilities/abilities.gon.patch::elite_AbsorbantAbility4
-   data/boss_elite_buffs.gon.patch::Absorbant
-   data/boss_elite_buffs.gon.patch::Absorbant2
-   data/boss_elite_buffs.gon.patch::Absorbant3
-   data/boss_elite_buffs.gon.patch::Absorbant4
-   data/elite_buffs.gon.patch::Absorbant (your original restored above it)
-   data/elite_buffs.gon.patch::Absorbant2
-   data/elite_buffs.gon.patch::Absorbant3
-   data/elite_buffs.gon.patch::Absorbant4
-   data/keyword_tooltips.gon.patch::EliteBuff_Absorbant2
-   data/keyword_tooltips.gon.patch::EliteBuff_Absorbant3
-   data/keyword_tooltips.gon.patch::EliteBuff_Absorbant4
-   data/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant2
-   data/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant3
-   data/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant4
+4. [MOVED to the balance part - item 42] Absorbent elites per chapter + boss Absorbent
 
 5. 0/0-health enemies get 1 health - 9 block(s)
    data/characters/cat_enemies.gon.patch::SkeletonCat [also mana regen]
@@ -301,6 +284,25 @@ S2. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s) (was i
    data_balance/characters/player_cat.gon.patch::PlayerCat
    data_balance/keyword_tooltips.gon.patch::Freeze
    data_balance/keyword_tooltips.gon.patch::Slow
+
+42. Absorbent elites per chapter + boss Absorbent (was item 4; your original Absorbent rework moved too) - 17 block(s)
+   data_balance/abilities/abilities.gon.patch::elite_AbsorbantAbility2
+   data_balance/abilities/abilities.gon.patch::elite_AbsorbantAbility3
+   data_balance/abilities/abilities.gon.patch::elite_AbsorbantAbility4
+   data_balance/boss_elite_buffs.gon.patch::Absorbant
+   data_balance/boss_elite_buffs.gon.patch::Absorbant2
+   data_balance/boss_elite_buffs.gon.patch::Absorbant3
+   data_balance/boss_elite_buffs.gon.patch::Absorbant4
+   data_balance/elite_buffs.gon.patch::Absorbant (your original restored above it)
+   data_balance/elite_buffs.gon.patch::Absorbant2
+   data_balance/elite_buffs.gon.patch::Absorbant3
+   data_balance/elite_buffs.gon.patch::Absorbant4
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Absorbant2
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Absorbant3
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_Absorbant4
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant2
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant3
+   data_balance/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant4
 
 Steel Leech interactions to test: Remote Detonator (invulnerable familiar may survive its own explosion), Replace, Upgrade, Druid Swap
 

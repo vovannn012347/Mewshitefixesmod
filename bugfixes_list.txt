@@ -96,8 +96,6 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 >fix ocarina music not triggering music passives - not feasible, music passives trigger off cat`s abilities ONLY (needs mewjector engine-level fix, will not touch this)
 +-(lulz)grow head - increase head size cumulatively for the duration of the battle
 
-+(bugfix?)update the absorbent to be less annoying: elite turn start, enemies of that unit only, drain up to 5 mana + that much damage
- +-Absorbent per chapter: chapter 1 as before; Absorbent 2/3/4 (chapters 2/3/4) drain 10/20/all mana as exact damage, boss Absorbent the same per chapter (vanilla GlobalManaBurnAura hit player cats even from a converted boss)
  +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999)
  +enemies from core retain their abilities - core enemy abilities are not changed in the slightest
  >there will be another mod that will make enemy stats MATTER... and will allow enemies do stuff off-script if they can
