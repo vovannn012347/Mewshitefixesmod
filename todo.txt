@@ -23,8 +23,10 @@ tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every
  -Catbot: spawns with a basic attack if you have no weapon to give it (vanilla 8 mana, needs a weapon to be worth it)
  -Drill Down: tier 1 fine (5 mana, infinite straight-line dig); tier 2 costs less and is still a normal drill, no explosion (vanilla: digs into units and explodes for 5 incl. yourself)
  -Eject Button: no self-damage, or 1 at most (vanilla 3 / tier 2 1 mana, explosion damages you)
- -Electric Nail: the nail becomes electrically conductive; replace the hardcoded "arcs whenever any unit spends mana" with StatusOnEnemyCastSpell (exists, used by an elite) for enemies;
-  for allies (no ally-cast trigger found): maybe a mandatory keyed status on all allied spells that uses ImmediateUseAbility - to look into (vanilla 5 / tier 2 3 mana)
+ -Electric Nail: make the nail electrically conductive = passive Metal 1 (what Lightning Rod gives; KEYWORD_METAL "electrically conductive"; the nail now has only Robot 1 + ElectricArcs 1)
+  -> electric damage conducts through it and Volt Tackle can teleport to it; check in game whether that already covers it
+  fallback if not: StatusOnEnemyCastSpell (used by an elite) for enemies; allies have no cast trigger - a keyed status on allied spells via ImmediateUseAbility would stack,
+  and there is no generic aura that hands allies a passive (only fixed ones; closest is AllyBonusAbilityAura, which gives allies an ability) (vanilla 5 / tier 2 3 mana)
  -Eureka tier 2: minimum Tech 3 and Madness 3 (vanilla: tier 1 +3 Tech and Madness 1, tier 2 +3 Tech, 5 mana, once per battle)
  -Experimental Teleporter: 7 -> 4-5 mana, tier 2 3 -> 1 (Mage's teleport costs 6 and has no armor-breaking forced Fly armor gamble)
  -Fresh off the Forge: tier 1 can target allies too, tier 2 costs less (vanilla 5 mana: +7 shield and Burn 3 = 5 HP lost for 2 net armor);
