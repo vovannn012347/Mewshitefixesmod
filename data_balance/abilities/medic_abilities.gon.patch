@@ -41,3 +41,203 @@
 //        }
 //    }
 //}
+
+//Medic -> Paladin: every buff / heal can also target the caster (Alpha abilities included); Baptism stays (multi-hit melee class)
+//Healing Word
+RangedHeal {
+    target {
+        min_range 0
+        aoe_excludes_self false
+    }
+}
+
+RangedHeal2 {
+    meta {
+        desc "ABILITY_FIXED_HEALINGWORD2_DESC"
+    }
+    target {
+        min_range 0
+    }
+}
+
+//Cure Wounds
+MeleeHeal {
+    meta {
+        desc "ABILITY_FIXED_CUREWOUNDS_DESC"
+    }
+    target {
+        target_mode tile //vanilla: melee direction, which can't pick your own tile
+        aoe_mode standard
+        min_aoe 0
+        max_aoe 0
+        min_range 0
+        max_range 1 //you or an adjacent unit, as Grace / Healing Salve
+        aoe_excludes_self false
+    }
+}
+
+MeleeHeal2 {
+    meta {
+        desc "ABILITY_FIXED_CUREWOUNDS2_DESC"
+    }
+    target {
+        target_mode none //centred on you; vanilla cross shape kept
+        min_aoe 0
+        max_aoe 1
+    }
+}
+
+Anoint {
+    meta {
+        desc "ABILITY_FIXED_ANOINT_DESC"
+    }
+    target {
+        target_mode tile //vanilla: melee direction, which can't pick your own tile
+        aoe_mode standard
+        min_aoe 0
+        max_aoe 0
+        min_range 0
+        max_range 1 //you or an adjacent unit, as Grace / Healing Salve
+        aoe_excludes_self false
+    }
+}
+
+Anoint2 {
+    target {
+        min_range 0
+    }
+}
+
+ReverseDamage {
+    meta {
+        desc "ABILITY_FIXED_REVERSEDAMAGE_DESC"
+    }
+    target {
+        target_mode tile //vanilla: melee direction, which can't pick your own tile
+        aoe_mode standard
+        min_aoe 0
+        max_aoe 0
+        min_range 0
+        max_range 1 //you or an adjacent unit, as Grace / Healing Salve
+        aoe_excludes_self false
+    }
+}
+
+ReverseDamage2 {
+    target {
+        min_range 0
+    }
+}
+
+Booster {
+    meta {
+        desc "ABILITY_FIXED_BOOSTER_DESC"
+    }
+    target {
+        min_range 0
+    }
+}
+
+Haste {
+    target {
+        min_range 0
+    }
+}
+
+Wish {
+    target {
+        min_range 0
+    }
+}
+
+HolyLight {
+    target {
+        min_range 0
+    }
+}
+
+FriendOrFoe {
+    target {
+        min_range 0
+    }
+}
+
+Enlighten {
+    meta {
+        desc "ABILITY_FIXED_ENLIGHTEN_DESC"
+    }
+    target {
+        min_range 0
+    }
+}
+
+Enlighten2 {
+    meta {
+        desc "ABILITY_FIXED_ENLIGHTEN2_DESC"
+    }
+    target {
+        min_range 0
+    }
+}
+
+Pray {
+    meta {
+        desc "ABILITY_FIXED_PRAY_DESC"
+    }
+    target {
+        min_range 0
+    }
+}
+
+//Circle of Protection
+CircleOfProtection {
+    meta {
+        desc "ABILITY_FIXED_CIRCLEOFPROTECTION_DESC"
+    }
+    target {
+        aoe_excludes_self false
+    }
+}
+
+CircleOfProtection2 {
+    meta {
+        desc "ABILITY_FIXED_CIRCLEOFPROTECTION2_DESC"
+    }
+}
+
+//Alpha abilities: a paladin never doubts itself
+Adoubement {
+    target {
+        min_range 0
+    }
+}
+
+DivineProtection {
+    target {
+        min_range 0
+    }
+}
+
+DivineProtection2 {
+    target {
+        min_range 0
+    }
+}
+
+ChosenWarrior {
+    target {
+        min_range 0
+    }
+}
+
+SwiftSanctify {
+    target {
+        min_range 0
+    }
+}
+
+GuardianAngel {
+    target {
+        min_range 0
+    }
+}
