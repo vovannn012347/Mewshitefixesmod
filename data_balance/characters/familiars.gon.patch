@@ -1,0 +1,22 @@
+//Mech Suit Mk II (Mech Suit 2): vanilla suit with better stats; death rattle ejects the pilot before exploding
+MechSuitV2 {
+    variant_of MechSuit
+
+    graphics {
+        name "FAMILIAR_FIXED_MECHSUIT2_NAME"
+    }
+
+    stats { //vanilla: 8 5 5 5 3 5 5
+        strength 10
+        dexterity 7
+        constitution 8
+        intelligence 7
+        speed 5
+        charisma 5
+        luck 5
+    }
+
+    passives {
+        DeathRattle Eject_Explode //vanilla MechExplode downs the pilot
+    }
+}

@@ -174,3 +174,11 @@ PASSIVE_FIXED_LATEBLOOMER2_DESC,"On your 3rd turn, you gain All Stats Up 3. And 
 [s:.7](Dieser Zauber kostet weniger.)[/s]","Fornisci +1 allo [img:divineshield] e +1 a Rigenerazione Salute a te e a ogni unità entro 2 caselle da te.
 [s:.7](Quest'incantesimo costa meno.)[/s]","Conceda +1 de [img:divineshield] e +1 de regeneração de saúde a você e a cada unidade dentro de 2 espaços de distância de você.
 [s:.7](Este encantamento custa menos.)[/s]","","","",""
+"FAMILIAR_FIXED_MECHSUIT2_NAME","Mech Suit Mk II","","Traje robótico Mk II","Armure mecha Mk II","Mechanzug Mk II","Tuta Mech Mk II","Traje Mecha Mk II","","","",""
+"ABILITY_FIXED_MECHSUIT2_DESC","Summon an upgraded mech suit that can be piloted. It has better stats and starts with 5 [img:shield] and Brace 1. When destroyed, it ejects its pilot before exploding.
+[s:.7](Castable once per battle.)[/s]","","Invoca un traje robótico mejorado que se puede pilotar. Tiene mejores atributos y empieza con 5 [img:shield] y Refuerzo 1. Al ser destruido, expulsa a su piloto antes de explotar.
+[s:.7](Se puede lanzar una vez por combate).[/s]","Vous invoquez un costume mécha amélioré qui peut être piloté. Il a de meilleures stats et commence avec [img:shield]&nbsp;5&nbsp;et Garde&nbsp;1. S'il est détruit, il éjecte son pilote avant d'exploser.
+[s:.7](Une fois par combat.)[/s]","Beschwöre einen verbesserten Mechanzug. Er hat bessere Attribute und beginnt mit 5&nbsp;[img:shield] und Wappnen&nbsp;1. Wird er zerstört, wirft er seinen Piloten aus, bevor er explodiert.
+[s:.7](Einmal pro Kampf verwendbar.)[/s]","Evochi una tuta pilotabile per mech potenziata. Ha statistiche migliori e inizia con 5 [img:shield] e Guardia 1. Quando viene distrutta, espelle il pilota prima di esplodere.
+[s:.7](Lanciabile una volta per battaglia.)[/s]","Invoque um traje mecha aprimorado que pode ser pilotado. Ele tem atributos melhores e começa com 5 de [img:shield] e Preparação 1. Ao ser destruído, ejeta o piloto antes de explodir.
+[s:.7](Um lançamento por batalha.)[/s]","","","",""

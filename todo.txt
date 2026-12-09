@@ -1,4 +1,4 @@
--create a tier 2 mech suit with auto eject on death (do not down a cat) and a bonus turn, change mech suit ability to cost mana in either case, seriously i tried mech suit, its... not good with all the buffs it has, fixing pending
+-mech suit 2: bonus turn still to test/decide (Mk II suit, auto eject on death and mana cost are done)
 -decrease price on autopilot for tinkerer (ai often does bogus stuff instead)
 
 -unify elite buffs with respective passives
