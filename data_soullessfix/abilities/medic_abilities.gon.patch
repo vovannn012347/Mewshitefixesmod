@@ -2,11 +2,11 @@
 //(effects of one hit are evaluated together, so the check can't be in the same hit); no buff -> Soulless_Move
 //Crusade2 inherits it (variant_of Crusade)
 Crusade {
-    chain_ability Crusade_SoullessCheck
+    chain_ability Move_SoullessCheck
 
     damage_instance {
         effects.append {
-            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; Crusade_SoullessCheck reads it after this hit has landed
+            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; Move_SoullessCheck reads it after this hit has landed
         }
     }
 }

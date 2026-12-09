@@ -45,11 +45,11 @@ wp_FuryArm {
 //(effects of one hit are evaluated together, so the check can't be in the same hit); no buff -> Soulless_Move
 //Pawn
 tk_Pawn {
-    chain_ability tk_Pawn_SoullessCheck
+    chain_ability Move_SoullessCheck
 
     damage_instance {
         effects.append {
-            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; tk_Pawn_SoullessCheck reads it after this hit has landed
+            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; Move_SoullessCheck reads it after this hit has landed
         }
     }
 }

@@ -2,11 +2,11 @@
 //(effects of one hit are evaluated together, so the check can't be in the same hit); no buff -> Soulless_Move
 //1D Chess; DumbMove2 inherits it
 DumbMove {
-    chain_ability DumbMove_SoullessCheck
+    chain_ability Move_SoullessCheck
 
     damage_instance {
         effects.append {
-            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; DumbMove_SoullessCheck reads it after this hit has landed
+            CurrentWeaponDamageUp 1 //dummy buff (weapon damage: nothing else removes it), Soulless refuses it; Move_SoullessCheck reads it after this hit has landed
         }
     }
 }

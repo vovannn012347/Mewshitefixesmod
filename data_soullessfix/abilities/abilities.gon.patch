@@ -182,71 +182,6 @@ Soulless_Move {
     }
 }
 
-//chained after Crusade: every ally without the dummy buff (Soulless) moves anyway; removes the dummy buff
-Crusade_SoullessCheck {
-    template spell
-
-    graphics {
-        animation none
-        particle none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    target {
-        target_mode none
-        aoe_mode all
-        aoe_considers_character_size false
-        knockback_mode zero
-        aoe_restrictions [allies_only]
-    }
-
-    damage_instance {
-        damage 0
-        type status_spell
-        effects {
-            Conditional_HasStatus {
-                status CurrentWeaponDamageUp
-            } Else {
-                ForceUseAbility Soulless_Move
-            }
-            CurrentWeaponDamageUp -1 //takes the dummy stack back off (Soulless refuses this too)
-        }
-    }
-}
-
-//chained after 1D Chess (Dumb Move) and Pawn: the caster without the dummy buff (Soulless) moves anyway
-DumbMove_SoullessCheck {
-    template self_buff
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    damage_instance {
-        effects {
-            Conditional_HasStatus {
-                status CurrentWeaponDamageUp
-            } Else {
-                ForceUseAbility Soulless_Move
-            }
-            CurrentWeaponDamageUp -1 //takes the dummy stack back off (Soulless refuses this too)
-        }
-    }
-}
-
-tk_Pawn_SoullessCheck {
-    variant_of DumbMove_SoullessCheck
-}
-
 //runs after Sharpen / Hone (chained) and Energizer / Gurgitator 2 (forced): no weapon damage (Soulless) -> refresh the weapon
 Soulless_WeaponCheck {
     template self_buff
@@ -291,6 +226,31 @@ Soulless_MixupCheck {
             } Else {
                 RefreshActPoints 1
             }
+        }
+    }
+}
+
+//chained after Crusade / 1D Chess / Pawn: no dummy weapon damage (Soulless) -> Soulless_Move; removes the dummy stack
+Move_SoullessCheck {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status CurrentWeaponDamageUp
+            } Else {
+                ForceUseAbility Soulless_Move
+            }
+            CurrentWeaponDamageUp -1 //takes the dummy stack back off (Soulless refuses this too)
         }
     }
 }
