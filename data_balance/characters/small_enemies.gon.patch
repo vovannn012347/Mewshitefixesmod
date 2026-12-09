@@ -1,0 +1,15 @@
+//=== normal mana regen for enemies (base_mana_regen 999 -> 0), for Suck Stone and Absorbent; moved from the bugfix part ===
+//#TEST Fly (new) - mine, commented out for testing
+//Fly {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}
+//#TEST Wisp (new) - mine, commented out for testing
+//Wisp {
+//    properties {
+//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
+//        mana_matters true //mana is actually tracked/spent (like cats)
+//    }
+//}

@@ -9,23 +9,6 @@ DustDevil {
         }
     }
 }
-//#TEST DustDevil (changed) - mine, commented out for testing
-//DustDevil {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    graphics.append {
-//		spawnin_animation portin
-//    }
-//
-//    passives {
-//        BossRewards {
-//            rare DustDevilsHorn
-//        }
-//    }
-//}
 
 TheCoven {
     abilities {
@@ -50,16 +33,10 @@ BungaThrone {
     }
 }
 
-
 //=== Spinnerette: on-damage spiderlings follow her faction ===
 //vanilla SpawnThingOnDamage spawns TinySpider with its own (enemy) faction, even when she's enslaved.
 //Replaced by a per-hit trigger that instantly casts a listed spawn ability with faction self.
 SpiderQueen {
-    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter //#TEST mana regen, not tested yet
-//        mana_matters true //mana is actually tracked/spent (like cats) //#TEST mana regen, not tested yet
-    }
-
     abilities {
         spells.append [
             SpiderQueen_RevengeSpawn
@@ -108,17 +85,6 @@ Bumblefoot {
 		spawnin_animation cry
     }
 }
-//#TEST Bumblefoot (changed) - mine, commented out for testing
-//Bumblefoot {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    graphics.append {
-//		spawnin_animation cry
-//    }
-//}
 
 Dybbuk {
     passives {
@@ -190,109 +156,3 @@ LordBunga {
     }
 }
 
-//#TEST BomberRat (new) - mine, commented out for testing
-////=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
-//BomberRat {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Fatso (new) - mine, commented out for testing
-//Fatso {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST RatPile (new) - mine, commented out for testing
-//RatPile {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST RatKing_Old (new) - mine, commented out for testing
-//RatKing_Old {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Wizard (new) - mine, commented out for testing
-//Wizard {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST GeminiCats (new) - mine, commented out for testing
-//GeminiCats {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Ornstein (new) - mine, commented out for testing
-//Ornstein {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Smough (new) - mine, commented out for testing
-//Smough {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST UltraSmough (new) - mine, commented out for testing
-//UltraSmough {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST UltraOrnstein (new) - mine, commented out for testing
-//UltraOrnstein {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Simon (new) - mine, commented out for testing
-//Simon {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST SimonFlopper (new) - mine, commented out for testing
-//SimonFlopper {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST RockyBobo (new) - mine, commented out for testing
-//RockyBobo {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Chubs (new) - mine, commented out for testing
-//Chubs {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Nubs (new) - mine, commented out for testing
-//Nubs {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}

@@ -14,40 +14,14 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 
 2. [MOVED to the balance part - item 41] Bruise on frozen / slowed units
 
-3. Mana regen for enemies (base_mana_regen 0 + mana_matters) - 132 block(s)
-   data/characters/bosses.gon.patch: 17 blocks
-   data/characters/cat_enemies.gon.patch: 56 blocks
-   data/characters/cat_minibosses.gon.patch: 11 blocks
-   data/characters/enemies.gon.patch: 17 blocks
-   data/characters/familiars.gon.patch: 6 blocks
-   data/characters/guillotina.gon.patch: 5 blocks
-   data/characters/kaijus.gon.patch: 6 blocks
-   data/characters/minibosses.gon.patch: 6 blocks
-   data/characters/rifthead.gon.patch: 1 blocks
-   data/characters/small_enemies.gon.patch: 2 blocks
-   data/characters/terminator.gon.patch: 1 blocks
-   data/characters/test_enemies.gon.patch: 1 blocks
-   data/characters/throbbing_king.gon.patch: 2 blocks
-   data/characters/world_event_specials.gon.patch: 1 blocks
-   data/characters/bosses.gon.patch::DustDevil (your original restored above it)
-   data/characters/bosses.gon.patch::Bumblefoot (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::HunterCat (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::ThiefCat (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::MedicCat (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::FighterCat (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::StacyMutant (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::WhiteRabbit (your original restored above it)
-   data/characters/cat_minibosses.gon.patch::Chupacabra (your original restored above it)
-   data/characters/enemies.gon.patch::TenTickles (your original restored above it)
-   data/characters/guillotina.gon.patch::Guillotina2Head (your original restored above it)
-   data/characters/guillotina.gon.patch::Guillotina3Body (your original restored above it)
+3. [MOVED to the balance part - item 43] Mana regen for enemies
 
 4. [MOVED to the balance part - item 42] Absorbent elites per chapter + boss Absorbent
 
 5. 0/0-health enemies get 1 health - 9 block(s)
-   data/characters/cat_enemies.gon.patch::SkeletonCat [also mana regen]
+   data/characters/cat_enemies.gon.patch::SkeletonCat
    data/characters/cat_enemies.gon.patch::SkeletonCatCorpse
-   data/characters/cat_enemies.gon.patch::TallSkeletonCat [also mana regen]
+   data/characters/cat_enemies.gon.patch::TallSkeletonCat
    data/characters/cat_enemies.gon.patch::TallSkeletonCatCorpse
    data/characters/enemies.gon.patch::SkeletonShambler
    data/characters/enemies.gon.patch::SkeletonShamblerCorpse
@@ -84,8 +58,8 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/passives/disorders.gon.patch: 3 blocks
    data/passives/hunter_passives.gon.patch: 2 blocks
    data/passives/thief_passives.gon.patch: 1 blocks
-   data/characters/cat_enemies.gon.patch::PoopCat [also mana regen]
-   data/characters/cat_minibosses.gon.patch::InfestedDuo [also mana regen]
+   data/characters/cat_enemies.gon.patch::PoopCat
+   data/characters/cat_minibosses.gon.patch::InfestedDuo
    data/items/armor_sets.gon.patch::ThiefTattoo (your original restored above it)
    data/items/parasites.gon.patch::Tapeworm (your original restored above it)
 
@@ -101,7 +75,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 10. [BACK - tested 2026-12-07] Spinnerette spiderlings follow her faction - 3 block(s)
    data/abilities/special_enemy_abilities.gon.patch::QueenMinis.overwrite
    data/abilities/special_enemy_abilities.gon.patch::SpiderQueen_RevengeSpawn
-   data/characters/bosses.gon.patch::SpiderQueen (your original restored above it) [also mana regen]
+   data/characters/bosses.gon.patch::SpiderQueen (your original restored above it)
 
 11. Johnny washers follow his faction / washer count - 4 block(s)
    data/abilities/special_enemy_abilities.gon.patch::JohnnyCryOne (your original restored above it)
@@ -303,6 +277,10 @@ S2. Alien Blaster / Mega Alien Blaster / Robotic Arm use aux - 6 block(s) (was i
    data_balance/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant2
    data_balance/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant3
    data_balance/keyword_tooltips.gon.patch::EliteBuff_BossAbsorbant4
+
+43. Mana regen for enemies (base_mana_regen 0 + mana_matters), for Suck Stone and Absorbent - 137 block(s) (was item 3)
+   data_balance/characters/*.gon.patch, 14 files, one standalone block per character
+   (Spinnerette, Poop Cat, Infested Duo, the 0/0-health skeletons etc. keep their other changes in the bugfix part)
 
 Steel Leech interactions to test: Remote Detonator (invulnerable familiar may survive its own explosion), Replace, Upgrade, Druid Swap
 

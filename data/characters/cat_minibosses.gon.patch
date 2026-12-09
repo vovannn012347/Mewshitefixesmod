@@ -21,19 +21,6 @@ HunterCat {
         }
     }
 }
-//#TEST HunterCat (changed) - mine, commented out for testing
-//HunterCat {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    passives.add {
-//        BossRewards {
-//            rare HunterSeal
-//        }
-//    }
-//}
 
 ThiefCat {
     passives.add {
@@ -42,19 +29,6 @@ ThiefCat {
         }
     }
 }
-//#TEST ThiefCat (changed) - mine, commented out for testing
-//ThiefCat {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    passives.add {
-//        BossRewards {
-//            rare ThiefSeal
-//        }
-//    }
-//}
 
 MedicCat {
     passives.add {
@@ -63,19 +37,6 @@ MedicCat {
         }
     }
 }
-//#TEST MedicCat (changed) - mine, commented out for testing
-//MedicCat {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    passives.add {
-//        BossRewards {
-//            rare ClericSeal
-//        }
-//    }
-//}
 
 FighterCat {
     passives.add {
@@ -84,19 +45,6 @@ FighterCat {
         }
     }
 }
-//#TEST FighterCat (changed) - mine, commented out for testing
-//FighterCat {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    passives.add {
-//        BossRewards {
-//            rare FighterSeal
-//        }
-//    }
-//}
 
 //collarless on general basis
 StacyMutant {
@@ -106,20 +54,6 @@ StacyMutant {
         }
     }
 }
-//#TEST StacyMutant (changed) - mine, commented out for testing
-////collarless on general basis
-//StacyMutant {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//    passives.add {
-//        BossRewards {
-//            rare ColorlessSeal
-//        }
-//    }
-//}
 
 //collarless drop for completionist requirements
 ColorlessCat_Tutorial {
@@ -185,19 +119,6 @@ WhiteRabbit {
         }
 	}
 }
-//#TEST WhiteRabbit (changed) - mine, commented out for testing
-//WhiteRabbit {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//	passives {
-//        BossRewards {
-//            rare WhiteRabbitPaw
-//        }
-//	}
-//}
 
 Chupacabra {
 	passives {
@@ -206,19 +127,6 @@ Chupacabra {
         }
 	}
 }
-//#TEST Chupacabra (changed) - mine, commented out for testing
-//Chupacabra {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//
-//	passives {
-//        BossRewards {
-//            rare ChupacabraTongue
-//        }
-//	}
-//}
 
 Hellspawn {
 	passives {
@@ -229,42 +137,8 @@ Hellspawn {
 }
 
 InfestedDuo {
-    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter //#TEST mana regen, not tested yet
-//        mana_matters true //mana is actually tracked/spent (like cats) //#TEST mana regen, not tested yet
-    }
-
     passives {
         AddElementsToBasicAttack Poison //poisoned basic attacks also poison food (widened attacks reach tiles)
     }
 }
 
-//#TEST CaveCatDad (new) - mine, commented out for testing
-////=== normal mana regen for everyone (base_mana_regen 999 -> 0); Fly and Wisp left for another mod ===
-//CaveCatDad {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST CaveCatMom (new) - mine, commented out for testing
-//CaveCatMom {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST CaveCatBaby (new) - mine, commented out for testing
-//CaveCatBaby {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
-//#TEST Dclaude (new) - mine, commented out for testing
-//Dclaude {
-//    properties {
-//        base_mana_regen 0 //normal (stat-based) mana regen instead of 999 (always full), so mana drains matter
-//        mana_matters true //mana is actually tracked/spent (like cats)
-//    }
-//}
