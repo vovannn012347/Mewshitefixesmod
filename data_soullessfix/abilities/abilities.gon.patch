@@ -133,30 +133,6 @@ SteelLeechDash {
     }
 }
 
-//runs after the Bullseye consumable: did AllDamageCrits stick? no (Soulless) -> Marked on all enemies
-cm_Bullseye_BuffCheck {
-    template self_buff
-
-    graphics {
-        animation none
-    }
-
-    cost {
-        infcantrip true
-        mana 0
-    }
-
-    damage_instance {
-        effects {
-            Conditional_HasStatus {
-                status AllDamageCrits
-            } Else {
-                ForceUseAbility Soulless_MarkAllEnemies
-            }
-        }
-    }
-}
-
 //Soulless forced move: teleports in front of the closest enemy with no animation (SCP-173); fixed range,
 //so movement debuffs don't matter; does nothing if no tile in front of an enemy is free
 Soulless_Move {
@@ -271,6 +247,52 @@ MovementCheck_SoullessCat {
                 status CurrentWeaponDamageUp
             } Else {
                 ForceUseAbility Soulless_Move
+            }
+            CurrentWeaponDamageUp -1 //Soulless refuses this too
+        }
+    }
+}
+
+//used after the Bullseye consumable: dummy buff (weapon damage), then the check reads it after this hit has landed
+BullseyeTest_SoullessCat {
+    template self_buff
+    chain_ability BullseyeCheck_SoullessCat
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            CurrentWeaponDamageUp 1
+        }
+    }
+}
+
+//no dummy buff (Soulless) -> Marked on all enemies; then takes the dummy stack back off
+BullseyeCheck_SoullessCat {
+    template self_buff
+
+    graphics {
+        animation none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+    }
+
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status CurrentWeaponDamageUp
+            } Else {
+                ForceUseAbility Soulless_MarkAllEnemies
             }
             CurrentWeaponDamageUp -1 //Soulless refuses this too
         }

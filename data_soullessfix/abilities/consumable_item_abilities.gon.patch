@@ -1,4 +1,9 @@
-//Soulless can't take the Bullseye buffs (MaxAccuracy / AllDamageCrits): check after use and mark all enemies instead
+//Soulless can't take the Bullseye buffs (Temporary MaxAccuracy / AllDamageCrits): after the item, the user runs
+//BullseyeTest_SoullessCat (dummy buff) -> BullseyeCheck_SoullessCat (no dummy buff = Soulless -> mark all enemies)
 cm_Bullseye {
-    chain_ability cm_Bullseye_BuffCheck
+    damage_instance {
+        effects.append {
+            ForceUseAbility BullseyeTest_SoullessCat
+        }
+    }
 }
