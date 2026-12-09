@@ -96,7 +96,7 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 >fix ocarina music not triggering music passives - not feasible, music passives trigger off cat`s abilities ONLY (needs mewjector engine-level fix, will not touch this)
 +-(lulz)grow head - increase head size cumulatively for the duration of the battle
 
- +-normal mana regen for everyone: base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999)
++-(bugfix)normal mana regen for enemies (needed by Absorbent and Suck Stone in the balance part): base_mana_regen 999 -> 0 + mana_matters true on all 137 characters that had it (spiders, larger spiders, small maggots never had 999)
  +enemies from core retain their abilities - core enemy abilities are not changed in the slightest
  >there will be another mod that will make enemy stats MATTER... and will allow enemies do stuff off-script if they can
 
