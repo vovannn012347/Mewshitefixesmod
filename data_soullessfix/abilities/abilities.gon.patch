@@ -118,7 +118,7 @@ SteelLeechDash {
     variant_of LeechDash
 
     meta {
-        ability_icon Leeches //necromancer Leeches icon (health transfer)
+        ability_icon BasicMelee //regular attack icon
         type_icon "melee"
     }
 
@@ -296,6 +296,15 @@ BullseyeCheck_SoullessCat {
             }
             CurrentWeaponDamageUp -1 //Soulless refuses this too
         }
+    }
+}
+
+//Steel Leeches' move: DefaultMove with the MoveOne icon (DefaultMove itself stays untouched for everyone else)
+SteelLeechMove {
+    variant_of DefaultMove
+
+    meta {
+        ability_icon MoveOne
     }
 }
 
