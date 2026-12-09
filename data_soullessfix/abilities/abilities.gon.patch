@@ -298,13 +298,3 @@ BullseyeCheck_SoullessCat {
         }
     }
 }
-
-//Steel Leeches' move: DefaultMove with the MoveOne icon (DefaultMove itself stays untouched for everyone else)
-SteelLeechMove {
-    variant_of DefaultMove
-
-    meta {
-        ability_icon MoveOne
-    }
-}
-

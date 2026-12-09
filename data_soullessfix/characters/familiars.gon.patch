@@ -13,10 +13,6 @@ SteelLeech {
         tag [worm steelleech] //steelleech: lets buffs find the Steel Leeches
     }
 
-    abilities {
-        move SteelLeechMove //DefaultMove with the MoveOne icon
-    }
-
     ai {
         brain PlayerBrain
     }
@@ -63,11 +59,11 @@ SteelLeech2 {
     }
 
     abilities {
-        move SteelLeechMove //DefaultMove with the MoveOne icon
+        move DefaultMove
         attack SteelLeechDash
         
         spells [
-            SteelLeechMove
+            DefaultMove
         ]
     }
 

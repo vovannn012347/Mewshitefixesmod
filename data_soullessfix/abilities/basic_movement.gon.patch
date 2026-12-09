@@ -1,0 +1,7 @@
+//DefaultMove normally isn't shown on the ability bar, so it has no icon; player-controlled familiars
+//(Steel Leeches) show it: give it the MoveOne icon
+DefaultMove {
+    meta {
+        ability_icon MoveOne
+    }
+}
