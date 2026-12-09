@@ -13,13 +13,18 @@ chip set rework:
  -new Chip set bonus: never lose control of the cat - at each turn start the cat's brain is replaced with the player brain
   StatusEachTurnBegin { ApplyPassives { ReplaceBrain { brain PlayerBrain } } }
 
+bugfixes:
+ -turrets can be backstabbed: give TinkererTurret and RocketTurret can_be_backstabbed false (Tesla Coil, Electric Nail and Throbbing Turret already have it)
+
 tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every other class should get a matching one; Tinkerer first
 (high danger, meh reward, hurts itself for no reason)
- -Autopilot: 10 -> 7 mana; tier 2 (vanilla 7 mana) just "you or another unit" (AI turn gives no player-controlled power-up, so the cost has to go)
+ -Autopilot: 10 -> 7 mana; tier 1 = you beat the shit out of the enemy (your own extra turn), tier 2 = you command your bots to beat the shit out of enemies (your familiars/turrets take the extra turn)
+  (AI turn gives no player-controlled power-up, so the cost has to go; vanilla tier 2 is already 7: "you or another unit", AI controlled)
  -Catbot: spawns with a basic attack if you have no weapon to give it (vanilla 8 mana, needs a weapon to be worth it)
  -Drill Down: tier 1 fine (5 mana, infinite straight-line dig); tier 2 costs less and is still a normal drill, no explosion (vanilla: digs into units and explodes for 5 incl. yourself)
  -Eject Button: no self-damage, or 1 at most (vanilla 3 / tier 2 1 mana, explosion damages you)
- -Electric Nail: the nail becomes electrically conductive; replace the hardcoded "arcs whenever any unit spends mana" with StatusOnEnemyCastSpell (exists, used by an elite) and something similar for allies (no ally-cast trigger found yet) (vanilla 5 / tier 2 3 mana)
+ -Electric Nail: the nail becomes electrically conductive; replace the hardcoded "arcs whenever any unit spends mana" with StatusOnEnemyCastSpell (exists, used by an elite) for enemies;
+  for allies (no ally-cast trigger found): maybe a mandatory keyed status on all allied spells that uses ImmediateUseAbility - to look into (vanilla 5 / tier 2 3 mana)
  -Eureka tier 2: minimum Tech 3 and Madness 3 (vanilla: tier 1 +3 Tech and Madness 1, tier 2 +3 Tech, 5 mana, once per battle)
  -Experimental Teleporter: 7 -> 4-5 mana, tier 2 3 -> 1 (Mage's teleport costs 6 and has no armor-breaking forced Fly armor gamble)
  -Fresh off the Forge: tier 1 can target allies too, tier 2 costs less (vanilla 5 mana: +7 shield and Burn 3 = 5 HP lost for 2 net armor);
@@ -28,10 +33,12 @@ tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every
   tier 2: casts itself for free when you take direct health damage and have no shield (StatusOnTakeHealthDamage exists - health only, used by a disorder)
  -Math!: return mana equal to the damage dealt (vanilla 5 mana; tier 2 also +1 Tech on a prime)
  -Mech Suit: see the mech suit 2 entry above
- -Recycle: 5 -> 1 mana, also gives temporary damage on top of the +1 Tech; tier 2: refresh basic action (vanilla tier 1 already refreshes it, tier 2 costs 1 if the weapon wasn't used this turn)
+ -Recycle: tier 1 costs 1 mana (vanilla 5), gives +1 Tech plus temporary (or permanent) damage, and no longer refreshes the basic action;
+  tier 2: permanent damage on the first use in a turn, temporary after that (vanilla tier 2 costs 1 if the weapon wasn't used this turn)
  -Remote Detonator: fixed already
  -Rocket Skates: limited range, explodes only if it hits something (vanilla 3 mana, dashes then always explodes incl. on yourself)
- -Shock Therapy: 5 -> 2 mana (a cleanse with 1 damage to the target and a 25% stun chance should not cost more than a plain 3-mana cleanse)
+ -Shock Therapy: 5 -> 2 or 3 mana, period. It is worse than Cleanse: single target, deals damage with a stun chance, and tier 2 only adds range (5),
+  while Cleanse cleanses an area at a much larger range on upgrade
  -Shed Scrap: tier 1 spawns a junk pile nearby, tier 2 targets a tile for it (vanilla 1 mana, lose 1 shield; tier 2 range 2)
  -Spare Parts: on top of what it does, each use raises its cost by 1 (up to 3) and it works without a weapon; without a weapon it gives Tech equal to the raised cost and drops the cost back to 1
   (vanilla 1 mana: destroy weapon for +2 shield / +4 Charge / +1 Thorns / 1 coin, tier 2 doubled)
