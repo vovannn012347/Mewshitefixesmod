@@ -40,3 +40,17 @@ wp_FuryArm {
         damage item_aux+1
     }
 }
+
+//Soulless can't take the forced move (hidden status ForceMoveTowardsEnemies): it moves anyway, unanimated, like SCP-173 (Soulless_Move)
+//Pawn
+tk_Pawn {
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status ForceMoveTowardsEnemies
+            } Else {
+                ForceUseAbility Soulless_Move
+            }
+        }
+    }
+}

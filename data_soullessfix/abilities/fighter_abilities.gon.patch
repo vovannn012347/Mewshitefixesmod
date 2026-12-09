@@ -1,0 +1,13 @@
+//Soulless can't take the forced move (hidden status ForceMoveTowardsEnemies): it moves anyway, unanimated, like SCP-173 (Soulless_Move)
+//1D Chess; DumbMove2 inherits it
+DumbMove {
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status ForceMoveTowardsEnemies
+            } Else {
+                ForceUseAbility Soulless_Move
+            }
+        }
+    }
+}

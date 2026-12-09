@@ -1,0 +1,13 @@
+//Soulless can't take the forced move (hidden status ForceMoveTowardsEnemies): it moves anyway, unanimated, like SCP-173 (Soulless_Move)
+//Crusade2 inherits it (variant_of Crusade); checked on every ally hit
+Crusade {
+    damage_instance {
+        effects {
+            Conditional_HasStatus {
+                status ForceMoveTowardsEnemies
+            } Else {
+                ForceUseAbility Soulless_Move
+            }
+        }
+    }
+}

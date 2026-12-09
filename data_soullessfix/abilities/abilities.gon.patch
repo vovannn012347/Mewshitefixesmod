@@ -187,3 +187,28 @@ cm_Bullseye_BuffCheck {
     }
 }
 
+//Soulless forced move: teleports in front of the closest enemy with no animation (SCP-173); fixed range,
+//so movement debuffs don't matter; does nothing if no tile in front of an enemy is free
+Soulless_Move {
+    template teleport
+
+    graphics {
+        animation_out none
+        animation_in none
+    }
+
+    cost {
+        infcantrip true
+        mana 0
+        move_points 0
+        act_points 0
+    }
+
+    target {
+        target_mode random_closest_tile
+        min_range 1
+        max_range 100
+        restrictions [must_be_directly_in_front_of_enemy] //as Confront: placed right in front of (facing) the enemy
+    }
+}
+
