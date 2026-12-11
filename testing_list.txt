@@ -104,6 +104,10 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 18. [BACK - 2026-12-11, testing] Grow Head grows the head - 1 block(s)
    data/abilities/psychic_abilities.gon.patch::GrowHead
 
+18b. [NEW 2026-12-11, testing] Grow Head in the Psychic ability pool + Grow Head 2 (costs 2)
+   data/classes/advanced_classes.gon.patch::Psychic
+   data/abilities/psychic_abilities.gon.patch::GrowHead2
+
 19. [BACK - 2026-12-11, testing] Mind Control 2 extra turn fix - 1 block(s)
    data/abilities/psychic_abilities.gon.patch::MindControl2
 

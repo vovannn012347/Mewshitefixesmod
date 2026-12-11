@@ -335,3 +335,10 @@ Si no ha atacado en este turno, se duplican los ataques guardados.","Vous gardez
 Wenn du in diesem Zug nicht angegriffen hast, werden die aufgesparten Angriffe verdoppelt.","Conservi gli attacchi base non utilizzati per i turni successivi.
 Se non hai attaccato in questo turno, gli attacchi salvati si raddoppiano.","Ataques básicos não utilizados são guardados para turnos futuros.
 Se você não atacou neste turno, os ataques salvos são dobrados.",,,,
+"ABILITY_FIXED_GROWHEAD2_DESC","Gain +1 [img:int] and -1 [img:cha].
+[s:.7](This spell costs less.)[/s]","","Obtiene +1 [img:int] y -1 [img:cha].
+[s:.7](Este hechizo cuesta menos).[/s]","[img:int]&nbsp;+1, et [img:cha]&nbsp;-1.
+[s:.7](Coût réduit.)[/s]","Erhalte +1&nbsp;[img:int] und -1&nbsp;[img:cha].
+[s:.7](Dieser Zauber kostet weniger.)[/s]","Ottieni +1 all'[img:int] e -1 al [img:cha].
+[s:.7](Quest'incantesimo costa meno.)[/s]","Obtenha +1 de [img:int] e -1 de [img:cha].
+[s:.7](Este encantamento custa menos.)[/s]","","","",""

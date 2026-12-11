@@ -1,0 +1,6 @@
+//just for the funny: Grow Head (Full Power's bonus ability) can also be learned as a normal Psychic ability (.append keeps the vanilla pool)
+Psychic {
+    ability_pool.append [
+        GrowHead
+    ]
+}

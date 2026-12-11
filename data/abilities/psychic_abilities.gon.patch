@@ -156,6 +156,19 @@ GrowHead {
     }
 }
 
+//Grow Head 2: needed now that Grow Head is in the psychic ability pool (every pool ability has an upgrade); costs less
+GrowHead2 {
+    variant_of GrowHead
+
+    meta {
+        desc "ABILITY_FIXED_GROWHEAD2_DESC"
+    }
+
+    cost {
+        mana 2 //Grow Head 3
+    }
+}
+
 //Mind Control 2: the vanilla extra turn sat in a root-level effects block (outside damage_instance, so it never fired)
 MindControl2 {
     damage_instance {

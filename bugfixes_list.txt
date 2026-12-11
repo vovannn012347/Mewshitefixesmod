@@ -117,3 +117,4 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +-(bugfix)Add a new(old) song selectable through the developer console: caves_old
 
 +-(update)unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; the Ice Age boss node loads our iceage_bunga music set (override_music, as the Rift boss), whose event layer is the radio edit Mom I Really Hate You; each Lord Bunga turn the cats check their intelligence, the switch to that layer is once per battle
++(misc)Grow Head in the Psychic ability pool, just for the funny (with a Grow Head 2 upgrade: costs 2 instead of 3)
