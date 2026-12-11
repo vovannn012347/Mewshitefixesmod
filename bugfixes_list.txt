@@ -91,7 +91,7 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +-(mics)added counterspell to the colorless pool (misc, rare) - no cat animations
 +-(bugfix)cumulative blast -> physical_spell
 +-(bugfix)change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, maximum shop tier)
-+-(update)give liquid metal-equipped cat a liquid metal dodge animation (also when it gets back up after a revive)
++-(update)give liquid metal-equipped cat a liquid metal dodge animation (also when it gets back up after a revive) and the Mirror elite shine
 +-(bugfix)add 1 health to 0/0 health enemies so they can be resurrected (Snakey Bones, Love Bot, Security Bot; not the skeletons that turn into bone piles): NoHealthOnlyShield 0, max HP capped at 1 (OverrideMaxHealth 1)
 >fix ocarina music not triggering music passives - not feasible, music passives trigger off cat`s abilities ONLY (needs mewjector engine-level fix, will not touch this)
 +-(lulz)grow head - increase head size cumulatively for the duration of the battle
