@@ -21,11 +21,14 @@ tutorial {
 	intro "tutorial/katfight_intro.ogg"
 }
 
-//Lord Bunga fight (Ice Age boss) heard by a cat with 0 or less intelligence: the boss layer becomes the radio edit of his song with legible lyrics (Mom I Really Hate You)
-iceage_legible {
+//Lord Bunga fight (Ice Age boss node, via override_music in maps/iceage.gon): vanilla iceage set, but the spare event layer
+//holds the radio edit of his song with legible lyrics (Mom I Really Hate You); a cat with 0 or less intelligence switches to it
+iceage_bunga {
 	map    "iceage/iceage_map.ogg"
 	battle "iceage/iceage_battle.ogg"
-	boss   "radio/songs/mom_i_really_hate_you.ogg"
-	event  "iceage/iceage_event.ogg"
+	boss   "iceage/iceage_boss.ogg"
+	event  "radio/songs/mom_i_really_hate_you.ogg"
 	midi   "iceage/iceage_midi.mid"
+
+	intro  "iceage/iceage_intro.ogg"
 }

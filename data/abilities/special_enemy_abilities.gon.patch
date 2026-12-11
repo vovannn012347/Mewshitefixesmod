@@ -557,8 +557,8 @@ UngaBungaAttach {
     }
 }
 
-//unga bunga check: a cat with 0 or less intelligence switches the music to iceage_legible
-//(radio edit Mom I Really Hate You on the boss layer), once per battle
+//unga bunga check: a cat with 0 or less intelligence switches the music to the event layer of iceage_bunga
+//(radio edit Mom I Really Hate You), once per battle
 UngaBungaLegible {
     template self_buff
 
@@ -577,9 +577,9 @@ UngaBungaLegible {
                 formula "1-int"
                 Conditional_OncePerBattle {
                     key ungabungalegible
-                    SwitchMusic {
-                        new_music iceage_legible
-                        new_layer boss
+                    SwitchMusic { //the boss node loads iceage_bunga (maps/iceage.gon), its event layer is the radio edit
+                        new_song same
+                        new_layer event
                     }
                 }
             }

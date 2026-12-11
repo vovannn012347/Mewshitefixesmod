@@ -10,7 +10,8 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/abilities/special_enemy_abilities.gon.patch::UngaBungaAttach
    data/abilities/special_enemy_abilities.gon.patch::UngaBungaLegible
    data/characters/bosses.gon.patch::LordBunga
-   audio/music/music_info.gon.patch::iceage_legible
+   audio/music/music_info.gon.patch::iceage_bunga
+   data/maps/iceage.gon.patch::nodes.boss (override_music)
 
 2. [MOVED to the balance part - item 41] Bruise on frozen / slowed units
 

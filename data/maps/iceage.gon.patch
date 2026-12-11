@@ -1,0 +1,7 @@
+//unga bunga: the Lord Bunga boss node loads our own music set (vanilla iceage + the radio edit on the event layer),
+//like the Rift boss node's override_music chaos_boss
+nodes {
+    boss {
+        override_music iceage_bunga
+    }
+}
