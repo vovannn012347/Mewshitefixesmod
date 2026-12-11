@@ -551,17 +551,13 @@ UngaBungaAttach {
             Conditional_SourceHasStatus {
                 status CaptureFamiliar
             } Else {
-                ApplyPassives {
-                    StatusEachTurnBegin {
-                        UseAbility UngaBungaLegible
-                    }
-                }
+                ForceUseAbility UngaBungaLegible //checked once, at battle start
             }
         }
     }
 }
 
-//unga bunga listener: at its turn start, a cat with 0 or less intelligence switches the music to iceage_legible
+//unga bunga check: at battle start, a cat with 0 or less intelligence switches the music to iceage_legible
 //(radio edit Mom I Really Hate You on the boss layer), once per battle
 UngaBungaLegible {
     template self_buff
