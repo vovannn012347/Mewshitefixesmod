@@ -4,15 +4,9 @@ SkeletonCat {
         health 1
     }
 
-    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+    passives {
+        NoHealthOnlyShield 0 //vanilla 1: forces 0 HP and blocks healing/reviving
         OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
-        Undead 1
-        StatusImmunity [Poison, Bleed]
-
-        TransformOnDeathImmediately {
-            obj SkeletonCatCorpse
-            first_turn keep_turns
-        }
     }
 }
 
@@ -21,17 +15,9 @@ SkeletonCatCorpse {
         health 1
     }
 
-    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+    passives {
+        NoHealthOnlyShield 0 //vanilla 1: forces 0 HP and blocks healing/reviving
         OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
-        Undead 1
-        StatusImmunity [Poison, Bleed]
-        CountAsCorpse 1
-
-        TransformInXTurns {
-            stacks 1
-            object SkeletonCatRevived
-            initiative keep_turns_end_turn
-        }
     }
 }
 
@@ -40,17 +26,9 @@ TallSkeletonCat {
         health 1
     }
 
-    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+    passives {
+        NoHealthOnlyShield 0 //vanilla 1: forces 0 HP and blocks healing/reviving
         OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
-        YOffset .35
-        Undead 1
-        PrioritizeHitDifferentTargets 1
-        StatusImmunity [Poison, Bleed]
-
-        TransformOnDeathImmediately {
-            obj TallSkeletonCatCorpse
-            first_turn keep_turns
-        }
     }
 }
 
@@ -59,17 +37,9 @@ TallSkeletonCatCorpse {
         health 1
     }
 
-    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+    passives {
+        NoHealthOnlyShield 0 //vanilla 1: forces 0 HP and blocks healing/reviving
         OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
-        Undead 1
-        StatusImmunity [Poison, Bleed]
-        CountAsCorpse 1
-
-        TransformInXTurns {
-            stacks 1
-            object TallSkeletonCatRevived
-            initiative keep_turns_end_turn
-        }
     }
 }
 
