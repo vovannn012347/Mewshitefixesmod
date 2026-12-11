@@ -88,7 +88,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 
 13. [MOVED to data_soullessfix - active, tested OK 2026-12-01] Alien Blaster / Mega Alien Blaster / Robotic Arm use aux
 
-14. [DONE 2026-12-11] Liquid Metal dodge/death animations - 1 block(s)
+14. [DONE 2026-12-11] Liquid Metal dodge animation (death swap dropped) - 1 block(s)
    data/items/trinkets.gon.patch::LiquidMetal (your original restored above it)
 
 15. Tracy's special item rarity - 1 block(s)

@@ -13,10 +13,10 @@ LiquidMetal {
 	set Cyborg
 
 	passives {
-		//Terminator 2 liquid metal look (Terminator2 uses the same cat animations): dodge and death animations
+		//Terminator 2 liquid metal look (Terminator2 uses the same cat animations): dodge animation
+		//(no dying swap: downed cats don't play dying)
 		StatusOnBattleStart {
 			SetAnimationAlts {
-				dying liquidmetalDying
 				dodge liquidmetaldodge
 			}
 		}
