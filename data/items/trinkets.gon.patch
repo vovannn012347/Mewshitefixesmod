@@ -17,7 +17,6 @@ LiquidMetal {
 		StatusOnBattleStart {
 			SetAnimationAlts {
 				dying liquidmetalDying
-				dying_dup liquidmetalDying //cat clip has dying + dying_dup next to each other; downed cats likely play dying_dup
 				dodge liquidmetaldodge
 			}
 		}
