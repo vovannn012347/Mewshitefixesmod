@@ -91,7 +91,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 14. [BACK - 2026-12-11, testing: revive animation, shine] Liquid Metal dodge animation, also on getting up after a revive (death swap dropped) - 1 block(s)
    data/items/trinkets.gon.patch::LiquidMetal (your original restored above it)
 
-15. Tracy's special item rarity - 1 block(s)
+15. [BACK - 2026-12-11, testing] Tracy's special item rarity - 1 block(s)
    data/item_pools/scaffolding.gon.patch::tracy_houseshop_bonusrare (your original restored above it)
 
 16. [BACK - tested 2026-12-07] Joker Card single JokerCardUsed definition - 2 block(s)
@@ -101,13 +101,13 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 17. [BACK - tested 2026-12-07] Cumulative Blast physical_spell - 1 block(s)
    data/abilities/psychic_abilities.gon.patch::CumulativeBlast
 
-18. Grow Head grows the head - 1 block(s)
+18. [BACK - 2026-12-11, testing] Grow Head grows the head - 1 block(s)
    data/abilities/psychic_abilities.gon.patch::GrowHead
 
-19. Mind Control 2 extra turn fix - 1 block(s)
+19. [BACK - 2026-12-11, testing] Mind Control 2 extra turn fix - 1 block(s)
    data/abilities/psychic_abilities.gon.patch::MindControl2
 
-20. Counterspell in the colorless pool - 1 block(s)
+20. [BACK - 2026-12-11, testing] Counterspell in the colorless pool - 1 block(s)
    data/classes/classes.gon.patch::Colorless
 
 21. [BACK - tested 2026-12-07] Protect the Weak 2 threshold 10 - 1 block(s)

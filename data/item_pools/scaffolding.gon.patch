@@ -1,11 +1,5 @@
 //tracy house shop pools
-tracy_houseshop_bonusrare {
-    rare 5
+tracy_houseshop_bonusrare { //special-day special item: rare 2/3, very rare 1/3
+    rare 2
     very_rare 1
 }
-//#TEST tracy_houseshop_bonusrare (changed) - mine, commented out for testing
-////tracy house shop pools
-//tracy_houseshop_bonusrare { //special-day special item: rare 2/3, very rare 1/3
-//    rare 2
-//    very_rare 1
-//}

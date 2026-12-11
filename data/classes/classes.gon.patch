@@ -9,10 +9,9 @@ Hunter {
 	}
 }
 
-//#TEST Colorless (new) - mine, commented out for testing
-////Counterspell in the colorless pool (one entry = rare); .append, a plain array would replace the whole pool
-//Colorless {
-//    ability_pool.append [
-//        CounterspellPlayer
-//    ]
-//}
+//Counterspell in the colorless pool (one entry = rare); .append, a plain array would replace the whole pool
+Colorless {
+    ability_pool.append [
+        CounterspellPlayer
+    ]
+}

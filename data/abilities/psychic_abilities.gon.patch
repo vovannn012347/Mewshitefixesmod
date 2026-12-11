@@ -141,28 +141,26 @@ CumulativeBlast {
     }
 }
 
-//#TEST GrowHead (new) - mine, commented out for testing
-////Grow Head: every cast also grows the head like Naegleria fowleri (CatPartsSizeScale head 1.3) for the rest of the battle.
-////Each cast adds another copy of the passive, tied to the IntelligenceUp the cast gives (lose the buff - lose that copy).
-//GrowHead {
-//    damage_instance {
-//        effects {
-//            TempPassiveWhileHasStatus {
-//                status IntelligenceUp
-//                CatPartsSizeScale {
-//                    head 1.3
-//                }
-//            }
-//        }
-//    }
-//}
+//Grow Head: every cast also grows the head like Naegleria fowleri (CatPartsSizeScale head 1.3) for the rest of the battle.
+//Each cast adds another copy of the passive, tied to the IntelligenceUp the cast gives (lose the buff - lose that copy).
+GrowHead {
+    damage_instance {
+        effects {
+            TempPassiveWhileHasStatus {
+                status IntelligenceUp
+                CatPartsSizeScale {
+                    head 1.3
+                }
+            }
+        }
+    }
+}
 
-//#TEST MindControl2 (new) - mine, commented out for testing
-////Mind Control 2: the vanilla extra turn sat in a root-level effects block (outside damage_instance, so it never fired)
-//MindControl2 {
-//    damage_instance {
-//        effects {
-//            TakeExtraTurn 1
-//        }
-//    }
-//}
+//Mind Control 2: the vanilla extra turn sat in a root-level effects block (outside damage_instance, so it never fired)
+MindControl2 {
+    damage_instance {
+        effects {
+            TakeExtraTurn 1
+        }
+    }
+}
