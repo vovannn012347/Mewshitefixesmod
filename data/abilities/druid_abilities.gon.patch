@@ -202,11 +202,31 @@ AntlerSwipe { //bonus attack for Elk Form
         name "ABILITY_ANTLERTOSS_NAME"
         ability_icon RoughToss
     }
+
+    //TEST facing toss: the elk keeps its facing and can only throw along the line it faces,
+    //so the unit tossed is the one directly in front of it (vanilla: any landing tile, unit picked by the game)
+    graphics {
+        dont_orient true
+    }
+    target {
+        range_mode cross
+        restrictions must_match_current_orientation //vanilla none: may land on a unit
+    }
 }
 AntlerSwipe2 { //bonus attack for Elk Form
     meta {
         name "ABILITY_ANTLERTOSS_NAME"
         ability_icon RoughToss
+    }
+
+    //TEST facing toss: the elk keeps its facing and can only throw along the line it faces,
+    //so the unit tossed is the one directly in front of it (vanilla: any landing tile, unit picked by the game)
+    graphics {
+        dont_orient true
+    }
+    target {
+        range_mode cross
+        restrictions must_match_current_orientation //vanilla none: may land on a unit
     }
 }
 
