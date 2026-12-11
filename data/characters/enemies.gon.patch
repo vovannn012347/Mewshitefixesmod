@@ -112,28 +112,7 @@ PoisonFrog {
 }
 
 //0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health and lose NoHealthOnlyShield; max HP capped at 1
-SkeletonShambler {
-    properties {
-        health 1
-    }
-
-    passives {
-        NoHealthOnlyShield 0 //vanilla 1: forces 0 HP and blocks healing/reviving
-        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
-    }
-}
-
-SkeletonShamblerCorpse {
-    properties {
-        health 1
-    }
-
-    passives {
-        NoHealthOnlyShield 0 //vanilla 1: forces 0 HP and blocks healing/reviving
-        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
-    }
-}
-
+//(not the skeletons that turn into bone piles on death)
 SnakeyBones {
     properties {
         health 1

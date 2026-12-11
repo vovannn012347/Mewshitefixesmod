@@ -19,13 +19,8 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 
 4. [MOVED to the balance part - item 42] Absorbent elites per chapter + boss Absorbent
 
-5. [BACK - 2026-12-11, testing] 0/0-health enemies get 1 health, lose NoHealthOnlyShield, max HP capped at 1 (OverrideMaxHealth 1) - 9 block(s)
-   data/characters/cat_enemies.gon.patch::SkeletonCat
-   data/characters/cat_enemies.gon.patch::SkeletonCatCorpse
-   data/characters/cat_enemies.gon.patch::TallSkeletonCat
-   data/characters/cat_enemies.gon.patch::TallSkeletonCatCorpse
-   data/characters/enemies.gon.patch::SkeletonShambler
-   data/characters/enemies.gon.patch::SkeletonShamblerCorpse
+5. [BACK - 2026-12-11, testing] 0/0-health enemies get 1 health, NoHealthOnlyShield 0, max HP capped at 1 (OverrideMaxHealth 1) - 3 block(s)
+   (works: they have 1 HP; the transforming skeletons were dropped - they turn into living bone piles that Reanimate can't revive)
    data/characters/enemies.gon.patch::SnakeyBones
    data/characters/enemies.gon.patch::LoveBot
    data/characters/enemies.gon.patch::SecurityBot
