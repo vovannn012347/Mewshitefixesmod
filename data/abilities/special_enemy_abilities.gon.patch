@@ -528,7 +528,7 @@ HitlerHeadTransform {
 	}
 }
 
-//unga bunga: cast by Lord Bunga at battle start on his enemies (the cats); a captured Lord Bunga (familiar) attaches nothing
+//unga bunga: cast by Lord Bunga at his turn start on his enemies (the cats), once per battle; a captured Lord Bunga (familiar) does nothing
 UngaBungaAttach {
     template targeted_status
 
@@ -538,6 +538,7 @@ UngaBungaAttach {
 
     cost {
         mana 0
+        once_per_fight true
     }
 
     target {
@@ -551,13 +552,13 @@ UngaBungaAttach {
             Conditional_SourceHasStatus {
                 status CaptureFamiliar
             } Else {
-                ForceUseAbility UngaBungaLegible //checked once, at battle start
+                ForceUseAbility UngaBungaLegible
             }
         }
     }
 }
 
-//unga bunga check: at battle start, a cat with 0 or less intelligence switches the music to iceage_legible
+//unga bunga check: a cat with 0 or less intelligence switches the music to iceage_legible
 //(radio edit Mom I Really Hate You on the boss layer), once per battle
 UngaBungaLegible {
     template self_buff

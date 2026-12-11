@@ -146,11 +146,11 @@ HitlerHead {
 	
 }
 
-//unga bunga: at battle start a hostile Lord Bunga (Ice Age boss) attaches a listener to the cats;
-//a cat with 0 or less intelligence then switches his song to the legible radio edit (once per battle)
+//unga bunga: at his turn start a hostile Lord Bunga (Ice Age boss) makes the cats check their intelligence (once per battle);
+//a cat with 0 or less intelligence switches his song to the legible radio edit
 LordBunga {
     passives {
-        StatusOnBattleStart {
+        StatusEachTurnBegin {
             ForceUseAbility UngaBungaAttach
         }
     }
