@@ -111,10 +111,22 @@ PoisonFrog {
     }
 }
 
-//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
+//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health and lose NoHealthOnlyShield; max HP capped at 1
 SkeletonShambler {
     properties {
         health 1
+    }
+
+    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
+        Trample 3
+        Undead 1
+        StatusImmunity [Poison, Bleed]
+
+        TransformOnDeathImmediately {
+            obj SkeletonShamblerCorpse
+            first_turn keep_turns
+        }
     }
 }
 
@@ -122,11 +134,107 @@ SkeletonShamblerCorpse {
     properties {
         health 1
     }
+
+    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
+        Undead 1
+        StatusImmunity [Poison, Bleed]
+        CountAsCorpse 1
+
+        TransformInXTurns {
+            stacks 1
+            object SkeletonShamblerRevived
+            initiative keep_turns_end_turn
+        }
+    }
 }
 
 SnakeyBones {
     properties {
         health 1
+    }
+
+    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
+        Undead 1
+        StatusImmunity [Poison, Bleed]
+        PrioritizeHitDifferentTargets 1
+
+        FormChanger {
+            3 {
+                partial_animation_suffix 3
+                uifloaters_offset 3
+
+                attack BoneWormShotTall
+                passives {
+                    LimitDamage 1
+                    ImmediateAbilityReaction {
+                        even_if_stunned true
+                        ability FormShrinkTwoSnakey
+                    }
+                    Tall 1
+                }
+
+                ai {
+                    brain PatternBrain
+
+                    mainturn_pattern {
+                        do_all [attack, attack]
+                    }
+
+                    auto_orient false
+                    decision_weights default
+                    move_weights keep_distance
+                }
+            }
+            2 {
+                partial_animation_suffix 2
+                uifloaters_offset 2.2
+
+                attack BoneWormShotMed
+                passives {
+                    LimitDamage 1
+                    ImmediateAbilityReaction {
+                        even_if_stunned true
+                        ability FormShrinkOneSnakey
+                    }
+                }
+
+                ai {
+                    brain PatternBrain
+
+                    mainturn_pattern {
+                        do_all [attack, FormGrowThreeSnakey]
+                    }
+
+                    auto_orient false
+                    decision_weights default
+                    move_weights keep_distance
+                }
+            }
+            1 {
+                partial_animation_suffix 1
+                uifloaters_offset 1.4
+
+                passives {
+                    
+                }
+
+                ai {
+                    brain PatternBrain
+
+                    mainturn_pattern {
+                        do_all [attack, FormGrowTwoSnakey]
+                    }
+
+                    auto_orient false
+                    decision_weights default
+                    move_weights keep_distance
+                }
+            }
+
+            initial_form 1
+        }
     }
 }
 
@@ -134,11 +242,51 @@ LoveBot {
     properties {
         health 1
     }
+
+    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
+        Brace 1
+        Robot 1
+        CounterAttack LoveBotCounter
+    }
 }
 
 SecurityBot {
     properties {
         health 1
+    }
+
+    passives.overwrite { //vanilla list without NoHealthOnlyShield (it forces 0 HP and blocks healing/reviving)
+        OverrideMaxHealth 1 //max HP stays 1 (as Singleton)
+        Brace 2
+        Robot 1
+        SecurityBotProtect {
+            ability attack
+            move SBotAngryMove
+        }
+
+        FormChanger {
+            Default {
+            }
+            Angry {
+                partial_animation_suffix "Angry"
+
+                ai {
+                    brain PatternBrain
+
+                    pattern {
+                        do_priority [attack, *SBotRecharge]
+                    }
+
+                    decision_weights default
+                    move_weights stay_close
+                }
+            }
+        }
+
+        SupportFormChangeInsteadOfRun {
+            ability SBotAnger
+        }
     }
 }
 
