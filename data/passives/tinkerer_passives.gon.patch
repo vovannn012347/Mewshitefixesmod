@@ -12,7 +12,7 @@ DemoMan  {
         }
     }
     2 {
-        desc "PASSIVE_FIXED_DEMOMAN_DESC" //tier 2 also always crafts a bomb, vanilla text says Tech 1 or less
+        desc "PASSIVE_FIXED_DEMOMAN2_DESC" //tier 2 also always crafts a bomb, vanilla text says Tech 1 or less
         passives {
             AlternateCraftingPools {
                 tinkerer_0 tinkerer_0_bombs
