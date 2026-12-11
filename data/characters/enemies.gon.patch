@@ -111,41 +111,36 @@ PoisonFrog {
     }
 }
 
-//#TEST SkeletonShambler (new) - mine, commented out for testing
-////0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
-//SkeletonShambler {
-//    properties {
-//        health 1
-//    }
-//}
+//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
+SkeletonShambler {
+    properties {
+        health 1
+    }
+}
 
-//#TEST SkeletonShamblerCorpse (new) - mine, commented out for testing
-//SkeletonShamblerCorpse {
-//    properties {
-//        health 1
-//    }
-//}
+SkeletonShamblerCorpse {
+    properties {
+        health 1
+    }
+}
 
-//#TEST SnakeyBones (new) - mine, commented out for testing
-//SnakeyBones {
-//    properties {
-//        health 1
-//    }
-//}
+SnakeyBones {
+    properties {
+        health 1
+    }
+}
 
-//#TEST LoveBot (new) - mine, commented out for testing
-//LoveBot {
-//    properties {
-//        health 1
-//    }
-//}
+LoveBot {
+    properties {
+        health 1
+    }
+}
 
-//#TEST SecurityBot (new) - mine, commented out for testing
-//SecurityBot {
-//    properties {
-//        health 1
-//    }
-//}
+SecurityBot {
+    properties {
+        health 1
+    }
+}
 
 BabyDeathWorm {
     graphics.append {

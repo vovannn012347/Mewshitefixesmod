@@ -19,7 +19,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 
 4. [MOVED to the balance part - item 42] Absorbent elites per chapter + boss Absorbent
 
-5. 0/0-health enemies get 1 health - 9 block(s)
+5. [BACK - 2026-12-11, testing] 0/0-health enemies get 1 health - 9 block(s)
    data/characters/cat_enemies.gon.patch::SkeletonCat
    data/characters/cat_enemies.gon.patch::SkeletonCatCorpse
    data/characters/cat_enemies.gon.patch::TallSkeletonCat

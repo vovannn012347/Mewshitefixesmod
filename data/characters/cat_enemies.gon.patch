@@ -1,31 +1,27 @@
-//#TEST SkeletonCat (new) - mine, commented out for testing
-////0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
-//SkeletonCat {
-//    properties {
-//        health 1
-//    }
-//}
+//0/0-health enemies (shield-only, NoHealthOnlyShield) get 1 health
+SkeletonCat {
+    properties {
+        health 1
+    }
+}
 
-//#TEST SkeletonCatCorpse (new) - mine, commented out for testing
-//SkeletonCatCorpse {
-//    properties {
-//        health 1
-//    }
-//}
+SkeletonCatCorpse {
+    properties {
+        health 1
+    }
+}
 
-//#TEST TallSkeletonCat (new) - mine, commented out for testing
-//TallSkeletonCat {
-//    properties {
-//        health 1
-//    }
-//}
+TallSkeletonCat {
+    properties {
+        health 1
+    }
+}
 
-//#TEST TallSkeletonCatCorpse (new) - mine, commented out for testing
-//TallSkeletonCatCorpse {
-//    properties {
-//        health 1
-//    }
-//}
+TallSkeletonCatCorpse {
+    properties {
+        health 1
+    }
+}
 
 //Poop Cat: poison burst on spawn-in
 PoopCat {
