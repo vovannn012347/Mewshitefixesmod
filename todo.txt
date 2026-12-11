@@ -14,6 +14,8 @@ chip set rework:
   StatusEachTurnBegin { ApplyPassives { ReplaceBrain { brain PlayerBrain } } }
 
 bugfixes:
+ -single-target tosses (Toss, Bonus Toss, Rough Toss, Monkey Toss, Antler Swipe, Hurl, Hip Toss): you should click the unit to throw (the one you face), not the landing tile;
+  ThrowAbility picks the unit itself and data cannot change that -> needs a Mewjector patch
  -turrets can be backstabbed: give TinkererTurret and RocketTurret can_be_backstabbed false (Tesla Coil, Electric Nail and Throbbing Turret already have it)
 
 tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every other class should get a matching one; Tinkerer first
