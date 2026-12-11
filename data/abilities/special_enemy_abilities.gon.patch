@@ -528,7 +528,7 @@ HitlerHeadTransform {
 	}
 }
 
-//unga bunga: cast by Lord Bunga at his turn start on his enemies (the cats), once per battle; a captured Lord Bunga (familiar) does nothing
+//unga bunga: cast by Lord Bunga at his turn start on his enemies (the cats) every turn; a captured Lord Bunga (familiar) does nothing
 UngaBungaAttach {
     template targeted_status
 
@@ -538,7 +538,6 @@ UngaBungaAttach {
 
     cost {
         mana 0
-        once_per_fight true
     }
 
     target {
