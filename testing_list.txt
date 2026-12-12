@@ -91,7 +91,7 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
 14. [BACK - 2026-12-11, testing: revive animation, shine] Liquid Metal dodge animation, also on getting up after a revive (death swap dropped) - 1 block(s)
    data/items/trinkets.gon.patch::LiquidMetal (your original restored above it)
 
-15. [BACK - 2026-12-11, testing] Tracy's special item rarity - 1 block(s)
+15. [DONE 2026-12-12] Tracy's special item rarity - 1 block(s)
    data/item_pools/scaffolding.gon.patch::tracy_houseshop_bonusrare (your original restored above it)
 
 16. [BACK - tested 2026-12-07] Joker Card single JokerCardUsed definition - 2 block(s)
