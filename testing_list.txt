@@ -72,11 +72,10 @@ Text rows in combined.csv.append are left as they are (unused text does nothing)
    data/abilities/special_enemy_abilities.gon.patch::SpiderQueen_RevengeSpawn
    data/characters/bosses.gon.patch::SpiderQueen (your original restored above it)
 
-11. Johnny washers follow his faction / washer count - 4 block(s)
-   data/abilities/special_enemy_abilities.gon.patch::JohnnyCryOne (your original restored above it)
-   data/abilities/special_enemy_abilities.gon.patch::JohnnyCryTwo (your original restored above it)
-   data/abilities/special_enemy_abilities.gon.patch::JohnnyCriesForWashers (your original restored above it)
-   data/abilities/special_enemy_abilities.gon.patch::JohnnyBoostsWashers (your original restored above it)
+11. [CHANGED 2026-12-13, testing] Johnny's cries: both cries drop 2 washers with 0-1 alive, 1 with 2 alive, boost cultists at 3+
+   (commented faction/allies-only copies dropped: washers already follow his faction)
+   data/abilities/special_enemy_abilities.gon.patch::JohnnyCryOne
+   data/abilities/special_enemy_abilities.gon.patch::JohnnyCryTwo
 
 12. [BACK - tested 2026-12-07] Disease cure every round / Infestation at turn start - 6 block(s)
    data/abilities/disorder_abilities.gon.patch::Infestation_SpawnMaggot
