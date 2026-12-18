@@ -13,13 +13,11 @@ LiquidMetal {
 	set Cyborg
 
 	passives {
-		//Terminator 2 liquid metal look (Terminator2 uses the same cat animations): dodge animation, also used when it gets back up after being revived
+		//Terminator 2 liquid metal look (Terminator2 uses the same cat animations): dodge animation
 		//(no dying swap: downed cats don't play dying)
-		EliteParticle ShineBuff //metal shine, as the Mirror elite
 		StatusOnBattleStart {
 			SetAnimationAlts {
 				dodge liquidmetaldodge
-				riseFromDowned liquidmetaldodge //getting back up after a revive reforms like the dodge
 			}
 		}
 	}

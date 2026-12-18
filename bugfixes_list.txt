@@ -91,7 +91,7 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 +-(mics)added counterspell to the colorless pool (misc, rare) - no cat animations
 +-(bugfix)cumulative blast -> physical_spell
 +-(bugfix)change tracy`s special item to be super rare MOST of the times (special day: rare 2 / very rare 1, maximum shop tier)
-+-(update)give liquid metal-equipped cat a liquid metal dodge animation (also when it gets back up after a revive) and the Mirror elite shine
++-(update)give liquid metal-equipped cat a liquid metal dodge animation
 +-(bugfix)add 1 health to 0/0 health enemies so they can be resurrected (Snakey Bones, Love Bot, Security Bot; not the skeletons that turn into bone piles): NoHealthOnlyShield 0, max HP capped at 1 (OverrideMaxHealth 1)
 >fix ocarina music not triggering music passives - not feasible, music passives trigger off cat`s abilities ONLY (needs mewjector engine-level fix, will not touch this)
 +-(lulz)grow head - increase head size cumulatively for the duration of the battle
@@ -118,3 +118,4 @@ Metronome Metronome2 CounterspellPlayer CounterspellPlayer2 PlayDead PlayDead2 P
 
 +-(update)unga bunga: change the song to have normal lyrics if there is a cat with 0 or lower inteligence in party: hostile Lord Bunga (Ice Age boss) only, not a familiar; the Ice Age boss node loads our iceage_bunga music set (override_music, as the Rift boss), whose event layer is the radio edit Mom I Really Hate You; each Lord Bunga turn the cats check their intelligence, the switch to that layer is once per battle
 +(misc)Grow Head in the Psychic ability pool, just for the funny (with a Grow Head 2 upgrade: costs 2 instead of 3)
++(bugfix)Johnny's cries: both drop 2 washers when 0-1 are alive (vanilla Cry Two's second washer never came, Cry One only ever dropped 1), 1 when 2 are alive, boost cultists at 3+
