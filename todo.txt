@@ -14,9 +14,9 @@ chip set rework:
   StatusEachTurnBegin { ApplyPassives { ReplaceBrain { brain PlayerBrain } } }
 
 bugfixes:
- -single-target tosses (Toss, Bonus Toss, Rough Toss, Monkey Toss, Antler Swipe, Hurl, Hip Toss): you should click the unit to throw (the one you face), not the landing tile;
+ -(impossible via gon, need injection)single-target tosses (Toss, Bonus Toss, Rough Toss, Monkey Toss, Antler Swipe, Hurl, Hip Toss): should click the unit to throw (the one you face), not the landing tile;
   ThrowAbility picks the unit itself and data cannot change that -> needs a Mewjector patch
- -turrets can be backstabbed: give TinkererTurret and RocketTurret can_be_backstabbed false (Tesla Coil, Electric Nail and Throbbing Turret already have it)
+ -turrets can be backstabbed: give TinkererTurret and RocketTurret can_be_backstabbed false (Tesla Coil, Electric Nail and Throbbing Turret already have it), like WTF
 
 tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every other class should get a matching one; Tinkerer first
 (high danger, meh reward, hurts itself for no reason)
@@ -29,13 +29,13 @@ tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every
   -> electric damage conducts through it and Volt Tackle can teleport to it; check in game whether that already covers it
   fallback if not: StatusOnEnemyCastSpell (used by an elite) for enemies; allies have no cast trigger - a keyed status on allied spells via ImmediateUseAbility would stack,
   and there is no generic aura that hands allies a passive (only fixed ones; closest is AllyBonusAbilityAura, which gives allies an ability) (vanilla 5 / tier 2 3 mana)
- -Eureka tier 2: minimum Tech 3 and Madness 3 (vanilla: tier 1 +3 Tech and Madness 1, tier 2 +3 Tech, 5 mana, once per battle)
+ -Eureka tier 2: minimum Tech 3 (from plain tech) and Madness 3 (vanilla: tier 1 +3 Tech and Madness 1, tier 2 +3 Tech, 5 mana, once per battle)... this is busted, should i change it to permanent madness?
  -Experimental Teleporter: 7 -> 4-5 mana, tier 2 3 -> 1 (Mage's teleport costs 6 and has no armor-breaking forced Fly armor gamble)
  -Fresh off the Forge: tier 1 can target allies too, tier 2 costs less (vanilla 5 mana: +7 shield and Burn 3 = 5 HP lost for 2 net armor);
   point is using it properly - in water, or on allies stuck in webs and the like, quick and easy
  -Instant Barrier: tier 1 gets the tier-2 "costs your current shield" rule, capped at 6 mana (vanilla tier 1: 1 mana, only with no shield);
-  tier 2: casts itself for free when you take direct health damage and have no shield (StatusOnTakeHealthDamage exists - health only, used by a disorder)
- -Math!: return mana equal to the damage dealt (vanilla 5 mana; tier 2 also +1 Tech on a prime)
+  tier 2: casts itself for free when you take direct health damage and have no shield (StatusOnTakeHealthDamage exists - health only, used by a disorder), mimic autoshields from slay the sprie but better
+ -Math!: return mana equal to the damage dealt (vanilla 5 mana; tier 2 also +1 Tech on a prime)... no idea how but ill try it
  -Mech Suit: see the mech suit 2 entry above
  -Recycle: tier 1 costs 1 mana (vanilla 5), gives +1 Tech plus temporary (or permanent) damage, and no longer refreshes the basic action;
   tier 2: permanent damage on the first use in a turn, temporary after that (vanilla tier 2 costs 1 if the weapon wasn't used this turn)
@@ -49,4 +49,4 @@ tinkerer rework (balance part) - Necromancer and Medic got their upgrades, every
  -Tesla Coil: auto-retaliates at random when hit by electricity (vanilla 7 mana, random bolts with a small stun chance)
  -Unreliable Shield Generator / Unreliable Missile Launcher: no more disabling (vanilla 75% / tier 2 66% chance each turn); instead a built-in chance to do nothing that grows with turns passed, so luck makes it work; cheaper gamble (vanilla 4 / tier 2 3 mana)
  -IT'S ALIVE! (passive): the revived corpse dies without an injury, but with injuries if it dies before the end of its turn
- -Reactive Armor (passive): crafting from it does not consume Tech
+ -Reactive Armor (passive): crafting from it should not consume Tech

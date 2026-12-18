@@ -14,7 +14,7 @@ G3SpawnMama {
 
 SetMusicToBattleTina2 {
     variant_of SetMusicToBattle
-	    graphics {
-			animation dying
+	graphics {
+		animation dying
     }
 }

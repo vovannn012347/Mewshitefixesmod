@@ -41,7 +41,7 @@ CounterspellPlayer {
     }
 
     cost {
-        mana 8
+        mana 13
         cantrip true
     }
     
@@ -59,7 +59,7 @@ CounterspellPlayer {
 CounterspellPlayer2 {
     variant_of CounterspellPlayer
     cost {
-        mana 4
+        mana 8
     }
 }
 
