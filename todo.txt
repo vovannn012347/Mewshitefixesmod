@@ -14,8 +14,8 @@
   (the engine's champion/elite boost is hardcoded: a 1 HP Clot gets 5 HP, nothing in the data does that)
  -elite buffs: test which ones a suit can roll and give the suits banned_elite_buffs [...] for the useless/broken ones, e.g.
    Undying (corpse health + revive chance: the suit leaves no corpse, it explodes), SubUndying, Twin/SubTwin (battle-start clone),
-   Mega (ExtraDispersedTurns -1 fights Mk3's extra turn), Plow (Trample 3 again + walks toward damage on its own), Infested (AddCorpseHealth -999999, flies on death),
-   maybe Bouncy (2x2 suit knocked around by every hit) and Lucky (SizeScale .8 on a 2x2); Mad already has exclude_familiars
+   Infested (AddCorpseHealth -999999, flies on death); Mad already has exclude_familiars
+   fine as they are: Plow (Trample stacks), Mega (the suit scales with it), Bouncy (knocks enemies away), Lucky
 
 -unify elite buffs with respective passives
  -higher level elite buffs mimic the upgraded passives
