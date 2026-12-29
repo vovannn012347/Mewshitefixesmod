@@ -1,9 +1,21 @@
--mech suit 2 (fixing pending): instead of costing 0 mana, it summons a better suit (Mech Suit version 2)
- -increased stats, initial armor (shield), Brace
- -death rattle Eject_Explode (version 2 of MechExplode): vanilla MechExplode already throws the pilot to a random tile 5-7 away
-  and explodes the suit, but its self_damage ApplyToConsumed { Die 1 } downs the pilot; version 2 keeps the random throw
-  and the explosion (ExplodeCharacter_NoDie) and drops the Die, so the cat is just thrown away
- -bonus turn: the game already has champion and elite versions of the mech, test whether those get more turns
+-mech suit rework (balance part): Mark 1-4, each mark keeps everything from the marks below (variant_of chain; spells [] is a list, so write each mark's full list)
+ -Mk1: vanilla suit
+ -Mk2: safer - death rattle = MechExplode without ApplyToConsumed { Die 1 } (pilot thrown out, not downed); + rockets spell (RocketTurretShot, give it a mana cost)
+ -Mk3: +1 turn (ExtraDispersedTurns 1, as Mad / Mega elites - test who actually gets the turn); autoshields (Reactive Armor 2's StatusOnTookDamage { Shield 1 }, no craft - suit has no slots)
+ -Mk4: semi-autonomous - mana battery (regain mana each round while empty: XIsConsumedCharacterMaxHP = 0 when no pilot); when empty switch to an AI brain and override takes_main_turn (hacky, test)
+ -Tech: Mk2/3/4 get x2/x3/x4 of the All Stats Up the engine gives from Tech: chained ability on the new suit, XIsCountStatusStacks AllStatsUp -> AllStatsUp "X*(N-1)" (must run after the Tech bonus lands)
+ -no free upgrade: Mech Suit 2 costs mana like tier 1 (vanilla 0) and is better by spawning a higher mark
+ -Promote (druid) picks the mark through the engine's champion/elite versions, looked up by name like PlayerCat_FinalBossClone_Champion / _Elite (custom_cats.gon: "_Champion" is pulled automatically):
+   Mech Suit:   MechSuit = Mk1, MechSuit_Champion = Mk2, MechSuit_Elite = Mk3
+   Mech Suit 2 (spawn { object MechSuitMk2 }): MechSuitMk2 = Mk2, MechSuitMk2_Champion = Mk3, MechSuitMk2_Elite = Mk4
+   the _Champion/_Elite defs set champion true (+ elite true) like the final boss clones; fallback if familiars don't get the name lookup:
+   Mech Suit checks Conditional_HasStatus ChampionUpgradeNextMinion / EliteUpgradeNextMinion and spawns the matching suit
+ -to test: do champion and elite suits get more turns / HP / stats than normal, and does elite beat champion
+  (the engine's champion/elite boost is hardcoded: a 1 HP Clot gets 5 HP, nothing in the data does that)
+ -elite buffs: test which ones a suit can roll and give the suits banned_elite_buffs [...] for the useless/broken ones, e.g.
+   Undying (corpse health + revive chance: the suit leaves no corpse, it explodes), SubUndying, Twin/SubTwin (battle-start clone),
+   Mega (ExtraDispersedTurns -1 fights Mk3's extra turn), Plow (Trample 3 again + walks toward damage on its own), Infested (AddCorpseHealth -999999, flies on death),
+   maybe Bouncy (2x2 suit knocked around by every hit) and Lucky (SizeScale .8 on a 2x2); Mad already has exclude_familiars
 
 -unify elite buffs with respective passives
  -higher level elite buffs mimic the upgraded passives
